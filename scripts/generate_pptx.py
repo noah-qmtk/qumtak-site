@@ -61,6 +61,7 @@ TAG_COLOR = {
 
 MONTHS_FULL = ["January", "February", "March", "April", "May", "June",
                "July", "August", "September", "October", "November", "December"]
+DAYS_FULL = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"]
 
 
 # ── Low-level XML helpers ────────────────────────────────────────────────────
@@ -808,8 +809,14 @@ def add_cover_slide(prs, week, plan_meta):
             "COACH PLAYBOOK", size=10, bold=True, color=TEXT_MID, letter_spacing=400)
 
     # Title block
-    d = datetime.strptime(week["weekOf"], "%Y-%m-%d")
-    week_str = f"Week of {MONTHS_FULL[d.month - 1]} {d.day}"
+    # Prefer the real session date ("Thursday, September 10"); weeks without one
+    # (spring 2026 ran Mon & Fri) keep the old "Week of ..." heading.
+    if week.get("sessionDate"):
+        d = datetime.strptime(week["sessionDate"], "%Y-%m-%d")
+        week_str = f"{DAYS_FULL[(d.weekday() + 1) % 7]}, {MONTHS_FULL[d.month - 1]} {d.day}"
+    else:
+        d = datetime.strptime(week["weekOf"], "%Y-%m-%d")
+        week_str = f"Week of {MONTHS_FULL[d.month - 1]} {d.day}"
     textbox(slide, Inches(0.7), Inches(2.6), Inches(8.5), Inches(0.5),
             "TRAINING SESSION", size=14, bold=True, color=GREEN_BRIGHT, letter_spacing=400)
     textbox(slide, Inches(0.7), Inches(3.05), Inches(9.5), Inches(1.4),

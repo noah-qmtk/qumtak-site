@@ -617,7 +617,7 @@ src="https://www.facebook.com/tr?id=1771205577188699&ev=PageView&noscript=1"
   <div class="section-inner">
     <div style="text-align:center; margin-bottom:2rem;">
       <div style="display:inline-block; background:rgba(74,222,128,0.12); border:1px solid rgba(74,222,128,0.3); border-radius:20px; padding:0.35rem 1rem; font-size:0.75rem; font-weight:700; color:#4ade80; letter-spacing:1px; text-transform:uppercase; margin-bottom:1rem;">Weekly Training Plan</div>
-      <h2 style="font-family:'Barlow Condensed',sans-serif; font-size:clamp(2rem,5vw,3rem); font-weight:800; color:#fff; margin:0 0 0.75rem; text-transform:uppercase; letter-spacing:0.5px;">Week of <span id="next-session-date">—</span></h2>
+      <h2 style="font-family:'Barlow Condensed',sans-serif; font-size:clamp(2rem,5vw,3rem); font-weight:800; color:#fff; margin:0 0 0.75rem; text-transform:uppercase; letter-spacing:0.5px;"><span id="plan-date-prefix">Week of </span><span id="next-session-date">—</span></h2>
       <p id="plan-week-label" style="color:#6fcf97; font-weight:700; font-size:0.95rem; margin:0 0 0.4rem;">&nbsp;</p>
       <p id="plan-meta-line" style="color:rgba(232,237,233,0.65); font-size:1rem; max-width:620px; margin:0 auto;">Sanborn Elementary School Lower Field &middot; Thursdays &middot; K&ndash;5 5:15&ndash;6:00 PM &middot; Gr. 6&ndash;8 6:00&ndash;6:45 PM &middot; Andover, MA</p>
       <p style="color:rgba(232,237,233,0.55); font-size:0.9rem; max-width:620px; margin:0.75rem auto 0;">Every session: opening game &rarr; two skill lessons &rarr; scrimmage. Separate plans for our Grades K&ndash;5 and Grades 6&ndash;8 groups &mdash; now on a full outdoor field with proper goals and larger-format scrimmages.</p>
@@ -1220,22 +1220,31 @@ function closeMobileNav() {
 // Load weekly training plans from JSON and render the current week
 (function loadTrainingPlans() {
   var MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  var DAYS = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
   var STEP_COLORS = { 'Opening Game': '#f5a623', 'Lesson 1': '#4a90e2', 'Lesson 2': '#7c5dfa', 'Scrimmage': '#2d7a3a' };
 
   function parseDate(iso) {
     var p = iso.split('-');
     return new Date(parseInt(p[0],10), parseInt(p[1],10)-1, parseInt(p[2],10));
   }
+  function weekEnd(week) {
+    // A week stops being "this week" the day after its session is played, so a
+    // finished session never lingers on the page over the weekend. Weeks with
+    // no explicit sessionDate (spring 2026 ran Mon & Fri) keep the old Mon–Sun
+    // window.
+    if (week.sessionDate) return new Date(parseDate(week.sessionDate).getTime() + 24*60*60*1000);
+    return new Date(parseDate(week.weekOf).getTime() + 7*24*60*60*1000);
+  }
   function pickWeek(weeks, today) {
-    // Returns the week whose [weekOf, weekOf+7d) window contains today.
-    // Between seasons (or before the first week) it previews the NEXT upcoming
-    // week instead of showing a stale finished one. After the last week it
-    // shows the latest past week.
+    // Returns the week whose [weekOf, day-after-session] window contains today.
+    // Once this week's session has been played — and between seasons, or before
+    // the first week — it previews the NEXT upcoming week instead of showing a
+    // stale finished one. After the last week it shows the latest past week.
     var sorted = weeks.slice().sort(function(a,b){ return parseDate(a.weekOf) - parseDate(b.weekOf); });
     var latestPast = null, upcoming = null;
     for (var i = 0; i < sorted.length; i++) {
       var ws = parseDate(sorted[i].weekOf);
-      var we = new Date(ws.getTime() + 7*24*60*60*1000);
+      var we = weekEnd(sorted[i]);
       if (today >= ws && today < we) return sorted[i];
       if (today >= we) latestPast = sorted[i];
       if (today < ws && !upcoming) upcoming = sorted[i];
@@ -1286,8 +1295,15 @@ function closeMobileNav() {
       var week = pickWeek(data.weeks || [], today);
       if (!week) return;
       var d = parseDate(week.weekOf);
+      var session = week.sessionDate ? parseDate(week.sessionDate) : null;
       var dateEl = document.getElementById('next-session-date');
-      if (dateEl) dateEl.textContent = MONTHS[d.getMonth()] + ' ' + d.getDate();
+      var prefixEl = document.getElementById('plan-date-prefix');
+      if (dateEl) {
+        dateEl.textContent = session
+          ? DAYS[session.getDay()] + ', ' + MONTHS[session.getMonth()] + ' ' + session.getDate()
+          : MONTHS[d.getMonth()] + ' ' + d.getDate();
+      }
+      if (prefixEl) prefixEl.style.display = session ? 'none' : '';
       var labelEl = document.getElementById('plan-week-label');
       if (labelEl && week.label) labelEl.textContent = week.label;
 
@@ -1314,9 +1330,13 @@ function closeMobileNav() {
       // Upcoming-season note: shown when today is before the picked week starts
       var noteEl = document.getElementById('plan-upcoming-note');
       if (noteEl) {
-        if (today < d) {
-          var kickoff = new Date(d.getTime() + 3*24*60*60*1000); // Thursday of that week
-          noteEl.textContent = 'New season kicks off Thursday, ' + MONTHS[kickoff.getMonth()] + ' ' + kickoff.getDate() + ' — here’s what Week 1 looks like.';
+        var kickoff = session || new Date(d.getTime() + 3*24*60*60*1000); // Thursday of that week
+        if (today < kickoff) {
+          var when = DAYS[kickoff.getDay()] + ', ' + MONTHS[kickoff.getMonth()] + ' ' + kickoff.getDate();
+          var daysAway = Math.round((kickoff - today) / (24*60*60*1000));
+          noteEl.textContent = daysAway > 7
+            ? 'New season kicks off ' + when + ' — here’s what Week 1 looks like.'
+            : 'Next session: ' + when + ' — here’s the plan.';
           noteEl.style.display = '';
         } else {
           noteEl.style.display = 'none';

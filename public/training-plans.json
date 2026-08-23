@@ -816,6 +816,7 @@
     },
     {
       "weekOf": "2026-07-06",
+      "sessionDate": "2026-07-09",
       "label": "Week 1 — Ball Mastery & First Touch",
       "groups": {
         "prek": {
@@ -932,6 +933,7 @@
     },
     {
       "weekOf": "2026-07-13",
+      "sessionDate": "2026-07-16",
       "label": "Week 2 — Passing & Receiving",
       "groups": {
         "prek": {
@@ -1048,6 +1050,7 @@
     },
     {
       "weekOf": "2026-07-20",
+      "sessionDate": "2026-07-23",
       "label": "Week 3 — Dribbling & 1v1 Moves",
       "groups": {
         "prek": {
@@ -1164,6 +1167,7 @@
     },
     {
       "weekOf": "2026-07-27",
+      "sessionDate": "2026-07-30",
       "label": "Week 4 — Shooting & Finishing",
       "groups": {
         "prek": {
@@ -1280,6 +1284,7 @@
     },
     {
       "weekOf": "2026-08-03",
+      "sessionDate": "2026-08-06",
       "label": "Week 5 — Agility, Speed & Coordination",
       "groups": {
         "prek": {
@@ -1396,6 +1401,7 @@
     },
     {
       "weekOf": "2026-08-10",
+      "sessionDate": "2026-08-13",
       "label": "Week 6 — Juggling, Aerial Control & Combination Play",
       "groups": {
         "prek": {
@@ -1512,6 +1518,7 @@
     },
     {
       "weekOf": "2026-08-17",
+      "sessionDate": "2026-08-20",
       "label": "Week 7 — Full-Field Game Day & Season Finale",
       "groups": {
         "prek": {
@@ -1628,6 +1635,7 @@
     },
     {
       "weekOf": "2026-09-07",
+      "sessionDate": "2026-09-10",
       "label": "Week 1 — Welcome Back: Ball Mastery & First Touch",
       "groups": {
         "prek": {
@@ -1742,6 +1750,7 @@
     },
     {
       "weekOf": "2026-09-14",
+      "sessionDate": "2026-09-17",
       "label": "Week 2 — Passing & Receiving",
       "groups": {
         "prek": {
@@ -1856,6 +1865,7 @@
     },
     {
       "weekOf": "2026-09-21",
+      "sessionDate": "2026-09-24",
       "label": "Week 3 — Dribbling & 1v1 Take-Ons",
       "groups": {
         "prek": {
@@ -1970,6 +1980,7 @@
     },
     {
       "weekOf": "2026-09-28",
+      "sessionDate": "2026-10-01",
       "label": "Week 4 — Shooting & Finishing",
       "groups": {
         "prek": {
@@ -2084,6 +2095,7 @@
     },
     {
       "weekOf": "2026-10-05",
+      "sessionDate": "2026-10-08",
       "label": "Week 5 — Defending & Winning the Ball Back",
       "groups": {
         "prek": {
@@ -2198,6 +2210,7 @@
     },
     {
       "weekOf": "2026-10-12",
+      "sessionDate": "2026-10-15",
       "label": "Week 6 — Game Day Finale & Season Celebration",
       "groups": {
         "prek": {

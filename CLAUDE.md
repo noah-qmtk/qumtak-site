@@ -76,7 +76,7 @@ The `#sessions` block on the homepage shows a different plan each week, auto-sel
 
 **JSON shape (as of Fall 2026):**
 - Top-level `location` / `time` = current-season defaults (Fall 2026: Sanborn Elementary School Lower Field, Thursdays, K–5 5:15–6:00 PM / Gr. 6–8 6:00–6:45 PM).
-- Each week: `weekOf` (a Monday), `label`, optional `location`/`time` overrides (the Spring **and Summer** 2026 history weeks carry these so old weeks/decks keep their own venue and times), optional `groups` (`prek`/`elem` → `{label, sub}` shown on the age tabs), and the two drill arrays.
+- Each week: `weekOf` (a Monday), `sessionDate` (the actual training day — a Thursday in Summer/Fall 2026; drives the heading, the week picker, and the deck title), `label`, optional `location`/`time` overrides (the Spring **and Summer** 2026 history weeks carry these so old weeks/decks keep their own venue and times), optional `groups` (`prek`/`elem` → `{label, sub}` shown on the age tabs), and the two drill arrays.
 - Group keys are still `prek` and `elem` for historical reasons — since Summer 2026 `prek` = Grades K–5 and `elem` = Grades 6–8. The `groups` metadata controls what visitors actually see.
 - Fields per drill: `time`, `tag` (must be exactly Opening Game / Lesson 1 / Lesson 2 / Scrimmage — colors key on these), `title`, `space`, `desc`, `focus[]`.
 
@@ -85,7 +85,7 @@ The `#sessions` block on the homepage shows a different plan each week, auto-sel
 2. Regenerate the coach PowerPoints: `python scripts/generate_pptx.py` (writes `public/plans/<weekOf>.pptx`, one per week). Python 3.12 lives at `%LOCALAPPDATA%\Programs\Python\Python312\python.exe` on this machine; requires `python-pptx` (`python -m pip install --user python-pptx`).
 3. Commit + push. Vercel deploys automatically.
 
-**Week picking:** the site shows the week whose Mon–Sun window contains today; between seasons / before the first week it previews the NEXT upcoming week with a "New season kicks off Thursday, …" note; after the final week it shows the last week. Test any date with `?planDate=YYYY-MM-DD` (e.g. `qmtk.org/?planDate=2026-08-03`).
+**Week picking:** a week is current from its `weekOf` Monday through the **day after its `sessionDate`**, so a played session never lingers over the weekend — the Friday after Week 1 already shows Week 2. Weeks with no `sessionDate` (the Spring 2026 Mon & Fri weeks) fall back to the old Mon–Sun window. In the gaps and between seasons the site previews the NEXT upcoming week: more than 7 days out it reads "New season kicks off Thursday, …", inside a week it reads "Next session: Thursday, …". After the final week it holds on the last week. The heading shows the real session date ("Thursday, Sep 10") when `sessionDate` is set and "Week of …" when it isn't. Test any date with `?planDate=YYYY-MM-DD` (e.g. `qmtk.org/?planDate=2026-09-11`).
 
 The "Download Coach's PowerPoint" button points to `/plans/<weekOf>.pptx` for the shown week and hides itself (HEAD request) if that file doesn't exist.
 
@@ -97,6 +97,7 @@ Andover Rec program page (both sessions): `https://andoverma.myrec.com/info/acti
 | Activity code | REC408 | REC409 |
 | Thursdays | 5:15–6:00 PM | 6:00–6:45 PM |
 | Dates | Sep 10 – Oct 15, 2026 (6 weeks) | Sep 10 – Oct 15, 2026 (6 weeks) |
+| Session dates | Sep 10, 17, 24 · Oct 1, 8, 15 | same |
 | Venue | Sanborn Elementary School – Lower Field, Andover | same |
 | Fee | $130 resident / $145 non-resident | same |
 
