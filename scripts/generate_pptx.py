@@ -987,13 +987,24 @@ def build_week(plan_meta, week):
     prek = week.get("prek", [])
     elem = week.get("elem", [])
 
-    add_section_divider(prs, "01", "Pre-K & Kindergarten", "Ages 3–5  ·  45 minute session")
-    for i, step in enumerate(prek):
-        add_drill_slide(prs, "Pre-K & K", step, f"01.{i + 1}  /  04")
+    # Group labels are data-driven from week["groups"] (added summer 2026).
+    # Defaults = the summer 2026 groups; spring 2026 weeks carry their own
+    # "groups" entries in training-plans.json so historical decks stay accurate.
+    groups = week.get("groups", {})
+    g1 = groups.get("prek", {})
+    g2 = groups.get("elem", {})
+    g1_label = g1.get("label", "Grades K–5")
+    g1_sub = g1.get("sub", "6:00–6:45 PM · 45 min")
+    g2_label = g2.get("label", "Grades 6–8")
+    g2_sub = g2.get("sub", "6:45–7:30 PM · 45 min")
 
-    add_section_divider(prs, "02", "Grades 1–5", "Ages 6–11  ·  60 minute session")
+    add_section_divider(prs, "01", g1_label, g1_sub.replace("45 min", "45 minute session").replace("60 min", "60 minute session"))
+    for i, step in enumerate(prek):
+        add_drill_slide(prs, g1_label, step, f"01.{i + 1}  /  04")
+
+    add_section_divider(prs, "02", g2_label, g2_sub.replace("45 min", "45 minute session").replace("60 min", "60 minute session"))
     for i, step in enumerate(elem):
-        add_drill_slide(prs, "Grades 1–5", step, f"02.{i + 1}  /  04")
+        add_drill_slide(prs, g2_label, step, f"02.{i + 1}  /  04")
 
     return prs
 
@@ -1003,9 +1014,14 @@ def main():
         data = json.load(f)
 
     os.makedirs(OUT_DIR, exist_ok=True)
-    plan_meta = {"location": data.get("location", ""), "time": data.get("time", "")}
 
     for week in data.get("weeks", []):
+        # Per-week location/time (spring weeks) override the top-level
+        # (summer) values so regenerating history keeps the right venue.
+        plan_meta = {
+            "location": week.get("location", data.get("location", "")),
+            "time": week.get("time", data.get("time", "")),
+        }
         prs = build_week(plan_meta, week)
         out = os.path.join(OUT_DIR, f"{week['weekOf']}.pptx")
         prs.save(out)

@@ -1,24 +1,121 @@
 {
-  "location": "West Elementary School, Andover, MA",
-  "time": "Thursdays · K–5 6:00–6:45 PM · Gr. 6–8 6:45–7:30 PM",
+  "location": "Sanborn Elementary School Lower Field, Andover, MA",
+  "time": "Thursdays · K–5 5:15–6:00 PM · Gr. 6–8 6:00–6:45 PM",
   "weeks": [
     {
       "weekOf": "2026-04-27",
       "label": "Week 1 — Ball Control & Dribbling",
       "location": "Sanborn Elementary School Lower Field, Andover, MA",
       "time": "5:50–6:50 PM (Mon & Fri)",
-      "groups": {"prek": {"label": "Pre-K & Kindergarten", "sub": "Ages 3–5 · 45 min"}, "elem": {"label": "Grades 1–5", "sub": "Ages 6–11 · 60 min"}},
+      "groups": {
+        "prek": {
+          "label": "Pre-K & Kindergarten",
+          "sub": "Ages 3–5 · 45 min"
+        },
+        "elem": {
+          "label": "Grades 1–5",
+          "sub": "Ages 6–11 · 60 min"
+        }
+      },
       "prek": [
-        {"time": "0–10 MIN", "tag": "Opening Game", "title": "Red Light, Green Light", "space": "15x15 yd grid", "desc": "Every player gets a ball. \"Green light\" — dribble forward. \"Red light\" — freeze with a foot on top of the ball. Listening, control, confidence right from the start.", "focus": ["Soft touches with the inside of the foot", "Stopping the ball — foot on top", "Following directions, quick reactions"]},
-        {"time": "10–25 MIN", "tag": "Lesson 1", "title": "Friendly Foot — Cone Path", "space": "10 yd straight line, 6 cones", "desc": "Simple cone path. Each player takes turns dribbling slowly through with small touches. Coach cheers every touch. Get comfortable with the ball at your feet.", "focus": ["Keep the ball close — small touches", "Use both feet, even just a little", "Look up, then look down"]},
-        {"time": "25–35 MIN", "tag": "Lesson 2", "title": "Toe Taps & Bell Touches", "space": "Personal space, 1 ball each", "desc": "Standing still, players tap the top of the ball with alternating feet. Then tap the ball side-to-side between feet (\"bells\"). Builds feel for the ball.", "focus": ["Light, controlled touches", "Coordination — both feet", "Rhythm and balance"]},
-        {"time": "35–45 MIN", "tag": "Scrimmage", "title": "Everyone Scores Mini Game", "space": "20x15 yd, two small goals", "desc": "Tiny-sided game on a small field. No goalies. Coach makes sure every kid gets at least one shot on goal. Cheering, celebrating, lots of giggles.", "focus": ["Run toward the ball, not away from it", "Take a swing — shooting is fun", "Cheer for teammates"]}
+        {
+          "time": "0–10 MIN",
+          "tag": "Opening Game",
+          "title": "Red Light, Green Light",
+          "space": "15x15 yd grid",
+          "desc": "Every player gets a ball. \"Green light\" — dribble forward. \"Red light\" — freeze with a foot on top of the ball. Listening, control, confidence right from the start.",
+          "focus": [
+            "Soft touches with the inside of the foot",
+            "Stopping the ball — foot on top",
+            "Following directions, quick reactions"
+          ]
+        },
+        {
+          "time": "10–25 MIN",
+          "tag": "Lesson 1",
+          "title": "Friendly Foot — Cone Path",
+          "space": "10 yd straight line, 6 cones",
+          "desc": "Simple cone path. Each player takes turns dribbling slowly through with small touches. Coach cheers every touch. Get comfortable with the ball at your feet.",
+          "focus": [
+            "Keep the ball close — small touches",
+            "Use both feet, even just a little",
+            "Look up, then look down"
+          ]
+        },
+        {
+          "time": "25–35 MIN",
+          "tag": "Lesson 2",
+          "title": "Toe Taps & Bell Touches",
+          "space": "Personal space, 1 ball each",
+          "desc": "Standing still, players tap the top of the ball with alternating feet. Then tap the ball side-to-side between feet (\"bells\"). Builds feel for the ball.",
+          "focus": [
+            "Light, controlled touches",
+            "Coordination — both feet",
+            "Rhythm and balance"
+          ]
+        },
+        {
+          "time": "35–45 MIN",
+          "tag": "Scrimmage",
+          "title": "Everyone Scores Mini Game",
+          "space": "20x15 yd, two small goals",
+          "desc": "Tiny-sided game on a small field. No goalies. Coach makes sure every kid gets at least one shot on goal. Cheering, celebrating, lots of giggles.",
+          "focus": [
+            "Run toward the ball, not away from it",
+            "Take a swing — shooting is fun",
+            "Cheer for teammates"
+          ]
+        }
       ],
       "elem": [
-        {"time": "0–10 MIN", "tag": "Opening Game", "title": "Sharks & Minnows", "space": "20x20 yd grid", "desc": "Everyone gets a ball except 1–2 sharks. Sharks try to kick everyone else's ball out. Last minnow standing wins. Dribbling under pressure from the first whistle.", "focus": ["Shield and protect the ball", "Change direction at speed", "Head up, scan for pressure"]},
-        {"time": "10–30 MIN", "tag": "Lesson 1", "title": "Close-Control Dribbling", "space": "10x15 yd channel, 8 cones", "desc": "Slalom through cones using inside, outside, and sole of the foot. Three speeds: slow technique → game speed → competition (timed). Build close control under pressure.", "focus": ["Inside, outside, sole — all surfaces", "Quick feet, small steps", "Acceleration out of the last cone"]},
-        {"time": "30–45 MIN", "tag": "Lesson 2", "title": "1v1 to the Line", "space": "10x8 yd boxes, pairs", "desc": "Two players, one ball. Attacker tries to dribble across the defender's endline. Defender tries to win it. Rotate after each rep. Real 1v1 reps build confidence.", "focus": ["Change of direction to beat pressure", "Use the body to shield", "Compete — win the duel"]},
-        {"time": "45–60 MIN", "tag": "Scrimmage", "title": "Small-Sided Scrimmage", "space": "30x20 yd, two real goals", "desc": "4v4 or 5v5 with real goals and goalies. Apply everything from the session in live play. Coach freezes the action a few times to celebrate good decisions.", "focus": ["Take players on with the dribble", "Read the game — when to dribble, when to pass", "Compete hard, support teammates"]}
+        {
+          "time": "0–10 MIN",
+          "tag": "Opening Game",
+          "title": "Sharks & Minnows",
+          "space": "20x20 yd grid",
+          "desc": "Everyone gets a ball except 1–2 sharks. Sharks try to kick everyone else's ball out. Last minnow standing wins. Dribbling under pressure from the first whistle.",
+          "focus": [
+            "Shield and protect the ball",
+            "Change direction at speed",
+            "Head up, scan for pressure"
+          ]
+        },
+        {
+          "time": "10–30 MIN",
+          "tag": "Lesson 1",
+          "title": "Close-Control Dribbling",
+          "space": "10x15 yd channel, 8 cones",
+          "desc": "Slalom through cones using inside, outside, and sole of the foot. Three speeds: slow technique → game speed → competition (timed). Build close control under pressure.",
+          "focus": [
+            "Inside, outside, sole — all surfaces",
+            "Quick feet, small steps",
+            "Acceleration out of the last cone"
+          ]
+        },
+        {
+          "time": "30–45 MIN",
+          "tag": "Lesson 2",
+          "title": "1v1 to the Line",
+          "space": "10x8 yd boxes, pairs",
+          "desc": "Two players, one ball. Attacker tries to dribble across the defender's endline. Defender tries to win it. Rotate after each rep. Real 1v1 reps build confidence.",
+          "focus": [
+            "Change of direction to beat pressure",
+            "Use the body to shield",
+            "Compete — win the duel"
+          ]
+        },
+        {
+          "time": "45–60 MIN",
+          "tag": "Scrimmage",
+          "title": "Small-Sided Scrimmage",
+          "space": "30x20 yd, two real goals",
+          "desc": "4v4 or 5v5 with real goals and goalies. Apply everything from the session in live play. Coach freezes the action a few times to celebrate good decisions.",
+          "focus": [
+            "Take players on with the dribble",
+            "Read the game — when to dribble, when to pass",
+            "Compete hard, support teammates"
+          ]
+        }
       ]
     },
     {
@@ -26,18 +123,115 @@
       "label": "Week 2 — Passing & First Touch",
       "location": "Sanborn Elementary School Lower Field, Andover, MA",
       "time": "5:50–6:50 PM (Mon & Fri)",
-      "groups": {"prek": {"label": "Pre-K & Kindergarten", "sub": "Ages 3–5 · 45 min"}, "elem": {"label": "Grades 1–5", "sub": "Ages 6–11 · 60 min"}},
+      "groups": {
+        "prek": {
+          "label": "Pre-K & Kindergarten",
+          "sub": "Ages 3–5 · 45 min"
+        },
+        "elem": {
+          "label": "Grades 1–5",
+          "sub": "Ages 6–11 · 60 min"
+        }
+      },
       "prek": [
-        {"time": "0–10 MIN", "tag": "Opening Game", "title": "Pass the Coach", "space": "Circle, 8 yd radius", "desc": "Players stand in a circle around the coach. Roll the ball, then later pass it to the coach. Coach passes it back. Lots of high-fives, lots of reps.", "focus": ["Plant foot beside the ball", "Inside of the foot — the 'passing foot'", "Watch the ball into your foot"]},
-        {"time": "10–25 MIN", "tag": "Lesson 1", "title": "Stop & Pass", "space": "Pairs, 5 yd apart", "desc": "Partner rolls the ball. Player stops it with the sole, then passes it back. Strict 2-step rhythm. Build the basic first-touch-then-pass habit.", "focus": ["Stop with the bottom of the foot", "Then push with the inside", "Eye contact with partner"]},
-        {"time": "25–35 MIN", "tag": "Lesson 2", "title": "Pass Through the Gate", "space": "5 yd cone gates, pairs", "desc": "Partners face each other with a 2-cone gate in the middle. Pass the ball through the gate. Move further apart as they succeed.", "focus": ["Aim — pick a target", "Right pace — not too hard, not too soft", "Cheer when partner scores"]},
-        {"time": "35–45 MIN", "tag": "Scrimmage", "title": "Everyone Scores Mini Game", "space": "20x15 yd, two small goals", "desc": "Small-sided game. Coach reminds players to pass to a teammate when they can. Every kid gets a shot. Goals celebrated, no scorekeeping.", "focus": ["Pass to a teammate sometimes", "Run to the ball", "Have fun"]}
+        {
+          "time": "0–10 MIN",
+          "tag": "Opening Game",
+          "title": "Pass the Coach",
+          "space": "Circle, 8 yd radius",
+          "desc": "Players stand in a circle around the coach. Roll the ball, then later pass it to the coach. Coach passes it back. Lots of high-fives, lots of reps.",
+          "focus": [
+            "Plant foot beside the ball",
+            "Inside of the foot — the 'passing foot'",
+            "Watch the ball into your foot"
+          ]
+        },
+        {
+          "time": "10–25 MIN",
+          "tag": "Lesson 1",
+          "title": "Stop & Pass",
+          "space": "Pairs, 5 yd apart",
+          "desc": "Partner rolls the ball. Player stops it with the sole, then passes it back. Strict 2-step rhythm. Build the basic first-touch-then-pass habit.",
+          "focus": [
+            "Stop with the bottom of the foot",
+            "Then push with the inside",
+            "Eye contact with partner"
+          ]
+        },
+        {
+          "time": "25–35 MIN",
+          "tag": "Lesson 2",
+          "title": "Pass Through the Gate",
+          "space": "5 yd cone gates, pairs",
+          "desc": "Partners face each other with a 2-cone gate in the middle. Pass the ball through the gate. Move further apart as they succeed.",
+          "focus": [
+            "Aim — pick a target",
+            "Right pace — not too hard, not too soft",
+            "Cheer when partner scores"
+          ]
+        },
+        {
+          "time": "35–45 MIN",
+          "tag": "Scrimmage",
+          "title": "Everyone Scores Mini Game",
+          "space": "20x15 yd, two small goals",
+          "desc": "Small-sided game. Coach reminds players to pass to a teammate when they can. Every kid gets a shot. Goals celebrated, no scorekeeping.",
+          "focus": [
+            "Pass to a teammate sometimes",
+            "Run to the ball",
+            "Have fun"
+          ]
+        }
       ],
       "elem": [
-        {"time": "0–10 MIN", "tag": "Opening Game", "title": "Pass Tag", "space": "20x20 yd grid", "desc": "Two taggers with balls — they tag others by passing the ball into them. Everyone else dribbles to avoid. Switch taggers every minute.", "focus": ["Accurate passing on the move", "Heads up — scan the field", "Quick changes of direction"]},
-        {"time": "10–30 MIN", "tag": "Lesson 1", "title": "2-Touch Partner Passing", "space": "Pairs, 10 yd apart", "desc": "Strict 2-touch: first touch settles, second touch passes back. Add movement — pass and follow your pass. Builds clean technique and rhythm.", "focus": ["Soft, controlled first touch", "Accurate inside-of-the-foot pass", "Communicate — eye contact, call for the ball"]},
-        {"time": "30–45 MIN", "tag": "Lesson 2", "title": "Pass & Move Triangles", "space": "10x10 yd triangle, groups of 3", "desc": "Three players, three cones. Pass to the next cone, then sprint to the empty cone. Continuous movement. Mirrors real positional play.", "focus": ["Pass and move — never stand still", "Open up to receive", "Look before you receive"]},
-        {"time": "45–60 MIN", "tag": "Scrimmage", "title": "Small-Sided Scrimmage", "space": "30x20 yd, two real goals", "desc": "4v4 or 5v5. Coach rule: every goal must follow at least one pass. Forces players to look up and link with teammates.", "focus": ["Find a pass first", "Move after you pass", "Compete, communicate, have fun"]}
+        {
+          "time": "0–10 MIN",
+          "tag": "Opening Game",
+          "title": "Pass Tag",
+          "space": "20x20 yd grid",
+          "desc": "Two taggers with balls — they tag others by passing the ball into them. Everyone else dribbles to avoid. Switch taggers every minute.",
+          "focus": [
+            "Accurate passing on the move",
+            "Heads up — scan the field",
+            "Quick changes of direction"
+          ]
+        },
+        {
+          "time": "10–30 MIN",
+          "tag": "Lesson 1",
+          "title": "2-Touch Partner Passing",
+          "space": "Pairs, 10 yd apart",
+          "desc": "Strict 2-touch: first touch settles, second touch passes back. Add movement — pass and follow your pass. Builds clean technique and rhythm.",
+          "focus": [
+            "Soft, controlled first touch",
+            "Accurate inside-of-the-foot pass",
+            "Communicate — eye contact, call for the ball"
+          ]
+        },
+        {
+          "time": "30–45 MIN",
+          "tag": "Lesson 2",
+          "title": "Pass & Move Triangles",
+          "space": "10x10 yd triangle, groups of 3",
+          "desc": "Three players, three cones. Pass to the next cone, then sprint to the empty cone. Continuous movement. Mirrors real positional play.",
+          "focus": [
+            "Pass and move — never stand still",
+            "Open up to receive",
+            "Look before you receive"
+          ]
+        },
+        {
+          "time": "45–60 MIN",
+          "tag": "Scrimmage",
+          "title": "Small-Sided Scrimmage",
+          "space": "30x20 yd, two real goals",
+          "desc": "4v4 or 5v5. Coach rule: every goal must follow at least one pass. Forces players to look up and link with teammates.",
+          "focus": [
+            "Find a pass first",
+            "Move after you pass",
+            "Compete, communicate, have fun"
+          ]
+        }
       ]
     },
     {
@@ -45,18 +239,115 @@
       "label": "Week 3 — Driving with the Ball",
       "location": "Sanborn Elementary School Lower Field, Andover, MA",
       "time": "5:50–6:50 PM (Mon & Fri)",
-      "groups": {"prek": {"label": "Pre-K & Kindergarten", "sub": "Ages 3–5 · 45 min"}, "elem": {"label": "Grades 1–5", "sub": "Ages 6–11 · 60 min"}},
+      "groups": {
+        "prek": {
+          "label": "Pre-K & Kindergarten",
+          "sub": "Ages 3–5 · 45 min"
+        },
+        "elem": {
+          "label": "Grades 1–5",
+          "sub": "Ages 6–11 · 60 min"
+        }
+      },
       "prek": [
-        {"time": "0–10 MIN", "tag": "Opening Game", "title": "Follow the Coach", "space": "20x10 yd open area", "desc": "Coach jogs around with their ball. Players follow, copying everything — change of direction, sudden stops, speed changes. A moving warm-up they love.", "focus": ["Keep the ball with you", "Watch the leader", "Soft, quick touches"]},
-        {"time": "10–25 MIN", "tag": "Lesson 1", "title": "Push & Chase", "space": "10 yd straight runs", "desc": "Players push the ball ahead with the laces, then sprint to catch up and stop it. Builds the feeling of driving forward at speed.", "focus": ["Push with the laces — not the toe", "Run with the ball", "Stop it cleanly at the end"]},
-        {"time": "25–35 MIN", "tag": "Lesson 2", "title": "Race to the Cone", "space": "10 yd lanes, 4 cones", "desc": "Two players race, dribbling their ball to the far cone and back. Light competition, lots of laughs. Build the urge to go fast with the ball.", "focus": ["Eyes up — see the cone", "Big touches when there's space", "Stop the ball at the end"]},
-        {"time": "35–45 MIN", "tag": "Scrimmage", "title": "Everyone Scores Mini Game", "space": "20x15 yd, two small goals", "desc": "Small-sided fun game. Coach encourages players to \"run with the ball\" toward the goal. Everyone gets a shot.", "focus": ["Run with the ball", "Take a swing at goal", "Cheer for teammates"]}
+        {
+          "time": "0–10 MIN",
+          "tag": "Opening Game",
+          "title": "Follow the Coach",
+          "space": "20x10 yd open area",
+          "desc": "Coach jogs around with their ball. Players follow, copying everything — change of direction, sudden stops, speed changes. A moving warm-up they love.",
+          "focus": [
+            "Keep the ball with you",
+            "Watch the leader",
+            "Soft, quick touches"
+          ]
+        },
+        {
+          "time": "10–25 MIN",
+          "tag": "Lesson 1",
+          "title": "Push & Chase",
+          "space": "10 yd straight runs",
+          "desc": "Players push the ball ahead with the laces, then sprint to catch up and stop it. Builds the feeling of driving forward at speed.",
+          "focus": [
+            "Push with the laces — not the toe",
+            "Run with the ball",
+            "Stop it cleanly at the end"
+          ]
+        },
+        {
+          "time": "25–35 MIN",
+          "tag": "Lesson 2",
+          "title": "Race to the Cone",
+          "space": "10 yd lanes, 4 cones",
+          "desc": "Two players race, dribbling their ball to the far cone and back. Light competition, lots of laughs. Build the urge to go fast with the ball.",
+          "focus": [
+            "Eyes up — see the cone",
+            "Big touches when there's space",
+            "Stop the ball at the end"
+          ]
+        },
+        {
+          "time": "35–45 MIN",
+          "tag": "Scrimmage",
+          "title": "Everyone Scores Mini Game",
+          "space": "20x15 yd, two small goals",
+          "desc": "Small-sided fun game. Coach encourages players to \"run with the ball\" toward the goal. Everyone gets a shot.",
+          "focus": [
+            "Run with the ball",
+            "Take a swing at goal",
+            "Cheer for teammates"
+          ]
+        }
       ],
       "elem": [
-        {"time": "0–10 MIN", "tag": "Opening Game", "title": "Sharks & Minnows", "space": "20x20 yd grid", "desc": "Everyone gets a ball, 1–2 sharks try to kick them out. Forces dribbling at speed under pressure. Last minnow wins.", "focus": ["Shield and protect", "Change direction at speed", "Head up, scan for pressure"]},
-        {"time": "10–30 MIN", "tag": "Lesson 1", "title": "First Touch & Drive", "space": "Pairs, 15 yd channels", "desc": "Partner passes the ball. Player takes a directional first touch into space and drives forward 5 yards. Pass back. Switch roles. The point: first touch goes where you want to go.", "focus": ["Open your body before the ball arrives", "First touch into space", "Drive at pace after the touch"]},
-        {"time": "30–45 MIN", "tag": "Lesson 2", "title": "Drive & Finish", "space": "20 yd lane to goal, 1 goal", "desc": "Receive a pass, take one driving touch toward goal, finish. Both feet, both sides. After the first round, add a defender chasing — finish under pressure.", "focus": ["Driving touch — push into space", "Plant foot, lock ankle, follow through", "Decide quickly — shoot or another touch"]},
-        {"time": "45–60 MIN", "tag": "Scrimmage", "title": "Small-Sided Scrimmage", "space": "30x20 yd, two real goals", "desc": "4v4 or 5v5. Coach challenge: at least one driving run with the ball per goal scored. Rewards bravery on the ball.", "focus": ["Carry the ball when space is open", "Pass when pressure arrives", "Compete hard"]}
+        {
+          "time": "0–10 MIN",
+          "tag": "Opening Game",
+          "title": "Sharks & Minnows",
+          "space": "20x20 yd grid",
+          "desc": "Everyone gets a ball, 1–2 sharks try to kick them out. Forces dribbling at speed under pressure. Last minnow wins.",
+          "focus": [
+            "Shield and protect",
+            "Change direction at speed",
+            "Head up, scan for pressure"
+          ]
+        },
+        {
+          "time": "10–30 MIN",
+          "tag": "Lesson 1",
+          "title": "First Touch & Drive",
+          "space": "Pairs, 15 yd channels",
+          "desc": "Partner passes the ball. Player takes a directional first touch into space and drives forward 5 yards. Pass back. Switch roles. The point: first touch goes where you want to go.",
+          "focus": [
+            "Open your body before the ball arrives",
+            "First touch into space",
+            "Drive at pace after the touch"
+          ]
+        },
+        {
+          "time": "30–45 MIN",
+          "tag": "Lesson 2",
+          "title": "Drive & Finish",
+          "space": "20 yd lane to goal, 1 goal",
+          "desc": "Receive a pass, take one driving touch toward goal, finish. Both feet, both sides. After the first round, add a defender chasing — finish under pressure.",
+          "focus": [
+            "Driving touch — push into space",
+            "Plant foot, lock ankle, follow through",
+            "Decide quickly — shoot or another touch"
+          ]
+        },
+        {
+          "time": "45–60 MIN",
+          "tag": "Scrimmage",
+          "title": "Small-Sided Scrimmage",
+          "space": "30x20 yd, two real goals",
+          "desc": "4v4 or 5v5. Coach challenge: at least one driving run with the ball per goal scored. Rewards bravery on the ball.",
+          "focus": [
+            "Carry the ball when space is open",
+            "Pass when pressure arrives",
+            "Compete hard"
+          ]
+        }
       ]
     },
     {
@@ -64,18 +355,115 @@
       "label": "Week 4 — Shooting & Finishing",
       "location": "Sanborn Elementary School Lower Field, Andover, MA",
       "time": "5:50–6:50 PM (Mon & Fri)",
-      "groups": {"prek": {"label": "Pre-K & Kindergarten", "sub": "Ages 3–5 · 45 min"}, "elem": {"label": "Grades 1–5", "sub": "Ages 6–11 · 60 min"}},
+      "groups": {
+        "prek": {
+          "label": "Pre-K & Kindergarten",
+          "sub": "Ages 3–5 · 45 min"
+        },
+        "elem": {
+          "label": "Grades 1–5",
+          "sub": "Ages 6–11 · 60 min"
+        }
+      },
       "prek": [
-        {"time": "0–10 MIN", "tag": "Opening Game", "title": "Knock Down the Cones", "space": "15x10 yd, line of cones", "desc": "Coach sets up a line of stand-up cones. Players take turns kicking their ball to knock them over. Fun, competitive, lots of swings at the ball.", "focus": ["Big kick — laces, not toe", "Look at the target", "Cheer for every cone knocked down"]},
-        {"time": "10–25 MIN", "tag": "Lesson 1", "title": "Shoot the Ball", "space": "10 yd to small goal", "desc": "Lined up 10 yards from a small goal. One at a time, players take a shot. Coach corrects technique gently — plant foot beside the ball, swing through.", "focus": ["Plant foot beside the ball", "Swing the laces through", "Watch the ball"]},
-        {"time": "25–35 MIN", "tag": "Lesson 2", "title": "Score 5 Goals", "space": "Pairs, small goal", "desc": "In pairs, players race to score 5 goals each. Lots of reps in a short time. The goal is to make shooting feel normal and fun.", "focus": ["Repetition — many shots", "Keep trying", "Pick a corner sometimes"]},
-        {"time": "35–45 MIN", "tag": "Scrimmage", "title": "Everyone Scores Mini Game", "space": "20x15 yd, two small goals", "desc": "Small-sided game. Coach makes sure every kid gets at least two shots. Goals celebrated with all the high-fives.", "focus": ["Shoot when you see the goal", "Run after a missed shot", "Cheer for teammates"]}
+        {
+          "time": "0–10 MIN",
+          "tag": "Opening Game",
+          "title": "Knock Down the Cones",
+          "space": "15x10 yd, line of cones",
+          "desc": "Coach sets up a line of stand-up cones. Players take turns kicking their ball to knock them over. Fun, competitive, lots of swings at the ball.",
+          "focus": [
+            "Big kick — laces, not toe",
+            "Look at the target",
+            "Cheer for every cone knocked down"
+          ]
+        },
+        {
+          "time": "10–25 MIN",
+          "tag": "Lesson 1",
+          "title": "Shoot the Ball",
+          "space": "10 yd to small goal",
+          "desc": "Lined up 10 yards from a small goal. One at a time, players take a shot. Coach corrects technique gently — plant foot beside the ball, swing through.",
+          "focus": [
+            "Plant foot beside the ball",
+            "Swing the laces through",
+            "Watch the ball"
+          ]
+        },
+        {
+          "time": "25–35 MIN",
+          "tag": "Lesson 2",
+          "title": "Score 5 Goals",
+          "space": "Pairs, small goal",
+          "desc": "In pairs, players race to score 5 goals each. Lots of reps in a short time. The goal is to make shooting feel normal and fun.",
+          "focus": [
+            "Repetition — many shots",
+            "Keep trying",
+            "Pick a corner sometimes"
+          ]
+        },
+        {
+          "time": "35–45 MIN",
+          "tag": "Scrimmage",
+          "title": "Everyone Scores Mini Game",
+          "space": "20x15 yd, two small goals",
+          "desc": "Small-sided game. Coach makes sure every kid gets at least two shots. Goals celebrated with all the high-fives.",
+          "focus": [
+            "Shoot when you see the goal",
+            "Run after a missed shot",
+            "Cheer for teammates"
+          ]
+        }
       ],
       "elem": [
-        {"time": "0–10 MIN", "tag": "Opening Game", "title": "Hot Potato Shooting", "space": "Circle, 15 yd radius, 1 goal", "desc": "Players in a circle pass to each other. When the coach yells \"shoot!\" whoever has the ball drives in and finishes. Fast decisions under pressure.", "focus": ["Be ready to receive at any moment", "First touch toward goal", "Quick shot — no hesitation"]},
-        {"time": "10–30 MIN", "tag": "Lesson 1", "title": "Finishing from a Pass", "space": "20 yd channel to goal", "desc": "Coach plays a pass. Player runs onto it and finishes first-time or with one touch. Both feet. Far post, near post, low driven — call the shot.", "focus": ["Run onto the ball, don't wait", "Plant foot, lock ankle", "Pick a corner before you arrive"]},
-        {"time": "30–45 MIN", "tag": "Lesson 2", "title": "2v1 to Goal", "space": "20x15 yd attacking zone", "desc": "Two attackers vs one defender, attacking a real goal. Combine to create a clean shot. Real decision-making: pass for the finish, or drive yourself?", "focus": ["Use your partner — combine", "Defender's position decides the choice", "Quality finish at the end"]},
-        {"time": "45–60 MIN", "tag": "Scrimmage", "title": "Small-Sided Scrimmage", "space": "30x20 yd, two real goals", "desc": "4v4 or 5v5. Coach calls out great finishes and brave shots. Encourage players to shoot whenever they see a chance.", "focus": ["Shoot when you see goal", "Quality over power", "Compete and have fun"]}
+        {
+          "time": "0–10 MIN",
+          "tag": "Opening Game",
+          "title": "Hot Potato Shooting",
+          "space": "Circle, 15 yd radius, 1 goal",
+          "desc": "Players in a circle pass to each other. When the coach yells \"shoot!\" whoever has the ball drives in and finishes. Fast decisions under pressure.",
+          "focus": [
+            "Be ready to receive at any moment",
+            "First touch toward goal",
+            "Quick shot — no hesitation"
+          ]
+        },
+        {
+          "time": "10–30 MIN",
+          "tag": "Lesson 1",
+          "title": "Finishing from a Pass",
+          "space": "20 yd channel to goal",
+          "desc": "Coach plays a pass. Player runs onto it and finishes first-time or with one touch. Both feet. Far post, near post, low driven — call the shot.",
+          "focus": [
+            "Run onto the ball, don't wait",
+            "Plant foot, lock ankle",
+            "Pick a corner before you arrive"
+          ]
+        },
+        {
+          "time": "30–45 MIN",
+          "tag": "Lesson 2",
+          "title": "2v1 to Goal",
+          "space": "20x15 yd attacking zone",
+          "desc": "Two attackers vs one defender, attacking a real goal. Combine to create a clean shot. Real decision-making: pass for the finish, or drive yourself?",
+          "focus": [
+            "Use your partner — combine",
+            "Defender's position decides the choice",
+            "Quality finish at the end"
+          ]
+        },
+        {
+          "time": "45–60 MIN",
+          "tag": "Scrimmage",
+          "title": "Small-Sided Scrimmage",
+          "space": "30x20 yd, two real goals",
+          "desc": "4v4 or 5v5. Coach calls out great finishes and brave shots. Encourage players to shoot whenever they see a chance.",
+          "focus": [
+            "Shoot when you see goal",
+            "Quality over power",
+            "Compete and have fun"
+          ]
+        }
       ]
     },
     {
@@ -83,18 +471,115 @@
       "label": "Week 5 — 1v1 Attacking",
       "location": "Sanborn Elementary School Lower Field, Andover, MA",
       "time": "5:50–6:50 PM (Mon & Fri)",
-      "groups": {"prek": {"label": "Pre-K & Kindergarten", "sub": "Ages 3–5 · 45 min"}, "elem": {"label": "Grades 1–5", "sub": "Ages 6–11 · 60 min"}},
+      "groups": {
+        "prek": {
+          "label": "Pre-K & Kindergarten",
+          "sub": "Ages 3–5 · 45 min"
+        },
+        "elem": {
+          "label": "Grades 1–5",
+          "sub": "Ages 6–11 · 60 min"
+        }
+      },
       "prek": [
-        {"time": "0–10 MIN", "tag": "Opening Game", "title": "Red Light, Green Light", "space": "15x15 yd grid", "desc": "Returning favorite. Players dribble on green, freeze on red. This week we add \"yellow light\" — slow dribbling — for a third challenge.", "focus": ["Three speeds of control", "Quick listening", "Stop on a foot"]},
-        {"time": "10–25 MIN", "tag": "Lesson 1", "title": "Go Around the Coach", "space": "5x5 yd boxes", "desc": "Coach stands still as a friendly \"defender\". Players take turns dribbling around the coach to the other side. Build the idea of taking someone on.", "focus": ["Don't kick it past — keep it close", "Use either side", "Go fast after you pass the coach"]},
-        {"time": "25–35 MIN", "tag": "Lesson 2", "title": "Beat the Cone", "space": "Cone slalom, 4 cones", "desc": "Players dribble through a short cone slalom, pretending each cone is a defender. Coach cheers cuts and turns.", "focus": ["Touch on both sides of the cone", "Change direction sharply", "Stay low and balanced"]},
-        {"time": "35–45 MIN", "tag": "Scrimmage", "title": "Everyone Scores Mini Game", "space": "20x15 yd, two small goals", "desc": "Small-sided. Coach gently rewards players who try to dribble past someone — even if it doesn't work out.", "focus": ["Try to take someone on", "Don't give up if you lose it", "Cheer for teammates"]}
+        {
+          "time": "0–10 MIN",
+          "tag": "Opening Game",
+          "title": "Red Light, Green Light",
+          "space": "15x15 yd grid",
+          "desc": "Returning favorite. Players dribble on green, freeze on red. This week we add \"yellow light\" — slow dribbling — for a third challenge.",
+          "focus": [
+            "Three speeds of control",
+            "Quick listening",
+            "Stop on a foot"
+          ]
+        },
+        {
+          "time": "10–25 MIN",
+          "tag": "Lesson 1",
+          "title": "Go Around the Coach",
+          "space": "5x5 yd boxes",
+          "desc": "Coach stands still as a friendly \"defender\". Players take turns dribbling around the coach to the other side. Build the idea of taking someone on.",
+          "focus": [
+            "Don't kick it past — keep it close",
+            "Use either side",
+            "Go fast after you pass the coach"
+          ]
+        },
+        {
+          "time": "25–35 MIN",
+          "tag": "Lesson 2",
+          "title": "Beat the Cone",
+          "space": "Cone slalom, 4 cones",
+          "desc": "Players dribble through a short cone slalom, pretending each cone is a defender. Coach cheers cuts and turns.",
+          "focus": [
+            "Touch on both sides of the cone",
+            "Change direction sharply",
+            "Stay low and balanced"
+          ]
+        },
+        {
+          "time": "35–45 MIN",
+          "tag": "Scrimmage",
+          "title": "Everyone Scores Mini Game",
+          "space": "20x15 yd, two small goals",
+          "desc": "Small-sided. Coach gently rewards players who try to dribble past someone — even if it doesn't work out.",
+          "focus": [
+            "Try to take someone on",
+            "Don't give up if you lose it",
+            "Cheer for teammates"
+          ]
+        }
       ],
       "elem": [
-        {"time": "0–10 MIN", "tag": "Opening Game", "title": "1v1 King of the Hill", "space": "10x10 yd boxes", "desc": "Quick 1v1s in small boxes. Winner stays, loser rotates out. Fast, competitive, high-rep. Sets the tone for the day.", "focus": ["Win the first touch", "Attack the defender's hips", "Compete on every rep"]},
-        {"time": "10–30 MIN", "tag": "Lesson 1", "title": "Two Moves to Beat a Defender", "space": "Pairs, 8 yd channels", "desc": "Teach the scissor and the inside-outside cut. Slow walk-through, then full speed. Players use the moves against a passive then active defender.", "focus": ["Sell the fake — body weight", "Explosive touch on the second move", "Accelerate out of the move"]},
-        {"time": "30–45 MIN", "tag": "Lesson 2", "title": "1v1 to Goal", "space": "20x12 yd channel, 1 goal", "desc": "One attacker, one defender, attacking the goal. Real 1v1 with finishing. Both players compete hard. Switch roles each rep.", "focus": ["Beat the defender, then finish", "Use the moves from Lesson 1", "Quality finish — composed"]},
-        {"time": "45–60 MIN", "tag": "Scrimmage", "title": "Small-Sided Scrimmage", "space": "30x20 yd, two real goals", "desc": "4v4 or 5v5. Coach rule: bonus point for any goal scored after beating a defender 1v1. Encourages bravery on the ball.", "focus": ["Take players on", "Don't be afraid to lose it", "Compete every play"]}
+        {
+          "time": "0–10 MIN",
+          "tag": "Opening Game",
+          "title": "1v1 King of the Hill",
+          "space": "10x10 yd boxes",
+          "desc": "Quick 1v1s in small boxes. Winner stays, loser rotates out. Fast, competitive, high-rep. Sets the tone for the day.",
+          "focus": [
+            "Win the first touch",
+            "Attack the defender's hips",
+            "Compete on every rep"
+          ]
+        },
+        {
+          "time": "10–30 MIN",
+          "tag": "Lesson 1",
+          "title": "Two Moves to Beat a Defender",
+          "space": "Pairs, 8 yd channels",
+          "desc": "Teach the scissor and the inside-outside cut. Slow walk-through, then full speed. Players use the moves against a passive then active defender.",
+          "focus": [
+            "Sell the fake — body weight",
+            "Explosive touch on the second move",
+            "Accelerate out of the move"
+          ]
+        },
+        {
+          "time": "30–45 MIN",
+          "tag": "Lesson 2",
+          "title": "1v1 to Goal",
+          "space": "20x12 yd channel, 1 goal",
+          "desc": "One attacker, one defender, attacking the goal. Real 1v1 with finishing. Both players compete hard. Switch roles each rep.",
+          "focus": [
+            "Beat the defender, then finish",
+            "Use the moves from Lesson 1",
+            "Quality finish — composed"
+          ]
+        },
+        {
+          "time": "45–60 MIN",
+          "tag": "Scrimmage",
+          "title": "Small-Sided Scrimmage",
+          "space": "30x20 yd, two real goals",
+          "desc": "4v4 or 5v5. Coach rule: bonus point for any goal scored after beating a defender 1v1. Encourages bravery on the ball.",
+          "focus": [
+            "Take players on",
+            "Don't be afraid to lose it",
+            "Compete every play"
+          ]
+        }
       ]
     },
     {
@@ -102,18 +587,115 @@
       "label": "Week 6 — Combination Play",
       "location": "Sanborn Elementary School Lower Field, Andover, MA",
       "time": "5:50–6:50 PM (Mon & Fri)",
-      "groups": {"prek": {"label": "Pre-K & Kindergarten", "sub": "Ages 3–5 · 45 min"}, "elem": {"label": "Grades 1–5", "sub": "Ages 6–11 · 60 min"}},
+      "groups": {
+        "prek": {
+          "label": "Pre-K & Kindergarten",
+          "sub": "Ages 3–5 · 45 min"
+        },
+        "elem": {
+          "label": "Grades 1–5",
+          "sub": "Ages 6–11 · 60 min"
+        }
+      },
       "prek": [
-        {"time": "0–10 MIN", "tag": "Opening Game", "title": "Pass the Coach", "space": "Circle, 8 yd radius", "desc": "Players in a circle, coach in the middle. Pass to coach, coach passes back. Coach calls out names — \"good job Sammy!\" Tons of touches.", "focus": ["Inside-of-the-foot pass", "Watch the ball into your foot", "Eye contact with coach"]},
-        {"time": "10–25 MIN", "tag": "Lesson 1", "title": "Pass & Run", "space": "Pairs, 8 yd channels", "desc": "Partner A passes to partner B, then immediately runs to a new spot. Partner B passes it back to the new spot. Build the habit of moving after passing.", "focus": ["Pass and go — don't stand still", "Find your partner with your eyes", "Stay light on your feet"]},
-        {"time": "25–35 MIN", "tag": "Lesson 2", "title": "Pass Through the Gate", "space": "Cone gates, pairs", "desc": "Multiple cone gates scattered. Pairs pass through as many as they can in a minute. Counting goals together = teamwork.", "focus": ["Pick a target — aim", "Move to a new gate together", "Cheer for partner"]},
-        {"time": "35–45 MIN", "tag": "Scrimmage", "title": "Everyone Scores Mini Game", "space": "20x15 yd, two small goals", "desc": "Small-sided. Coach calls out great passes — \"that was a great pass!\" Reinforces the habit gently in live play.", "focus": ["Try one pass per attack", "Run to support a teammate", "Have fun"]}
+        {
+          "time": "0–10 MIN",
+          "tag": "Opening Game",
+          "title": "Pass the Coach",
+          "space": "Circle, 8 yd radius",
+          "desc": "Players in a circle, coach in the middle. Pass to coach, coach passes back. Coach calls out names — \"good job Sammy!\" Tons of touches.",
+          "focus": [
+            "Inside-of-the-foot pass",
+            "Watch the ball into your foot",
+            "Eye contact with coach"
+          ]
+        },
+        {
+          "time": "10–25 MIN",
+          "tag": "Lesson 1",
+          "title": "Pass & Run",
+          "space": "Pairs, 8 yd channels",
+          "desc": "Partner A passes to partner B, then immediately runs to a new spot. Partner B passes it back to the new spot. Build the habit of moving after passing.",
+          "focus": [
+            "Pass and go — don't stand still",
+            "Find your partner with your eyes",
+            "Stay light on your feet"
+          ]
+        },
+        {
+          "time": "25–35 MIN",
+          "tag": "Lesson 2",
+          "title": "Pass Through the Gate",
+          "space": "Cone gates, pairs",
+          "desc": "Multiple cone gates scattered. Pairs pass through as many as they can in a minute. Counting goals together = teamwork.",
+          "focus": [
+            "Pick a target — aim",
+            "Move to a new gate together",
+            "Cheer for partner"
+          ]
+        },
+        {
+          "time": "35–45 MIN",
+          "tag": "Scrimmage",
+          "title": "Everyone Scores Mini Game",
+          "space": "20x15 yd, two small goals",
+          "desc": "Small-sided. Coach calls out great passes — \"that was a great pass!\" Reinforces the habit gently in live play.",
+          "focus": [
+            "Try one pass per attack",
+            "Run to support a teammate",
+            "Have fun"
+          ]
+        }
       ],
       "elem": [
-        {"time": "0–10 MIN", "tag": "Opening Game", "title": "3-Team Possession", "space": "20x20 yd grid", "desc": "Three teams of 3. Two teams combine to keep the ball from the third. Loser rotates in. Fast, fun, lots of passing reps.", "focus": ["Move after you pass", "Quick decisions", "Find the open teammate"]},
-        {"time": "10–30 MIN", "tag": "Lesson 1", "title": "Give-and-Go (Wall Pass)", "space": "Pairs, 12 yd channels", "desc": "Player A passes to player B, runs past defender, B plays it back into A's path. The classic 1-2. Walk through, then add a defender.", "focus": ["Sharp pass to feet", "Run past the defender", "First-time return pass"]},
-        {"time": "30–45 MIN", "tag": "Lesson 2", "title": "Combination to Goal", "space": "25x15 yd attacking zone", "desc": "2v1 attacking a real goal. Use the give-and-go to break the defender and finish. Real game-speed reps.", "focus": ["Use the wall pass to break pressure", "Finish at the end", "Communicate with your partner"]},
-        {"time": "45–60 MIN", "tag": "Scrimmage", "title": "Small-Sided Scrimmage", "space": "30x20 yd, two real goals", "desc": "4v4 or 5v5. Coach challenge: at least one give-and-go combination per goal scored. Builds it into game habit.", "focus": ["Link up with teammates", "Move into space after passing", "Compete and have fun"]}
+        {
+          "time": "0–10 MIN",
+          "tag": "Opening Game",
+          "title": "3-Team Possession",
+          "space": "20x20 yd grid",
+          "desc": "Three teams of 3. Two teams combine to keep the ball from the third. Loser rotates in. Fast, fun, lots of passing reps.",
+          "focus": [
+            "Move after you pass",
+            "Quick decisions",
+            "Find the open teammate"
+          ]
+        },
+        {
+          "time": "10–30 MIN",
+          "tag": "Lesson 1",
+          "title": "Give-and-Go (Wall Pass)",
+          "space": "Pairs, 12 yd channels",
+          "desc": "Player A passes to player B, runs past defender, B plays it back into A's path. The classic 1-2. Walk through, then add a defender.",
+          "focus": [
+            "Sharp pass to feet",
+            "Run past the defender",
+            "First-time return pass"
+          ]
+        },
+        {
+          "time": "30–45 MIN",
+          "tag": "Lesson 2",
+          "title": "Combination to Goal",
+          "space": "25x15 yd attacking zone",
+          "desc": "2v1 attacking a real goal. Use the give-and-go to break the defender and finish. Real game-speed reps.",
+          "focus": [
+            "Use the wall pass to break pressure",
+            "Finish at the end",
+            "Communicate with your partner"
+          ]
+        },
+        {
+          "time": "45–60 MIN",
+          "tag": "Scrimmage",
+          "title": "Small-Sided Scrimmage",
+          "space": "30x20 yd, two real goals",
+          "desc": "4v4 or 5v5. Coach challenge: at least one give-and-go combination per goal scored. Builds it into game habit.",
+          "focus": [
+            "Link up with teammates",
+            "Move into space after passing",
+            "Compete and have fun"
+          ]
+        }
       ]
     },
     {
@@ -121,137 +703,1611 @@
       "label": "Week 7 — Game Application & Celebration",
       "location": "Sanborn Elementary School Lower Field, Andover, MA",
       "time": "5:50–6:50 PM (Mon & Fri)",
-      "groups": {"prek": {"label": "Pre-K & Kindergarten", "sub": "Ages 3–5 · 45 min"}, "elem": {"label": "Grades 1–5", "sub": "Ages 6–11 · 60 min"}},
+      "groups": {
+        "prek": {
+          "label": "Pre-K & Kindergarten",
+          "sub": "Ages 3–5 · 45 min"
+        },
+        "elem": {
+          "label": "Grades 1–5",
+          "sub": "Ages 6–11 · 60 min"
+        }
+      },
       "prek": [
-        {"time": "0–10 MIN", "tag": "Opening Game", "title": "Coach's Choice Warm-Up", "space": "15x15 yd grid", "desc": "Kids vote between Red Light Green Light, Follow the Coach, or Pass the Coach. Their favorite from the season. Big energy, big smiles.", "focus": ["Touches on the ball", "Smiles and laughs", "Be ready to learn"]},
-        {"time": "10–25 MIN", "tag": "Lesson 1", "title": "Skills Showcase", "space": "Personal space, 1 ball each", "desc": "Kids show what they've learned: toe taps, stops, passes. Coach calls out names and gives every kid a \"superstar move\" to perform. Confidence builder.", "focus": ["Try your favorite skill", "Show off — it's okay!", "Cheer for each other"]},
-        {"time": "25–35 MIN", "tag": "Lesson 2", "title": "Pass & Shoot Combo", "space": "10 yd to small goal", "desc": "Pass to coach, coach passes back, player shoots at the goal. Combines passing and shooting from the season. Lots of celebrations.", "focus": ["Pass first, then shoot", "Take the shot when it comes", "High-five after each goal"]},
-        {"time": "35–45 MIN", "tag": "Scrimmage", "title": "Everyone Scores Celebration Game", "space": "20x15 yd, two small goals", "desc": "Last small-sided game of the season. Every kid scores at least twice. Coach celebrates each goal like the World Cup final.", "focus": ["Have fun", "Cheer for every goal", "End the season smiling"]}
+        {
+          "time": "0–10 MIN",
+          "tag": "Opening Game",
+          "title": "Coach's Choice Warm-Up",
+          "space": "15x15 yd grid",
+          "desc": "Kids vote between Red Light Green Light, Follow the Coach, or Pass the Coach. Their favorite from the season. Big energy, big smiles.",
+          "focus": [
+            "Touches on the ball",
+            "Smiles and laughs",
+            "Be ready to learn"
+          ]
+        },
+        {
+          "time": "10–25 MIN",
+          "tag": "Lesson 1",
+          "title": "Skills Showcase",
+          "space": "Personal space, 1 ball each",
+          "desc": "Kids show what they've learned: toe taps, stops, passes. Coach calls out names and gives every kid a \"superstar move\" to perform. Confidence builder.",
+          "focus": [
+            "Try your favorite skill",
+            "Show off — it's okay!",
+            "Cheer for each other"
+          ]
+        },
+        {
+          "time": "25–35 MIN",
+          "tag": "Lesson 2",
+          "title": "Pass & Shoot Combo",
+          "space": "10 yd to small goal",
+          "desc": "Pass to coach, coach passes back, player shoots at the goal. Combines passing and shooting from the season. Lots of celebrations.",
+          "focus": [
+            "Pass first, then shoot",
+            "Take the shot when it comes",
+            "High-five after each goal"
+          ]
+        },
+        {
+          "time": "35–45 MIN",
+          "tag": "Scrimmage",
+          "title": "Everyone Scores Celebration Game",
+          "space": "20x15 yd, two small goals",
+          "desc": "Last small-sided game of the season. Every kid scores at least twice. Coach celebrates each goal like the World Cup final.",
+          "focus": [
+            "Have fun",
+            "Cheer for every goal",
+            "End the season smiling"
+          ]
+        }
       ],
       "elem": [
-        {"time": "0–10 MIN", "tag": "Opening Game", "title": "World Cup Knockout", "space": "20x20 yd grid", "desc": "Pairs play 1v1. Winner stays, loser is out. Tournament-style bracket. Players' favorite competitive game.", "focus": ["Compete on every play", "Use moves from the season", "Win the duel"]},
-        {"time": "10–30 MIN", "tag": "Lesson 1", "title": "Free Play with a Theme", "space": "Two halves of the field", "desc": "Coach picks a theme from the season — passing, driving, finishing, 1v1, combinations — and players run through it one last time at full speed. Mastery rep.", "focus": ["Apply the season's skills", "Game speed, game pressure", "Coach-coach the rep"]},
-        {"time": "30–45 MIN", "tag": "Lesson 2", "title": "Position-Based Play", "space": "Half-field tactical zone", "desc": "Quick chalk talk on positions — striker, midfielder, defender, goalie. Walk through where each goes. Players try a new position they haven't played.", "focus": ["Where do I go without the ball?", "Stay in your position's zone", "Learn a new role"]},
-        {"time": "45–60 MIN", "tag": "Scrimmage", "title": "Season Finale Scrimmage", "space": "Full available field, two real goals", "desc": "Final scrimmage. Real positions, real goals. Coach celebrates great moments throughout — passes, runs, defending, finishes. End-of-season vibes.", "focus": ["Apply everything", "Play with joy", "Celebrate teammates"]}
+        {
+          "time": "0–10 MIN",
+          "tag": "Opening Game",
+          "title": "World Cup Knockout",
+          "space": "20x20 yd grid",
+          "desc": "Pairs play 1v1. Winner stays, loser is out. Tournament-style bracket. Players' favorite competitive game.",
+          "focus": [
+            "Compete on every play",
+            "Use moves from the season",
+            "Win the duel"
+          ]
+        },
+        {
+          "time": "10–30 MIN",
+          "tag": "Lesson 1",
+          "title": "Free Play with a Theme",
+          "space": "Two halves of the field",
+          "desc": "Coach picks a theme from the season — passing, driving, finishing, 1v1, combinations — and players run through it one last time at full speed. Mastery rep.",
+          "focus": [
+            "Apply the season's skills",
+            "Game speed, game pressure",
+            "Coach-coach the rep"
+          ]
+        },
+        {
+          "time": "30–45 MIN",
+          "tag": "Lesson 2",
+          "title": "Position-Based Play",
+          "space": "Half-field tactical zone",
+          "desc": "Quick chalk talk on positions — striker, midfielder, defender, goalie. Walk through where each goes. Players try a new position they haven't played.",
+          "focus": [
+            "Where do I go without the ball?",
+            "Stay in your position's zone",
+            "Learn a new role"
+          ]
+        },
+        {
+          "time": "45–60 MIN",
+          "tag": "Scrimmage",
+          "title": "Season Finale Scrimmage",
+          "space": "Full available field, two real goals",
+          "desc": "Final scrimmage. Real positions, real goals. Coach celebrates great moments throughout — passes, runs, defending, finishes. End-of-season vibes.",
+          "focus": [
+            "Apply everything",
+            "Play with joy",
+            "Celebrate teammates"
+          ]
+        }
       ]
     },
     {
       "weekOf": "2026-07-06",
       "label": "Week 1 — Ball Mastery & First Touch",
-      "groups": {"prek": {"label": "Grades K–5", "sub": "6:00–6:45 PM · 45 min"}, "elem": {"label": "Grades 6–8", "sub": "6:45–7:30 PM · 45 min"}},
+      "groups": {
+        "prek": {
+          "label": "Grades K–5",
+          "sub": "6:00–6:45 PM · 45 min"
+        },
+        "elem": {
+          "label": "Grades 6–8",
+          "sub": "6:45–7:30 PM · 45 min"
+        }
+      },
       "prek": [
-        {"time": "0–10 MIN", "tag": "Opening Game", "title": "Red Light, Green Light — Big Field Edition", "space": "20x20 yd grid", "desc": "Every player gets a ball on our brand-new full field. \"Green light\" — dribble forward. \"Red light\" — freeze with a foot on top of the ball. \"Yellow light\" — slow-motion dribbling. Listening, control, and confidence to kick off the summer.", "focus": ["Soft touches with the inside of the foot", "Stop the ball — foot on top", "Eyes up between touches"]},
-        {"time": "10–22 MIN", "tag": "Lesson 1", "title": "Toe Taps, Bells & Sole Rolls", "space": "Personal space, 1 ball each", "desc": "Ball-mastery circuit: toe taps on top of the ball, side-to-side \"bells\" between the feet, then rolling the ball with the sole. 30 seconds per move, coach counts touches out loud. Building the feel that everything else grows from.", "focus": ["Light, quick touches — stay on your toes", "Both feet, every move", "Rhythm and balance"]},
-        {"time": "22–33 MIN", "tag": "Lesson 2", "title": "Catch the Rolling Ball", "space": "Pairs, 6 yd apart", "desc": "Partner rolls the ball. Player cushions it softly with the inside of the foot — like catching an egg — then dribbles two touches and passes it back. First touch made simple and fun.", "focus": ["Soft foot — let the ball 'land'", "First touch out in front, not stuck under you", "Watch the ball into your foot"]},
-        {"time": "33–45 MIN", "tag": "Scrimmage", "title": "5v5 on Proper Goals", "space": "35x25 yd, two proper goals", "desc": "Our first big-field scrimmage of the summer — 5v5 with real full-size goals for the first time! Coach makes sure every kid gets a shot on the big net. Goals celebrated loudly.", "focus": ["Keep your first touch close in the game", "Shoot at the big goal — it's huge!", "Cheer for teammates"]}
+        {
+          "time": "0–10 MIN",
+          "tag": "Opening Game",
+          "title": "Red Light, Green Light — Big Field Edition",
+          "space": "20x20 yd grid",
+          "desc": "Every player gets a ball on our brand-new full field. \"Green light\" — dribble forward. \"Red light\" — freeze with a foot on top of the ball. \"Yellow light\" — slow-motion dribbling. Listening, control, and confidence to kick off the summer.",
+          "focus": [
+            "Soft touches with the inside of the foot",
+            "Stop the ball — foot on top",
+            "Eyes up between touches"
+          ]
+        },
+        {
+          "time": "10–22 MIN",
+          "tag": "Lesson 1",
+          "title": "Toe Taps, Bells & Sole Rolls",
+          "space": "Personal space, 1 ball each",
+          "desc": "Ball-mastery circuit: toe taps on top of the ball, side-to-side \"bells\" between the feet, then rolling the ball with the sole. 30 seconds per move, coach counts touches out loud. Building the feel that everything else grows from.",
+          "focus": [
+            "Light, quick touches — stay on your toes",
+            "Both feet, every move",
+            "Rhythm and balance"
+          ]
+        },
+        {
+          "time": "22–33 MIN",
+          "tag": "Lesson 2",
+          "title": "Catch the Rolling Ball",
+          "space": "Pairs, 6 yd apart",
+          "desc": "Partner rolls the ball. Player cushions it softly with the inside of the foot — like catching an egg — then dribbles two touches and passes it back. First touch made simple and fun.",
+          "focus": [
+            "Soft foot — let the ball 'land'",
+            "First touch out in front, not stuck under you",
+            "Watch the ball into your foot"
+          ]
+        },
+        {
+          "time": "33–45 MIN",
+          "tag": "Scrimmage",
+          "title": "5v5 on Proper Goals",
+          "space": "35x25 yd, two proper goals",
+          "desc": "Our first big-field scrimmage of the summer — 5v5 with real full-size goals for the first time! Coach makes sure every kid gets a shot on the big net. Goals celebrated loudly.",
+          "focus": [
+            "Keep your first touch close in the game",
+            "Shoot at the big goal — it's huge!",
+            "Cheer for teammates"
+          ]
+        }
       ],
       "elem": [
-        {"time": "0–10 MIN", "tag": "Opening Game", "title": "Ball Mastery Gauntlet", "space": "25x25 yd grid", "desc": "Everyone dribbling in the grid. Coach calls surfaces — inside only, outside only, sole rolls, pull-back turns — while players avoid traffic. Last call: game speed. Sets a summer standard of comfort on the ball.", "focus": ["All four surfaces of the foot", "Head up while dribbling in traffic", "Sharp change of speed on command"]},
-        {"time": "10–22 MIN", "tag": "Lesson 1", "title": "First Touch Out of the Air & Off the Ground", "space": "Pairs, 8 yd apart", "desc": "Partner serves firm ground passes, then light tosses. Receiver kills the ball with one touch — inside of foot for ground balls, thigh or laces cushion for tosses — and plays back in two touches. Full field means real space to punish a bad touch, so we make the first touch elite.", "focus": ["Cushion — pull the surface back on contact", "First touch away from imaginary pressure", "Get in line with the flight of the ball"]},
-        {"time": "22–33 MIN", "tag": "Lesson 2", "title": "Receive–Turn–Drive", "space": "15x10 yd channels, groups of 3", "desc": "Server passes in, receiver checks to the ball, opens the body on the first touch, turns, and drives 10 yards to the end of the channel. Add a shadow defender behind the receiver to force a real scan before receiving.", "focus": ["Scan over your shoulder before the ball arrives", "Open your hips — receive across your body", "Explode into space after the turn"]},
-        {"time": "33–45 MIN", "tag": "Scrimmage", "title": "7v7 Big-Field Scrimmage", "space": "50x35 yd, two proper goals", "desc": "First large-format scrimmage of the season — 7v7 (or 6v6) on the full outdoor field with proper goals and goalkeepers. Coach rule: clean first touch before every pass or shot. Feel the bigger space and longer passes.", "focus": ["First touch sets up your next action", "Use the width of the big field", "Compete, communicate, enjoy the space"]}
-      ]
+        {
+          "time": "0–10 MIN",
+          "tag": "Opening Game",
+          "title": "Ball Mastery Gauntlet",
+          "space": "25x25 yd grid",
+          "desc": "Everyone dribbling in the grid. Coach calls surfaces — inside only, outside only, sole rolls, pull-back turns — while players avoid traffic. Last call: game speed. Sets a summer standard of comfort on the ball.",
+          "focus": [
+            "All four surfaces of the foot",
+            "Head up while dribbling in traffic",
+            "Sharp change of speed on command"
+          ]
+        },
+        {
+          "time": "10–22 MIN",
+          "tag": "Lesson 1",
+          "title": "First Touch Out of the Air & Off the Ground",
+          "space": "Pairs, 8 yd apart",
+          "desc": "Partner serves firm ground passes, then light tosses. Receiver kills the ball with one touch — inside of foot for ground balls, thigh or laces cushion for tosses — and plays back in two touches. Full field means real space to punish a bad touch, so we make the first touch elite.",
+          "focus": [
+            "Cushion — pull the surface back on contact",
+            "First touch away from imaginary pressure",
+            "Get in line with the flight of the ball"
+          ]
+        },
+        {
+          "time": "22–33 MIN",
+          "tag": "Lesson 2",
+          "title": "Receive–Turn–Drive",
+          "space": "15x10 yd channels, groups of 3",
+          "desc": "Server passes in, receiver checks to the ball, opens the body on the first touch, turns, and drives 10 yards to the end of the channel. Add a shadow defender behind the receiver to force a real scan before receiving.",
+          "focus": [
+            "Scan over your shoulder before the ball arrives",
+            "Open your hips — receive across your body",
+            "Explode into space after the turn"
+          ]
+        },
+        {
+          "time": "33–45 MIN",
+          "tag": "Scrimmage",
+          "title": "7v7 Big-Field Scrimmage",
+          "space": "50x35 yd, two proper goals",
+          "desc": "First large-format scrimmage of the season — 7v7 (or 6v6) on the full outdoor field with proper goals and goalkeepers. Coach rule: clean first touch before every pass or shot. Feel the bigger space and longer passes.",
+          "focus": [
+            "First touch sets up your next action",
+            "Use the width of the big field",
+            "Compete, communicate, enjoy the space"
+          ]
+        }
+      ],
+      "location": "West Elementary School, Andover, MA",
+      "time": "Thursdays · K–5 6:00–6:45 PM · Gr. 6–8 6:45–7:30 PM"
     },
     {
       "weekOf": "2026-07-13",
       "label": "Week 2 — Passing & Receiving",
-      "groups": {"prek": {"label": "Grades K–5", "sub": "6:00–6:45 PM · 45 min"}, "elem": {"label": "Grades 6–8", "sub": "6:45–7:30 PM · 45 min"}},
+      "groups": {
+        "prek": {
+          "label": "Grades K–5",
+          "sub": "6:00–6:45 PM · 45 min"
+        },
+        "elem": {
+          "label": "Grades 6–8",
+          "sub": "6:45–7:30 PM · 45 min"
+        }
+      },
       "prek": [
-        {"time": "0–10 MIN", "tag": "Opening Game", "title": "Pass the Coach", "space": "Circle, 10 yd radius", "desc": "Players in a circle around the coach, each with a ball. Pass to the coach, coach passes it back with your name and a high-five. Tons of reps of the inside-of-the-foot pass right away.", "focus": ["Plant foot beside the ball", "Inside of the foot — the 'passing foot'", "Watch the ball into your foot"]},
-        {"time": "10–22 MIN", "tag": "Lesson 1", "title": "Stop & Pass", "space": "Pairs, 6 yd apart", "desc": "Partner passes, player stops the ball with the sole, then passes back with the inside of the foot. Strict two-step rhythm: stop... pass. As pairs improve, take away the stop — one-touch challenge!", "focus": ["Stop with the bottom of the foot", "Push through the middle of the ball", "Eye contact with your partner"]},
-        {"time": "22–33 MIN", "tag": "Lesson 2", "title": "Gate Passing Adventure", "space": "30x20 yd, 8 cone gates", "desc": "Cone gates scattered across our big field. Pairs pass through as many different gates as they can in 90 seconds, then try to beat their score. Passing plus moving together — sneaky teamwork practice.", "focus": ["Aim — pick your gate before you pass", "Right pace — partner shouldn't chase it", "Move to a new gate together"]},
-        {"time": "33–45 MIN", "tag": "Scrimmage", "title": "5v5 on Proper Goals", "space": "35x25 yd, two proper goals", "desc": "5v5 on the big goals. Coach rule this week: try one pass before shooting. Every pass that leads to a shot gets a loud \"great pass!\" from the coach.", "focus": ["Pass to a teammate when you can", "Run to support after you pass", "Celebrate goals AND assists"]}
+        {
+          "time": "0–10 MIN",
+          "tag": "Opening Game",
+          "title": "Pass the Coach",
+          "space": "Circle, 10 yd radius",
+          "desc": "Players in a circle around the coach, each with a ball. Pass to the coach, coach passes it back with your name and a high-five. Tons of reps of the inside-of-the-foot pass right away.",
+          "focus": [
+            "Plant foot beside the ball",
+            "Inside of the foot — the 'passing foot'",
+            "Watch the ball into your foot"
+          ]
+        },
+        {
+          "time": "10–22 MIN",
+          "tag": "Lesson 1",
+          "title": "Stop & Pass",
+          "space": "Pairs, 6 yd apart",
+          "desc": "Partner passes, player stops the ball with the sole, then passes back with the inside of the foot. Strict two-step rhythm: stop... pass. As pairs improve, take away the stop — one-touch challenge!",
+          "focus": [
+            "Stop with the bottom of the foot",
+            "Push through the middle of the ball",
+            "Eye contact with your partner"
+          ]
+        },
+        {
+          "time": "22–33 MIN",
+          "tag": "Lesson 2",
+          "title": "Gate Passing Adventure",
+          "space": "30x20 yd, 8 cone gates",
+          "desc": "Cone gates scattered across our big field. Pairs pass through as many different gates as they can in 90 seconds, then try to beat their score. Passing plus moving together — sneaky teamwork practice.",
+          "focus": [
+            "Aim — pick your gate before you pass",
+            "Right pace — partner shouldn't chase it",
+            "Move to a new gate together"
+          ]
+        },
+        {
+          "time": "33–45 MIN",
+          "tag": "Scrimmage",
+          "title": "5v5 on Proper Goals",
+          "space": "35x25 yd, two proper goals",
+          "desc": "5v5 on the big goals. Coach rule this week: try one pass before shooting. Every pass that leads to a shot gets a loud \"great pass!\" from the coach.",
+          "focus": [
+            "Pass to a teammate when you can",
+            "Run to support after you pass",
+            "Celebrate goals AND assists"
+          ]
+        }
       ],
       "elem": [
-        {"time": "0–10 MIN", "tag": "Opening Game", "title": "4-Corner Passing Race", "space": "20x20 yd square, groups of 4–5", "desc": "One player per cone plus one chaser in the middle. Pass around the square while the chaser hunts the ball. Two-touch max. Switch the chaser on every giveaway. Pressure passing from minute one.", "focus": ["Pass away from the chaser's run", "Crisp weight — passes that beat pressure", "Receive on the back foot, ready to play"]},
-        {"time": "10–22 MIN", "tag": "Lesson 1", "title": "Pass & Move Triangles", "space": "12x12 yd triangles, groups of 3", "desc": "Pass to the next cone, sprint to the empty cone. Then flip direction on the coach's call so players receive on the other foot. Finish with a two-touch time trial — most completed passes in 60 seconds wins.", "focus": ["Pass and move — never admire your pass", "Open body shape to see two cones at once", "Both feet, both directions"]},
-        {"time": "22–33 MIN", "tag": "Lesson 2", "title": "3v1 Rondo to Break the Line", "space": "12x12 yd boxes", "desc": "Three attackers keep the ball from one defender. A \"split pass\" through the defender counts double. Defender out after two wins or 45 seconds. Real decisions: when to play safe around, when to play brave through.", "focus": ["Angle of support — give the passer two options", "Disguise the split pass", "First touch away from the defender"]},
-        {"time": "33–45 MIN", "tag": "Scrimmage", "title": "7v7 Big-Field Scrimmage", "space": "50x35 yd, two proper goals", "desc": "7v7 on the full field with proper goals. Coach rule: every goal must follow at least two completed passes. The bigger field rewards switching play — coach highlights every long diagonal that finds space.", "focus": ["Look for the pass before the dribble", "Switch the field when one side is crowded", "Move after you pass — always"]}
-      ]
+        {
+          "time": "0–10 MIN",
+          "tag": "Opening Game",
+          "title": "4-Corner Passing Race",
+          "space": "20x20 yd square, groups of 4–5",
+          "desc": "One player per cone plus one chaser in the middle. Pass around the square while the chaser hunts the ball. Two-touch max. Switch the chaser on every giveaway. Pressure passing from minute one.",
+          "focus": [
+            "Pass away from the chaser's run",
+            "Crisp weight — passes that beat pressure",
+            "Receive on the back foot, ready to play"
+          ]
+        },
+        {
+          "time": "10–22 MIN",
+          "tag": "Lesson 1",
+          "title": "Pass & Move Triangles",
+          "space": "12x12 yd triangles, groups of 3",
+          "desc": "Pass to the next cone, sprint to the empty cone. Then flip direction on the coach's call so players receive on the other foot. Finish with a two-touch time trial — most completed passes in 60 seconds wins.",
+          "focus": [
+            "Pass and move — never admire your pass",
+            "Open body shape to see two cones at once",
+            "Both feet, both directions"
+          ]
+        },
+        {
+          "time": "22–33 MIN",
+          "tag": "Lesson 2",
+          "title": "3v1 Rondo to Break the Line",
+          "space": "12x12 yd boxes",
+          "desc": "Three attackers keep the ball from one defender. A \"split pass\" through the defender counts double. Defender out after two wins or 45 seconds. Real decisions: when to play safe around, when to play brave through.",
+          "focus": [
+            "Angle of support — give the passer two options",
+            "Disguise the split pass",
+            "First touch away from the defender"
+          ]
+        },
+        {
+          "time": "33–45 MIN",
+          "tag": "Scrimmage",
+          "title": "7v7 Big-Field Scrimmage",
+          "space": "50x35 yd, two proper goals",
+          "desc": "7v7 on the full field with proper goals. Coach rule: every goal must follow at least two completed passes. The bigger field rewards switching play — coach highlights every long diagonal that finds space.",
+          "focus": [
+            "Look for the pass before the dribble",
+            "Switch the field when one side is crowded",
+            "Move after you pass — always"
+          ]
+        }
+      ],
+      "location": "West Elementary School, Andover, MA",
+      "time": "Thursdays · K–5 6:00–6:45 PM · Gr. 6–8 6:45–7:30 PM"
     },
     {
       "weekOf": "2026-07-20",
       "label": "Week 3 — Dribbling & 1v1 Moves",
-      "groups": {"prek": {"label": "Grades K–5", "sub": "6:00–6:45 PM · 45 min"}, "elem": {"label": "Grades 6–8", "sub": "6:45–7:30 PM · 45 min"}},
+      "groups": {
+        "prek": {
+          "label": "Grades K–5",
+          "sub": "6:00–6:45 PM · 45 min"
+        },
+        "elem": {
+          "label": "Grades 6–8",
+          "sub": "6:45–7:30 PM · 45 min"
+        }
+      },
       "prek": [
-        {"time": "0–10 MIN", "tag": "Opening Game", "title": "Sharks & Minnows", "space": "20x20 yd grid", "desc": "Everyone gets a ball except 1–2 sharks. Sharks try to kick the minnows' balls out of the grid. Last minnow standing wins and becomes a shark. Dribbling under (friendly) pressure from the first whistle.", "focus": ["Keep the ball close when a shark is near", "Change direction to escape", "Head up — see the sharks coming"]},
-        {"time": "10–22 MIN", "tag": "Lesson 1", "title": "Superhero Moves — The Pull-Back & The Cut", "space": "10 yd lanes, 1 ball each", "desc": "Two \"superhero moves\": the pull-back (sole drags the ball back, spin away) and the inside cut (chop the ball across your body). Walk-through, then slow-motion, then fast. Coach gives each move a superhero name the kids pick.", "focus": ["Sole on top for the pull-back", "Big chop across the body for the cut", "Go fast AFTER the move"]},
-        {"time": "22–33 MIN", "tag": "Lesson 2", "title": "Beat the Coach", "space": "8x8 yd boxes", "desc": "Coach (or a helper) is a friendly, slow-motion defender. Players take turns using a superhero move to get past and dribble to the far line. Every successful move gets a celebration. Builds the courage to take someone on.", "focus": ["Try your move — don't just kick and run", "Keep the ball close through the move", "Accelerate past the defender"]},
-        {"time": "33–45 MIN", "tag": "Scrimmage", "title": "5v5 on Proper Goals", "space": "35x25 yd, two proper goals", "desc": "5v5 big-field game. Coach cheers loudest for anyone brave enough to try a superhero move — even when it doesn't work. Bravery on the ball is the win this week.", "focus": ["Try to dribble past someone", "Don't give up if you lose it — chase back", "Cheer for brave moves"]}
+        {
+          "time": "0–10 MIN",
+          "tag": "Opening Game",
+          "title": "Sharks & Minnows",
+          "space": "20x20 yd grid",
+          "desc": "Everyone gets a ball except 1–2 sharks. Sharks try to kick the minnows' balls out of the grid. Last minnow standing wins and becomes a shark. Dribbling under (friendly) pressure from the first whistle.",
+          "focus": [
+            "Keep the ball close when a shark is near",
+            "Change direction to escape",
+            "Head up — see the sharks coming"
+          ]
+        },
+        {
+          "time": "10–22 MIN",
+          "tag": "Lesson 1",
+          "title": "Superhero Moves — The Pull-Back & The Cut",
+          "space": "10 yd lanes, 1 ball each",
+          "desc": "Two \"superhero moves\": the pull-back (sole drags the ball back, spin away) and the inside cut (chop the ball across your body). Walk-through, then slow-motion, then fast. Coach gives each move a superhero name the kids pick.",
+          "focus": [
+            "Sole on top for the pull-back",
+            "Big chop across the body for the cut",
+            "Go fast AFTER the move"
+          ]
+        },
+        {
+          "time": "22–33 MIN",
+          "tag": "Lesson 2",
+          "title": "Beat the Coach",
+          "space": "8x8 yd boxes",
+          "desc": "Coach (or a helper) is a friendly, slow-motion defender. Players take turns using a superhero move to get past and dribble to the far line. Every successful move gets a celebration. Builds the courage to take someone on.",
+          "focus": [
+            "Try your move — don't just kick and run",
+            "Keep the ball close through the move",
+            "Accelerate past the defender"
+          ]
+        },
+        {
+          "time": "33–45 MIN",
+          "tag": "Scrimmage",
+          "title": "5v5 on Proper Goals",
+          "space": "35x25 yd, two proper goals",
+          "desc": "5v5 big-field game. Coach cheers loudest for anyone brave enough to try a superhero move — even when it doesn't work. Bravery on the ball is the win this week.",
+          "focus": [
+            "Try to dribble past someone",
+            "Don't give up if you lose it — chase back",
+            "Cheer for brave moves"
+          ]
+        }
       ],
       "elem": [
-        {"time": "0–10 MIN", "tag": "Opening Game", "title": "1v1 King of the Hill", "space": "10x10 yd boxes", "desc": "Rapid-fire 1v1s — dribble across your opponent's line to win. Winner stays on, loser rotates. 30-second rounds, no breaks. High-rep dueling to set the tone.", "focus": ["Win your first touch", "Attack the defender's front foot", "Compete on every single rep"]},
-        {"time": "10–22 MIN", "tag": "Lesson 1", "title": "Three Moves to Beat a Defender", "space": "12 yd lanes with a mannequin cone", "desc": "Scissor, stepover, and the inside-outside cut. Slow walk-through for mechanics, then full speed at a cone \"defender\", then against a passive partner. Each player picks a go-to move by the end.", "focus": ["Sell the fake with your whole body", "Big explosive touch out of the move", "Change of pace is the real move"]},
-        {"time": "22–33 MIN", "tag": "Lesson 2", "title": "1v1 to Twin Gates", "space": "15x12 yd boxes, 2 gate goals per box", "desc": "Attacker faces a live defender and can score through EITHER of two cone gates on the endline. Forces a real decision: beat the defender to the left gate or the right? Rotate roles every rep, count wins.", "focus": ["Read the defender's hips, attack the open side", "Use your go-to move at speed", "Shield and re-attack if the first move fails"]},
-        {"time": "33–45 MIN", "tag": "Scrimmage", "title": "7v7 Big-Field Scrimmage", "space": "50x35 yd, two proper goals", "desc": "7v7 with proper goals. Bonus point for any goal that comes after a successful 1v1 take-on. The full field gives real space to run at defenders — coach demands bravery in the attacking half.", "focus": ["Take defenders on in the attacking third", "Dribble into space, pass under pressure", "Recover hard when you lose it"]}
-      ]
+        {
+          "time": "0–10 MIN",
+          "tag": "Opening Game",
+          "title": "1v1 King of the Hill",
+          "space": "10x10 yd boxes",
+          "desc": "Rapid-fire 1v1s — dribble across your opponent's line to win. Winner stays on, loser rotates. 30-second rounds, no breaks. High-rep dueling to set the tone.",
+          "focus": [
+            "Win your first touch",
+            "Attack the defender's front foot",
+            "Compete on every single rep"
+          ]
+        },
+        {
+          "time": "10–22 MIN",
+          "tag": "Lesson 1",
+          "title": "Three Moves to Beat a Defender",
+          "space": "12 yd lanes with a mannequin cone",
+          "desc": "Scissor, stepover, and the inside-outside cut. Slow walk-through for mechanics, then full speed at a cone \"defender\", then against a passive partner. Each player picks a go-to move by the end.",
+          "focus": [
+            "Sell the fake with your whole body",
+            "Big explosive touch out of the move",
+            "Change of pace is the real move"
+          ]
+        },
+        {
+          "time": "22–33 MIN",
+          "tag": "Lesson 2",
+          "title": "1v1 to Twin Gates",
+          "space": "15x12 yd boxes, 2 gate goals per box",
+          "desc": "Attacker faces a live defender and can score through EITHER of two cone gates on the endline. Forces a real decision: beat the defender to the left gate or the right? Rotate roles every rep, count wins.",
+          "focus": [
+            "Read the defender's hips, attack the open side",
+            "Use your go-to move at speed",
+            "Shield and re-attack if the first move fails"
+          ]
+        },
+        {
+          "time": "33–45 MIN",
+          "tag": "Scrimmage",
+          "title": "7v7 Big-Field Scrimmage",
+          "space": "50x35 yd, two proper goals",
+          "desc": "7v7 with proper goals. Bonus point for any goal that comes after a successful 1v1 take-on. The full field gives real space to run at defenders — coach demands bravery in the attacking half.",
+          "focus": [
+            "Take defenders on in the attacking third",
+            "Dribble into space, pass under pressure",
+            "Recover hard when you lose it"
+          ]
+        }
+      ],
+      "location": "West Elementary School, Andover, MA",
+      "time": "Thursdays · K–5 6:00–6:45 PM · Gr. 6–8 6:45–7:30 PM"
     },
     {
       "weekOf": "2026-07-27",
       "label": "Week 4 — Shooting & Finishing",
-      "groups": {"prek": {"label": "Grades K–5", "sub": "6:00–6:45 PM · 45 min"}, "elem": {"label": "Grades 6–8", "sub": "6:45–7:30 PM · 45 min"}},
+      "groups": {
+        "prek": {
+          "label": "Grades K–5",
+          "sub": "6:00–6:45 PM · 45 min"
+        },
+        "elem": {
+          "label": "Grades 6–8",
+          "sub": "6:45–7:30 PM · 45 min"
+        }
+      },
       "prek": [
-        {"time": "0–10 MIN", "tag": "Opening Game", "title": "Knock Down the Cones", "space": "15x10 yd, line of tall cones", "desc": "A line of stand-up cones between two teams. Players blast their balls to knock down more cones than the other team. Fun, loud, and a hundred shooting reps before anyone realizes they're practicing.", "focus": ["Laces, not toes", "Look at your target before you kick", "Big swing, big follow-through"]},
-        {"time": "10–22 MIN", "tag": "Lesson 1", "title": "Shoot on the BIG Goal", "space": "10 yd to a proper goal", "desc": "This is the week we've been waiting for — real full-size goals! Players line up 10 yards out and take shots one at a time. Coach fixes technique gently: plant foot beside the ball, laces through the middle. The big net makes every kid feel like a pro.", "focus": ["Plant foot points at the goal", "Strike with the laces, ankle locked", "Watch the ball, not the goal, at contact"]},
-        {"time": "22–33 MIN", "tag": "Lesson 2", "title": "Dribble & Shoot Race", "space": "Two 15 yd lanes to the proper goal", "desc": "Two lines race: dribble through two cones, then shoot on the big goal. First team to 10 goals wins. Combines dribbling from last week with this week's shooting — lots of reps, lots of noise.", "focus": ["Control first, then shoot", "Last touch sets up the shot", "Celebrate every goal like the World Cup"]},
-        {"time": "33–45 MIN", "tag": "Scrimmage", "title": "5v5 on Proper Goals", "space": "35x25 yd, two proper goals", "desc": "5v5 where every kid is encouraged to shoot the moment they see the big goal. Coach guarantees at least two shots per player. Missed shots get a \"great try, shoot again!\"", "focus": ["Shoot when you see the goal", "Follow your shot for the rebound", "High-five every scorer"]}
+        {
+          "time": "0–10 MIN",
+          "tag": "Opening Game",
+          "title": "Knock Down the Cones",
+          "space": "15x10 yd, line of tall cones",
+          "desc": "A line of stand-up cones between two teams. Players blast their balls to knock down more cones than the other team. Fun, loud, and a hundred shooting reps before anyone realizes they're practicing.",
+          "focus": [
+            "Laces, not toes",
+            "Look at your target before you kick",
+            "Big swing, big follow-through"
+          ]
+        },
+        {
+          "time": "10–22 MIN",
+          "tag": "Lesson 1",
+          "title": "Shoot on the BIG Goal",
+          "space": "10 yd to a proper goal",
+          "desc": "This is the week we've been waiting for — real full-size goals! Players line up 10 yards out and take shots one at a time. Coach fixes technique gently: plant foot beside the ball, laces through the middle. The big net makes every kid feel like a pro.",
+          "focus": [
+            "Plant foot points at the goal",
+            "Strike with the laces, ankle locked",
+            "Watch the ball, not the goal, at contact"
+          ]
+        },
+        {
+          "time": "22–33 MIN",
+          "tag": "Lesson 2",
+          "title": "Dribble & Shoot Race",
+          "space": "Two 15 yd lanes to the proper goal",
+          "desc": "Two lines race: dribble through two cones, then shoot on the big goal. First team to 10 goals wins. Combines dribbling from last week with this week's shooting — lots of reps, lots of noise.",
+          "focus": [
+            "Control first, then shoot",
+            "Last touch sets up the shot",
+            "Celebrate every goal like the World Cup"
+          ]
+        },
+        {
+          "time": "33–45 MIN",
+          "tag": "Scrimmage",
+          "title": "5v5 on Proper Goals",
+          "space": "35x25 yd, two proper goals",
+          "desc": "5v5 where every kid is encouraged to shoot the moment they see the big goal. Coach guarantees at least two shots per player. Missed shots get a \"great try, shoot again!\"",
+          "focus": [
+            "Shoot when you see the goal",
+            "Follow your shot for the rebound",
+            "High-five every scorer"
+          ]
+        }
       ],
       "elem": [
-        {"time": "0–10 MIN", "tag": "Opening Game", "title": "Hot Potato Shooting", "space": "18 yd arc to a proper goal", "desc": "Players pass around the arc. When the coach yells \"SHOOT!\", whoever has the ball takes a touch inside and finishes on the full-size goal with a keeper. Instant decisions, real goal, real keeper.", "focus": ["Always ready — the call can come anytime", "First touch toward goal", "Shoot early — no extra touches"]},
-        {"time": "10–22 MIN", "tag": "Lesson 1", "title": "Finishing Clinic on Proper Goals", "space": "20 yd channel to goal, with keeper", "desc": "Three finishes on the full-size goal: low far-post placement, driven laces strike, and first-time finish off a coach's pass. Both feet. Full-size goals reward corners — the keeper can't reach everything anymore, so we aim for the frame's edges.", "focus": ["Placement beats power — low and to the corner", "Lock the ankle on the driven strike", "Pick your finish before the ball arrives"]},
-        {"time": "22–33 MIN", "tag": "Lesson 2", "title": "2v1 + Keeper to Goal", "space": "25x18 yd attacking zone, proper goal", "desc": "Two attackers vs one defender plus a goalkeeper on the big goal. Combine to create a clean strike. The real decision: draw the defender and slip your partner in, or shoot yourself? Defender wins by clearing past halfway.", "focus": ["Defender commits → pass; defender waits → shoot", "Finish across the keeper to the far post", "One-touch finishes when the pass is good"]},
-        {"time": "33–45 MIN", "tag": "Scrimmage", "title": "7v7 Big-Field Scrimmage", "space": "50x35 yd, two proper goals", "desc": "7v7 with keepers on both proper goals. Coach challenge: shots from outside the \"box\" cones count double. The full field plus real goals means real shooting angles — let it fly.", "focus": ["Shoot on sight in the attacking third", "Crash the box for rebounds", "Keepers: talk to your defense"]}
-      ]
+        {
+          "time": "0–10 MIN",
+          "tag": "Opening Game",
+          "title": "Hot Potato Shooting",
+          "space": "18 yd arc to a proper goal",
+          "desc": "Players pass around the arc. When the coach yells \"SHOOT!\", whoever has the ball takes a touch inside and finishes on the full-size goal with a keeper. Instant decisions, real goal, real keeper.",
+          "focus": [
+            "Always ready — the call can come anytime",
+            "First touch toward goal",
+            "Shoot early — no extra touches"
+          ]
+        },
+        {
+          "time": "10–22 MIN",
+          "tag": "Lesson 1",
+          "title": "Finishing Clinic on Proper Goals",
+          "space": "20 yd channel to goal, with keeper",
+          "desc": "Three finishes on the full-size goal: low far-post placement, driven laces strike, and first-time finish off a coach's pass. Both feet. Full-size goals reward corners — the keeper can't reach everything anymore, so we aim for the frame's edges.",
+          "focus": [
+            "Placement beats power — low and to the corner",
+            "Lock the ankle on the driven strike",
+            "Pick your finish before the ball arrives"
+          ]
+        },
+        {
+          "time": "22–33 MIN",
+          "tag": "Lesson 2",
+          "title": "2v1 + Keeper to Goal",
+          "space": "25x18 yd attacking zone, proper goal",
+          "desc": "Two attackers vs one defender plus a goalkeeper on the big goal. Combine to create a clean strike. The real decision: draw the defender and slip your partner in, or shoot yourself? Defender wins by clearing past halfway.",
+          "focus": [
+            "Defender commits → pass; defender waits → shoot",
+            "Finish across the keeper to the far post",
+            "One-touch finishes when the pass is good"
+          ]
+        },
+        {
+          "time": "33–45 MIN",
+          "tag": "Scrimmage",
+          "title": "7v7 Big-Field Scrimmage",
+          "space": "50x35 yd, two proper goals",
+          "desc": "7v7 with keepers on both proper goals. Coach challenge: shots from outside the \"box\" cones count double. The full field plus real goals means real shooting angles — let it fly.",
+          "focus": [
+            "Shoot on sight in the attacking third",
+            "Crash the box for rebounds",
+            "Keepers: talk to your defense"
+          ]
+        }
+      ],
+      "location": "West Elementary School, Andover, MA",
+      "time": "Thursdays · K–5 6:00–6:45 PM · Gr. 6–8 6:45–7:30 PM"
     },
     {
       "weekOf": "2026-08-03",
       "label": "Week 5 — Agility, Speed & Coordination",
-      "groups": {"prek": {"label": "Grades K–5", "sub": "6:00–6:45 PM · 45 min"}, "elem": {"label": "Grades 6–8", "sub": "6:45–7:30 PM · 45 min"}},
+      "groups": {
+        "prek": {
+          "label": "Grades K–5",
+          "sub": "6:00–6:45 PM · 45 min"
+        },
+        "elem": {
+          "label": "Grades 6–8",
+          "sub": "6:45–7:30 PM · 45 min"
+        }
+      },
       "prek": [
-        {"time": "0–10 MIN", "tag": "Opening Game", "title": "Body Part Dribble", "space": "20x20 yd grid", "desc": "Everyone dribbles in the grid. Coach calls a body part — \"knee!\" \"elbow!\" \"nose!\" — and players stop the ball and touch it with that body part as fast as they can. Giggles guaranteed, coordination hidden inside the fun.", "focus": ["Quick stop — foot on the ball", "Fast reactions to the call", "Back to dribbling right away"]},
-        {"time": "10–22 MIN", "tag": "Lesson 1", "title": "Obstacle Course Adventure", "space": "30x15 yd course: cones, hoops, lines", "desc": "A winding course on our big field: slalom through cones with the ball, hop through hoops (leave the ball, hop, come back), dribble the ladder lines, finish with a sprint. Each lap timed loosely — race your own time, not each other.", "focus": ["Quick feet through the tight parts", "Balance — land softly on the hops", "Ball close in the slalom, big touch in the sprint"]},
-        {"time": "22–33 MIN", "tag": "Lesson 2", "title": "Speedy Turns Relay", "space": "12 yd lanes, teams of 3–4", "desc": "Relay race: dribble to the far cone, do a pull-back turn (superhero move from Week 3!), dribble back, tag the next runner. Turning at speed is the secret skill hiding in the race.", "focus": ["Slow down INTO the turn, speed up OUT", "Use the sole for the pull-back", "Cheer your teammates home"]},
-        {"time": "33–45 MIN", "tag": "Scrimmage", "title": "5v5 on Proper Goals", "space": "35x25 yd, two proper goals", "desc": "5v5 big-field game. Coach calls out every great burst of speed and sharp turn — \"look at those quick feet!\" All that agility work shows up in the chasing and turning of the real game.", "focus": ["Sprint to loose balls", "Turn fast when the game turns", "Never stop moving"]}
+        {
+          "time": "0–10 MIN",
+          "tag": "Opening Game",
+          "title": "Body Part Dribble",
+          "space": "20x20 yd grid",
+          "desc": "Everyone dribbles in the grid. Coach calls a body part — \"knee!\" \"elbow!\" \"nose!\" — and players stop the ball and touch it with that body part as fast as they can. Giggles guaranteed, coordination hidden inside the fun.",
+          "focus": [
+            "Quick stop — foot on the ball",
+            "Fast reactions to the call",
+            "Back to dribbling right away"
+          ]
+        },
+        {
+          "time": "10–22 MIN",
+          "tag": "Lesson 1",
+          "title": "Obstacle Course Adventure",
+          "space": "30x15 yd course: cones, hoops, lines",
+          "desc": "A winding course on our big field: slalom through cones with the ball, hop through hoops (leave the ball, hop, come back), dribble the ladder lines, finish with a sprint. Each lap timed loosely — race your own time, not each other.",
+          "focus": [
+            "Quick feet through the tight parts",
+            "Balance — land softly on the hops",
+            "Ball close in the slalom, big touch in the sprint"
+          ]
+        },
+        {
+          "time": "22–33 MIN",
+          "tag": "Lesson 2",
+          "title": "Speedy Turns Relay",
+          "space": "12 yd lanes, teams of 3–4",
+          "desc": "Relay race: dribble to the far cone, do a pull-back turn (superhero move from Week 3!), dribble back, tag the next runner. Turning at speed is the secret skill hiding in the race.",
+          "focus": [
+            "Slow down INTO the turn, speed up OUT",
+            "Use the sole for the pull-back",
+            "Cheer your teammates home"
+          ]
+        },
+        {
+          "time": "33–45 MIN",
+          "tag": "Scrimmage",
+          "title": "5v5 on Proper Goals",
+          "space": "35x25 yd, two proper goals",
+          "desc": "5v5 big-field game. Coach calls out every great burst of speed and sharp turn — \"look at those quick feet!\" All that agility work shows up in the chasing and turning of the real game.",
+          "focus": [
+            "Sprint to loose balls",
+            "Turn fast when the game turns",
+            "Never stop moving"
+          ]
+        }
       ],
       "elem": [
-        {"time": "0–10 MIN", "tag": "Opening Game", "title": "Mirror 1v1 (No Tackling)", "space": "10x5 yd channels, pairs", "desc": "Attacker dribbles side-to-side on their line; defender mirrors without a ball. On the coach's whistle the attacker breaks for the end line, defender races to tag. Reaction speed, lateral quickness, and change of pace with the ball.", "focus": ["Low athletic stance — ready to cut", "Sharp lateral touches to shift the defender", "Explode on the change of pace"]},
-        {"time": "10–22 MIN", "tag": "Lesson 1", "title": "Speed & Turn Circuit with the Ball", "space": "30x20 yd, 4 stations", "desc": "Four stations, 90 seconds each: (1) slalom sprint dribble, (2) 5–10–5 shuttle with the ball, (3) turn box — receive, Cruyff or pull-back, exit a different gate, (4) 20 yd flat-out sprint dribble with only 3 touches allowed. Full field means we can finally train real running speed WITH the ball.", "focus": ["Big touches into space, small touches in traffic", "Decelerate before the turn, accelerate out", "Pump the arms — sprint mechanics still count with a ball"]},
-        {"time": "22–33 MIN", "tag": "Lesson 2", "title": "Race to Finish", "space": "25 yd from halfway to a proper goal", "desc": "Coach plays a through ball; two players sprint from staggered starts — attacker chasing to finish on the big goal, defender chasing to clear. First to the ball decides everything. Pure game-speed: sprint, control at pace, finish under a chasing body.", "focus": ["First 3 steps win the race", "Control at full sprint — soft touch, don't break stride", "Composed finish with a defender on your shoulder"]},
-        {"time": "33–45 MIN", "tag": "Scrimmage", "title": "7v7 Big-Field Scrimmage", "space": "50x35 yd, two proper goals", "desc": "7v7 with proper goals. Coach rule: any breakaway won by a sprint (attacking OR recovering) gets a shout-out. The big field is a speed field — this week's work shows up in every long run.", "focus": ["Sprint into space behind the defense", "Recovery runs at full speed", "Use the whole field to stretch them"]}
-      ]
+        {
+          "time": "0–10 MIN",
+          "tag": "Opening Game",
+          "title": "Mirror 1v1 (No Tackling)",
+          "space": "10x5 yd channels, pairs",
+          "desc": "Attacker dribbles side-to-side on their line; defender mirrors without a ball. On the coach's whistle the attacker breaks for the end line, defender races to tag. Reaction speed, lateral quickness, and change of pace with the ball.",
+          "focus": [
+            "Low athletic stance — ready to cut",
+            "Sharp lateral touches to shift the defender",
+            "Explode on the change of pace"
+          ]
+        },
+        {
+          "time": "10–22 MIN",
+          "tag": "Lesson 1",
+          "title": "Speed & Turn Circuit with the Ball",
+          "space": "30x20 yd, 4 stations",
+          "desc": "Four stations, 90 seconds each: (1) slalom sprint dribble, (2) 5–10–5 shuttle with the ball, (3) turn box — receive, Cruyff or pull-back, exit a different gate, (4) 20 yd flat-out sprint dribble with only 3 touches allowed. Full field means we can finally train real running speed WITH the ball.",
+          "focus": [
+            "Big touches into space, small touches in traffic",
+            "Decelerate before the turn, accelerate out",
+            "Pump the arms — sprint mechanics still count with a ball"
+          ]
+        },
+        {
+          "time": "22–33 MIN",
+          "tag": "Lesson 2",
+          "title": "Race to Finish",
+          "space": "25 yd from halfway to a proper goal",
+          "desc": "Coach plays a through ball; two players sprint from staggered starts — attacker chasing to finish on the big goal, defender chasing to clear. First to the ball decides everything. Pure game-speed: sprint, control at pace, finish under a chasing body.",
+          "focus": [
+            "First 3 steps win the race",
+            "Control at full sprint — soft touch, don't break stride",
+            "Composed finish with a defender on your shoulder"
+          ]
+        },
+        {
+          "time": "33–45 MIN",
+          "tag": "Scrimmage",
+          "title": "7v7 Big-Field Scrimmage",
+          "space": "50x35 yd, two proper goals",
+          "desc": "7v7 with proper goals. Coach rule: any breakaway won by a sprint (attacking OR recovering) gets a shout-out. The big field is a speed field — this week's work shows up in every long run.",
+          "focus": [
+            "Sprint into space behind the defense",
+            "Recovery runs at full speed",
+            "Use the whole field to stretch them"
+          ]
+        }
+      ],
+      "location": "West Elementary School, Andover, MA",
+      "time": "Thursdays · K–5 6:00–6:45 PM · Gr. 6–8 6:45–7:30 PM"
     },
     {
       "weekOf": "2026-08-10",
       "label": "Week 6 — Juggling, Aerial Control & Combination Play",
-      "groups": {"prek": {"label": "Grades K–5", "sub": "6:00–6:45 PM · 45 min"}, "elem": {"label": "Grades 6–8", "sub": "6:45–7:30 PM · 45 min"}},
+      "groups": {
+        "prek": {
+          "label": "Grades K–5",
+          "sub": "6:00–6:45 PM · 45 min"
+        },
+        "elem": {
+          "label": "Grades 6–8",
+          "sub": "6:45–7:30 PM · 45 min"
+        }
+      },
       "prek": [
-        {"time": "0–10 MIN", "tag": "Opening Game", "title": "Balloon Ball / Catch-Juggle", "space": "Personal space, 1 ball each", "desc": "Players drop the ball from their hands, let it bounce once, kick it back up, and catch it. Count catches out loud together. The very first step of juggling — made easy enough that everyone succeeds.", "focus": ["Kick the middle of the ball, gently", "Laces flat like a table", "Catch it — that's a point!"]},
-        {"time": "10–22 MIN", "tag": "Lesson 1", "title": "Bounce Juggling Challenge", "space": "Personal space, 1 ball each", "desc": "Drop, bounce, kick, bounce, kick — how many can you do? Coach tracks each player's personal record and celebrates every new best. Thigh touches allowed for a bonus point. Pure feel-for-the-ball practice.", "focus": ["Soft touch — the ball should float, not fly", "Ankle locked, toes up slightly", "Beat YOUR record, not your neighbor's"]},
-        {"time": "22–33 MIN", "tag": "Lesson 2", "title": "Pass, Follow & Shoot", "space": "15 yd to a proper goal", "desc": "Three-player combo: pass to the coach, run forward, get the ball back, pass to a teammate, and the teammate shoots on the big goal. Then rotate. First taste of link-up play, finished with a bang.", "focus": ["Pass, then GO — don't watch", "Call your teammate's name", "Finish the team move with a shot"]},
-        {"time": "33–45 MIN", "tag": "Scrimmage", "title": "5v5 on Proper Goals", "space": "35x25 yd, two proper goals", "desc": "5v5. Coach rule: a goal after a pass-and-follow combo counts double. Kids start hunting for teammates — the beginning of real team soccer.", "focus": ["One pass, then look for the return", "Keep running after you pass", "Celebrate team goals loudest"]}
+        {
+          "time": "0–10 MIN",
+          "tag": "Opening Game",
+          "title": "Balloon Ball / Catch-Juggle",
+          "space": "Personal space, 1 ball each",
+          "desc": "Players drop the ball from their hands, let it bounce once, kick it back up, and catch it. Count catches out loud together. The very first step of juggling — made easy enough that everyone succeeds.",
+          "focus": [
+            "Kick the middle of the ball, gently",
+            "Laces flat like a table",
+            "Catch it — that's a point!"
+          ]
+        },
+        {
+          "time": "10–22 MIN",
+          "tag": "Lesson 1",
+          "title": "Bounce Juggling Challenge",
+          "space": "Personal space, 1 ball each",
+          "desc": "Drop, bounce, kick, bounce, kick — how many can you do? Coach tracks each player's personal record and celebrates every new best. Thigh touches allowed for a bonus point. Pure feel-for-the-ball practice.",
+          "focus": [
+            "Soft touch — the ball should float, not fly",
+            "Ankle locked, toes up slightly",
+            "Beat YOUR record, not your neighbor's"
+          ]
+        },
+        {
+          "time": "22–33 MIN",
+          "tag": "Lesson 2",
+          "title": "Pass, Follow & Shoot",
+          "space": "15 yd to a proper goal",
+          "desc": "Three-player combo: pass to the coach, run forward, get the ball back, pass to a teammate, and the teammate shoots on the big goal. Then rotate. First taste of link-up play, finished with a bang.",
+          "focus": [
+            "Pass, then GO — don't watch",
+            "Call your teammate's name",
+            "Finish the team move with a shot"
+          ]
+        },
+        {
+          "time": "33–45 MIN",
+          "tag": "Scrimmage",
+          "title": "5v5 on Proper Goals",
+          "space": "35x25 yd, two proper goals",
+          "desc": "5v5. Coach rule: a goal after a pass-and-follow combo counts double. Kids start hunting for teammates — the beginning of real team soccer.",
+          "focus": [
+            "One pass, then look for the return",
+            "Keep running after you pass",
+            "Celebrate team goals loudest"
+          ]
+        }
       ],
       "elem": [
-        {"time": "0–10 MIN", "tag": "Opening Game", "title": "Juggling Ladder", "space": "Personal space, 1 ball each", "desc": "Everyone juggles: feet only, then feet + thigh, then the sequence right-left-thigh. One bounce allowed between touches for those who need it. Coach records each player's summer PR — we'll beat it next week.", "focus": ["Ankle locked, laces flat", "Small touches at waist height max", "Reset with a bounce, don't chase a wild ball"]},
-        {"time": "10–22 MIN", "tag": "Lesson 1", "title": "Aerial First Touch", "space": "Pairs, 10 yd apart", "desc": "Partner tosses: (1) laces cushion out of the air, (2) thigh kill, (3) chest-drop to feet. Two touches to control and pass back on the ground. Full field means goal kicks and long balls are real now — aerial control is a weapon.", "focus": ["Move your feet early — get under the flight", "Cushion on contact — surface moves WITH the ball", "First touch down to the grass, ready to play"]},
-        {"time": "22–33 MIN", "tag": "Lesson 2", "title": "Give-and-Go to Goal", "space": "30x20 yd zone to a proper goal, with keeper", "desc": "Attacker plays a wall pass with a target player to break past a live defender, then finishes on the big goal. Progress to 2v2 + target: combos must beat real pressure. The classic 1-2 at game speed.", "focus": ["Sharp pass to feet, then sprint past the defender", "Return pass first-time, into the runner's path", "Finish the move — composed strike on the proper goal"]},
-        {"time": "33–45 MIN", "tag": "Scrimmage", "title": "7v7 Big-Field Scrimmage", "space": "50x35 yd, two proper goals", "desc": "7v7 with keepers. Coach challenge: goals from a give-and-go count double, and keepers are encouraged to start attacks with a thrown or driven ball — aerial first touches straight from Lesson 1.", "focus": ["Look for the 1-2 around every defender", "Bring long balls down cleanly", "Combine, don't force it"]}
-      ]
+        {
+          "time": "0–10 MIN",
+          "tag": "Opening Game",
+          "title": "Juggling Ladder",
+          "space": "Personal space, 1 ball each",
+          "desc": "Everyone juggles: feet only, then feet + thigh, then the sequence right-left-thigh. One bounce allowed between touches for those who need it. Coach records each player's summer PR — we'll beat it next week.",
+          "focus": [
+            "Ankle locked, laces flat",
+            "Small touches at waist height max",
+            "Reset with a bounce, don't chase a wild ball"
+          ]
+        },
+        {
+          "time": "10–22 MIN",
+          "tag": "Lesson 1",
+          "title": "Aerial First Touch",
+          "space": "Pairs, 10 yd apart",
+          "desc": "Partner tosses: (1) laces cushion out of the air, (2) thigh kill, (3) chest-drop to feet. Two touches to control and pass back on the ground. Full field means goal kicks and long balls are real now — aerial control is a weapon.",
+          "focus": [
+            "Move your feet early — get under the flight",
+            "Cushion on contact — surface moves WITH the ball",
+            "First touch down to the grass, ready to play"
+          ]
+        },
+        {
+          "time": "22–33 MIN",
+          "tag": "Lesson 2",
+          "title": "Give-and-Go to Goal",
+          "space": "30x20 yd zone to a proper goal, with keeper",
+          "desc": "Attacker plays a wall pass with a target player to break past a live defender, then finishes on the big goal. Progress to 2v2 + target: combos must beat real pressure. The classic 1-2 at game speed.",
+          "focus": [
+            "Sharp pass to feet, then sprint past the defender",
+            "Return pass first-time, into the runner's path",
+            "Finish the move — composed strike on the proper goal"
+          ]
+        },
+        {
+          "time": "33–45 MIN",
+          "tag": "Scrimmage",
+          "title": "7v7 Big-Field Scrimmage",
+          "space": "50x35 yd, two proper goals",
+          "desc": "7v7 with keepers. Coach challenge: goals from a give-and-go count double, and keepers are encouraged to start attacks with a thrown or driven ball — aerial first touches straight from Lesson 1.",
+          "focus": [
+            "Look for the 1-2 around every defender",
+            "Bring long balls down cleanly",
+            "Combine, don't force it"
+          ]
+        }
+      ],
+      "location": "West Elementary School, Andover, MA",
+      "time": "Thursdays · K–5 6:00–6:45 PM · Gr. 6–8 6:45–7:30 PM"
     },
     {
       "weekOf": "2026-08-17",
       "label": "Week 7 — Full-Field Game Day & Season Finale",
-      "groups": {"prek": {"label": "Grades K–5", "sub": "6:00–6:45 PM · 45 min"}, "elem": {"label": "Grades 6–8", "sub": "6:45–7:30 PM · 45 min"}},
+      "groups": {
+        "prek": {
+          "label": "Grades K–5",
+          "sub": "6:00–6:45 PM · 45 min"
+        },
+        "elem": {
+          "label": "Grades 6–8",
+          "sub": "6:45–7:30 PM · 45 min"
+        }
+      },
       "prek": [
-        {"time": "0–10 MIN", "tag": "Opening Game", "title": "Kids' Choice Warm-Up", "space": "20x20 yd grid", "desc": "The kids vote: Red Light Green Light, Sharks & Minnows, or Body Part Dribble. Their favorite from the summer, one last time. Big energy, big smiles, one more round of touches.", "focus": ["Lots of touches on the ball", "Play YOUR favorite way", "Bring the energy for game day"]},
-        {"time": "10–22 MIN", "tag": "Lesson 1", "title": "Summer Skills Showcase", "space": "Personal space + 10 yd lanes", "desc": "Every player shows off one skill from the summer — bells, a superhero move, bounce juggling, a big shot. Coach announces each kid like a stadium announcer. Confidence is the last lesson of the season.", "focus": ["Pick your best skill and own it", "It's okay to show off today", "Cheer loud for every performer"]},
-        {"time": "22–33 MIN", "tag": "Lesson 2", "title": "Penalty Shootout on the Big Goal", "space": "8 yd spot to a proper goal", "desc": "Every player takes penalties on the full-size goal with the coach in net (dramatic dives included). Everyone scores at least once — the coach's hands are mysteriously slow today. Photos and celebrations encouraged.", "focus": ["Pick your corner before you run up", "Plant foot, laces through", "Your best World Cup celebration"]},
-        {"time": "33–45 MIN", "tag": "Scrimmage", "title": "Season Finale — 5v5 Championship", "space": "35x25 yd, two proper goals", "desc": "The last game of the summer on the full field with the proper goals. Everything we built — first touch, passing, superhero moves, big shots — in one joyful game. Coach celebrates every kid by name before the final whistle.", "focus": ["Use everything you learned", "Every kid scores today", "End the summer smiling"]}
+        {
+          "time": "0–10 MIN",
+          "tag": "Opening Game",
+          "title": "Kids' Choice Warm-Up",
+          "space": "20x20 yd grid",
+          "desc": "The kids vote: Red Light Green Light, Sharks & Minnows, or Body Part Dribble. Their favorite from the summer, one last time. Big energy, big smiles, one more round of touches.",
+          "focus": [
+            "Lots of touches on the ball",
+            "Play YOUR favorite way",
+            "Bring the energy for game day"
+          ]
+        },
+        {
+          "time": "10–22 MIN",
+          "tag": "Lesson 1",
+          "title": "Summer Skills Showcase",
+          "space": "Personal space + 10 yd lanes",
+          "desc": "Every player shows off one skill from the summer — bells, a superhero move, bounce juggling, a big shot. Coach announces each kid like a stadium announcer. Confidence is the last lesson of the season.",
+          "focus": [
+            "Pick your best skill and own it",
+            "It's okay to show off today",
+            "Cheer loud for every performer"
+          ]
+        },
+        {
+          "time": "22–33 MIN",
+          "tag": "Lesson 2",
+          "title": "Penalty Shootout on the Big Goal",
+          "space": "8 yd spot to a proper goal",
+          "desc": "Every player takes penalties on the full-size goal with the coach in net (dramatic dives included). Everyone scores at least once — the coach's hands are mysteriously slow today. Photos and celebrations encouraged.",
+          "focus": [
+            "Pick your corner before you run up",
+            "Plant foot, laces through",
+            "Your best World Cup celebration"
+          ]
+        },
+        {
+          "time": "33–45 MIN",
+          "tag": "Scrimmage",
+          "title": "Season Finale — 5v5 Championship",
+          "space": "35x25 yd, two proper goals",
+          "desc": "The last game of the summer on the full field with the proper goals. Everything we built — first touch, passing, superhero moves, big shots — in one joyful game. Coach celebrates every kid by name before the final whistle.",
+          "focus": [
+            "Use everything you learned",
+            "Every kid scores today",
+            "End the summer smiling"
+          ]
+        }
       ],
       "elem": [
-        {"time": "0–10 MIN", "tag": "Opening Game", "title": "World Cup Knockout + Juggling PR", "space": "20x20 yd grid", "desc": "Two-part opener: beat your Week 6 juggling record, then 1v1 World Cup knockout — winner stays, tournament bracket to a champion. The summer's competitive edge, one last time.", "focus": ["Beat your own juggling PR", "Use your go-to move in the duels", "Compete like it's a final"]},
-        {"time": "10–22 MIN", "tag": "Lesson 1", "title": "Positions & Shape on the Full Field", "space": "Full field walk-through", "desc": "Quick chalk talk: where the defenders, midfielders, and strikers live on a full field, and how the shape stretches and squeezes with the ball. Players walk the shape, then jog it while the coach moves the ball. Everyone tries a position they haven't played.", "focus": ["Where do I go WITHOUT the ball?", "Stretch wide with the ball, squeeze without it", "Talk — every position communicates"]},
-        {"time": "22–33 MIN", "tag": "Lesson 2", "title": "Crossbar Challenge & Team Penalties", "space": "18 yd to a proper goal", "desc": "Two finale classics on the big goal: crossbar challenge (hit the bar from 18 yards) and a team penalty shootout with full walk-ups and keepers. Technique from Week 4 under the best kind of pressure — teammates watching.", "focus": ["Clean laces strike for the crossbar", "Penalties: pick a side and commit", "Handle the pressure — breathe, then strike"]},
-        {"time": "33–45 MIN", "tag": "Scrimmage", "title": "Season Finale — Full-Field 7v7", "space": "Full field, two proper goals", "desc": "The finale: 7v7 with keepers, real positions from Lesson 1, on the biggest field we've had all summer. Coach referees and celebrates the season's growth in every sequence — first touches, combos, take-ons, finishes. End-of-summer awards after the whistle.", "focus": ["Play your position, apply the whole summer", "Compete hard, play with joy", "Celebrate your teammates — you built this together"]}
+        {
+          "time": "0–10 MIN",
+          "tag": "Opening Game",
+          "title": "World Cup Knockout + Juggling PR",
+          "space": "20x20 yd grid",
+          "desc": "Two-part opener: beat your Week 6 juggling record, then 1v1 World Cup knockout — winner stays, tournament bracket to a champion. The summer's competitive edge, one last time.",
+          "focus": [
+            "Beat your own juggling PR",
+            "Use your go-to move in the duels",
+            "Compete like it's a final"
+          ]
+        },
+        {
+          "time": "10–22 MIN",
+          "tag": "Lesson 1",
+          "title": "Positions & Shape on the Full Field",
+          "space": "Full field walk-through",
+          "desc": "Quick chalk talk: where the defenders, midfielders, and strikers live on a full field, and how the shape stretches and squeezes with the ball. Players walk the shape, then jog it while the coach moves the ball. Everyone tries a position they haven't played.",
+          "focus": [
+            "Where do I go WITHOUT the ball?",
+            "Stretch wide with the ball, squeeze without it",
+            "Talk — every position communicates"
+          ]
+        },
+        {
+          "time": "22–33 MIN",
+          "tag": "Lesson 2",
+          "title": "Crossbar Challenge & Team Penalties",
+          "space": "18 yd to a proper goal",
+          "desc": "Two finale classics on the big goal: crossbar challenge (hit the bar from 18 yards) and a team penalty shootout with full walk-ups and keepers. Technique from Week 4 under the best kind of pressure — teammates watching.",
+          "focus": [
+            "Clean laces strike for the crossbar",
+            "Penalties: pick a side and commit",
+            "Handle the pressure — breathe, then strike"
+          ]
+        },
+        {
+          "time": "33–45 MIN",
+          "tag": "Scrimmage",
+          "title": "Season Finale — Full-Field 7v7",
+          "space": "Full field, two proper goals",
+          "desc": "The finale: 7v7 with keepers, real positions from Lesson 1, on the biggest field we've had all summer. Coach referees and celebrates the season's growth in every sequence — first touches, combos, take-ons, finishes. End-of-summer awards after the whistle.",
+          "focus": [
+            "Play your position, apply the whole summer",
+            "Compete hard, play with joy",
+            "Celebrate your teammates — you built this together"
+          ]
+        }
+      ],
+      "location": "West Elementary School, Andover, MA",
+      "time": "Thursdays · K–5 6:00–6:45 PM · Gr. 6–8 6:45–7:30 PM"
+    },
+    {
+      "weekOf": "2026-09-07",
+      "label": "Week 1 — Welcome Back: Ball Mastery & First Touch",
+      "groups": {
+        "prek": {
+          "label": "Grades K–5",
+          "sub": "5:15–6:00 PM · 45 min"
+        },
+        "elem": {
+          "label": "Grades 6–8",
+          "sub": "6:00–6:45 PM · 45 min"
+        }
+      },
+      "prek": [
+        {
+          "time": "0–10 MIN",
+          "tag": "Opening Game",
+          "title": "Traffic Lights Dribble",
+          "space": "20x20 yd grid",
+          "desc": "Everyone has a ball. Green means dribble, yellow means slow sole-rolls, red means stop the ball dead with the bottom of the foot. Coach adds \"roundabout\" (turn) and \"speed bump\" (toe taps) as the kids catch on. First Thursday back — names, high-fives, and a thousand touches.",
+          "focus": [
+            "Keep the ball within one step",
+            "Head up to see the light change",
+            "Stop it dead with the sole"
+          ]
+        },
+        {
+          "time": "10–22 MIN",
+          "tag": "Lesson 1",
+          "title": "Toe Taps, Bells & Sole Rolls",
+          "space": "Personal space, one ball each",
+          "desc": "The three foundation moves of the fall, taught slowly then raced. Toe taps for rhythm, bells (inside-inside) for both feet, sole rolls for control. Coach counts down from ten and every kid tries to beat their own number.",
+          "focus": [
+            "Small, quick touches — not big kicks",
+            "Use BOTH feet, every rep",
+            "Beat your own count"
+          ]
+        },
+        {
+          "time": "22–33 MIN",
+          "tag": "Lesson 2",
+          "title": "Soft Feet — First Touch Gates",
+          "space": "15 yd, cone gates",
+          "desc": "Coach rolls the ball in; the player cushions it through a gate with one touch, then dribbles back. \"Soft feet\" — pretend the ball is an egg. Progresses to receiving from a partner.",
+          "focus": [
+            "Meet the ball, don’t let it hit you",
+            "One touch out of your feet",
+            "Turn and look for the next gate"
+          ]
+        },
+        {
+          "time": "33–45 MIN",
+          "tag": "Scrimmage",
+          "title": "4v4 to Small Goals",
+          "space": "30x20 yd, four small goals",
+          "desc": "Small-sided games so every kid touches the ball constantly. Coach freezes play once or twice to celebrate a first touch or a sole roll from the lessons — nothing else. Free play to finish.",
+          "focus": [
+            "Everybody chases, everybody scores",
+            "Try a sole roll in the game",
+            "Fun first — it’s Week 1"
+          ]
+        }
+      ],
+      "elem": [
+        {
+          "time": "0–10 MIN",
+          "tag": "Opening Game",
+          "title": "Rondo 5v2 — Season Opener",
+          "space": "10x10 yd circle",
+          "desc": "Classic rondo to shake off the summer: five outside, two in the middle, two-touch limit. Lose the ball or get nutmegged and you swap in. Sets the tempo and the standard for the fall.",
+          "focus": [
+            "Open your body before the ball arrives",
+            "Two touches max — receive, release",
+            "Talk: call for it early"
+          ]
+        },
+        {
+          "time": "10–22 MIN",
+          "tag": "Lesson 1",
+          "title": "Ball Mastery Circuit — Speed & Control",
+          "space": "Four 8x8 yd stations",
+          "desc": "Four stations, 90 seconds each, twice through: sole-roll V-pulls, inside-outside laces, drag-back turns, and Iniesta touches. Speed only counts if the ball stays inside the box.",
+          "focus": [
+            "Fast feet, controlled ball",
+            "Both feet at every station",
+            "Second lap is faster than the first"
+          ]
+        },
+        {
+          "time": "22–33 MIN",
+          "tag": "Lesson 2",
+          "title": "Receiving on the Half-Turn",
+          "space": "20 yd channels, in pairs",
+          "desc": "The most important habit of the fall: check your shoulder, open your hips, take the first touch away from the pressure. Coach adds a passive defender, then a live one.",
+          "focus": [
+            "Look over your shoulder BEFORE it arrives",
+            "Open up — don’t receive square",
+            "First touch into space, not into your feet"
+          ]
+        },
+        {
+          "time": "33–45 MIN",
+          "tag": "Scrimmage",
+          "title": "6v6 — Two-Touch Start",
+          "space": "Full-width field, two proper goals",
+          "desc": "Two-touch for the first six minutes to force the half-turn habit, then free play. Coach coaches on the run — quick praise for a clean turn out of pressure, no long stoppages.",
+          "focus": [
+            "Receive on the half-turn in a real game",
+            "Play forward when the turn is on",
+            "Compete — first game of the season"
+          ]
+        }
+      ]
+    },
+    {
+      "weekOf": "2026-09-14",
+      "label": "Week 2 — Passing & Receiving",
+      "groups": {
+        "prek": {
+          "label": "Grades K–5",
+          "sub": "5:15–6:00 PM · 45 min"
+        },
+        "elem": {
+          "label": "Grades 6–8",
+          "sub": "6:00–6:45 PM · 45 min"
+        }
+      },
+      "prek": [
+        {
+          "time": "0–10 MIN",
+          "tag": "Opening Game",
+          "title": "Name Game Passing",
+          "space": "20x20 yd grid",
+          "desc": "Kids dribble freely; when the coach shouts a name, they pass to that player and follow their pass. Builds head-up awareness and gets every kid saying each other’s names in Week 2.",
+          "focus": [
+            "Look up and find your friend",
+            "Pass with the INSIDE of your foot",
+            "Follow your pass, keep moving"
+          ]
+        },
+        {
+          "time": "10–22 MIN",
+          "tag": "Lesson 1",
+          "title": "Push Pass — Big Flat Foot",
+          "space": "8 yd pairs",
+          "desc": "Side-on foot, ankle locked, plant foot pointing at the target. Coach demos the \"big flat foot\" and the kids pass through a cone gate to a partner. Ten in a row without a miss and the whole pair celebrates.",
+          "focus": [
+            "Inside of the foot — the big flat part",
+            "Plant foot points where the ball goes",
+            "Follow through at your target"
+          ]
+        },
+        {
+          "time": "22–33 MIN",
+          "tag": "Lesson 2",
+          "title": "Gate Passing Race",
+          "space": "20x20 yd, six random gates",
+          "desc": "In pairs, pass through as many cone gates as you can in 90 seconds. Receive, look, pick a new gate. Three rounds, and every pair tries to beat their own score.",
+          "focus": [
+            "Trap it first, then pass",
+            "Say \"yes!\" when you want the ball",
+            "Beat your own score every round"
+          ]
+        },
+        {
+          "time": "33–45 MIN",
+          "tag": "Scrimmage",
+          "title": "4v4 — Pass to Score",
+          "space": "30x20 yd, two small goals",
+          "desc": "Normal 4v4, but a goal scored after a pass counts double. Coach shouts \"nice pass!\" louder than \"nice goal!\" all game long.",
+          "focus": [
+            "Share the ball — passing goals count double",
+            "Spread out so your friend can find you",
+            "Everyone tries a pass before they shoot"
+          ]
+        }
+      ],
+      "elem": [
+        {
+          "time": "0–10 MIN",
+          "tag": "Opening Game",
+          "title": "Rondo 4v1 — One-Touch Bonus",
+          "space": "Three 8x8 yd squares",
+          "desc": "Smaller rondo so the ball moves fast. Two-touch allowed, one-touch earns a point for the group. Ten one-touch passes in a row and the defender does the push-ups.",
+          "focus": [
+            "Angles — move before the ball moves",
+            "Weight the pass to their back foot",
+            "One-touch when the picture is clear"
+          ]
+        },
+        {
+          "time": "10–22 MIN",
+          "tag": "Lesson 1",
+          "title": "Passing Patterns — Y-Shape Combination",
+          "space": "25 yd Y-pattern",
+          "desc": "Pass, receive on the half-turn, play wide, third man runs. Coach walks the pattern once, then it runs continuously from both sides. Add a return one-two once the timing clicks.",
+          "focus": [
+            "Pass to the correct foot",
+            "Third man moves as the ball travels",
+            "Speed of pass — no lazy balls"
+          ]
+        },
+        {
+          "time": "22–33 MIN",
+          "tag": "Lesson 2",
+          "title": "Switching Play — Long Ball Accuracy",
+          "space": "40 yd wide channels",
+          "desc": "Driven and lofted balls across the field into a target zone. Laces through the middle-bottom of the ball for the drive; open the foot and lean back for the loft. Then live: two touches to control, one to switch.",
+          "focus": [
+            "Big backswing, laces straight through",
+            "Head steady over the ball",
+            "Switch when the far side is free"
+          ]
+        },
+        {
+          "time": "33–45 MIN",
+          "tag": "Scrimmage",
+          "title": "7v7 — Three-Pass Rule",
+          "space": "Full field, two proper goals",
+          "desc": "Three passes before a shot counts, then unrestricted after the first ten minutes. Rewards the patterns from Lesson 1 and the switch from Lesson 2 without killing the game.",
+          "focus": [
+            "Build it — three passes before the shot",
+            "Use the switch when the pitch is blocked",
+            "Move after you pass, every time"
+          ]
+        }
+      ]
+    },
+    {
+      "weekOf": "2026-09-21",
+      "label": "Week 3 — Dribbling & 1v1 Take-Ons",
+      "groups": {
+        "prek": {
+          "label": "Grades K–5",
+          "sub": "5:15–6:00 PM · 45 min"
+        },
+        "elem": {
+          "label": "Grades 6–8",
+          "sub": "6:00–6:45 PM · 45 min"
+        }
+      },
+      "prek": [
+        {
+          "time": "0–10 MIN",
+          "tag": "Opening Game",
+          "title": "Sharks & Minnows",
+          "space": "20x20 yd grid",
+          "desc": "The Week 3 favourite. Minnows dribble across the grid, sharks try to kick the balls out. Get through three times and you become a shark. Loud, fast, and everyone is dribbling under pressure without knowing it.",
+          "focus": [
+            "Ball close when the shark is near",
+            "Change speed to escape",
+            "Head up to spot the gap"
+          ]
+        },
+        {
+          "time": "10–22 MIN",
+          "tag": "Lesson 1",
+          "title": "Superhero Moves — Step-Over & Scissor",
+          "space": "Personal space + 10 yd lanes",
+          "desc": "Two moves with big names so they stick: the \"superhero step-over\" and the \"scissor.\" Walk it, jog it, then race it down a lane past a cone defender. Silly names, real technique.",
+          "focus": [
+            "Sell the fake with your body",
+            "Explode AFTER the move",
+            "Try it with your weaker foot too"
+          ]
+        },
+        {
+          "time": "22–33 MIN",
+          "tag": "Lesson 2",
+          "title": "1v1 to the Gate",
+          "space": "10x8 yd channels",
+          "desc": "One attacker, one defender, dribble through your gate to score. Everyone gets many turns and everyone both attacks and defends. Coach celebrates brave attempts louder than successful ones.",
+          "focus": [
+            "Attack the defender, don’t run away",
+            "Use a move — any move",
+            "Try again if it doesn’t work"
+          ]
+        },
+        {
+          "time": "33–45 MIN",
+          "tag": "Scrimmage",
+          "title": "4v4 — Dribble-In Goals",
+          "space": "30x20 yd, two big cone goals",
+          "desc": "Dribbling the ball THROUGH the goal line counts as a goal, which pulls every kid into taking players on. Free play for the last four minutes.",
+          "focus": [
+            "Be brave — take someone on",
+            "Ball close, then explode",
+            "Cheer for your teammates’ tries"
+          ]
+        }
+      ],
+      "elem": [
+        {
+          "time": "0–10 MIN",
+          "tag": "Opening Game",
+          "title": "1v1 World Cup Knockout",
+          "space": "15x12 yd, two mini goals",
+          "desc": "Winner stays on, bracket to a champion. Straight into competitive duels to set the tone — the group’s most-requested warm-up.",
+          "focus": [
+            "Attack at speed, not at a walk",
+            "First defender contact = go past",
+            "Winner stays — earn your spot"
+          ]
+        },
+        {
+          "time": "10–22 MIN",
+          "tag": "Lesson 1",
+          "title": "Signature Move Lab",
+          "space": "10 yd lanes",
+          "desc": "Three take-on moves demoed at full speed: the Cruyff turn, the body-feint cut, and the la croqueta. Reps on the cone, then against a passive defender. Everyone picks ONE to make their signature for the season.",
+          "focus": [
+            "Change of pace makes the move work",
+            "Low centre of gravity, knees bent",
+            "Pick your ONE move and own it"
+          ]
+        },
+        {
+          "time": "22–33 MIN",
+          "tag": "Lesson 2",
+          "title": "1v1 from a Live Pass",
+          "space": "18x15 yd to a proper goal",
+          "desc": "Receive on the half-turn (Week 1), beat the defender (Lesson 1), finish. The defender starts live on the coach’s pass, so the take-on happens under real pressure and ends with a strike.",
+          "focus": [
+            "Take-on with your head up",
+            "Attack the defender’s back foot",
+            "Finish the action — always shoot"
+          ]
+        },
+        {
+          "time": "33–45 MIN",
+          "tag": "Scrimmage",
+          "title": "7v7 — Take-On Bonus",
+          "space": "Full field, two proper goals",
+          "desc": "A goal scored in a sequence that includes a completed take-on counts double. Encourages risk in the final third while keeping the game honest.",
+          "focus": [
+            "Risk it in the attacking third",
+            "1v1 wide — isolate and go",
+            "Track back when you lose it"
+          ]
+        }
+      ]
+    },
+    {
+      "weekOf": "2026-09-28",
+      "label": "Week 4 — Shooting & Finishing",
+      "groups": {
+        "prek": {
+          "label": "Grades K–5",
+          "sub": "5:15–6:00 PM · 45 min"
+        },
+        "elem": {
+          "label": "Grades 6–8",
+          "sub": "6:00–6:45 PM · 45 min"
+        }
+      },
+      "prek": [
+        {
+          "time": "0–10 MIN",
+          "tag": "Opening Game",
+          "title": "Knock the Coach Down",
+          "space": "15 yd shooting arc",
+          "desc": "Kids shoot at the coach, who staggers and collapses dramatically with every hit. Nothing gets more repetitions out of a K–5 group than a coach who falls over well.",
+          "focus": [
+            "Laces through the middle of the ball",
+            "Plant foot beside the ball",
+            "Shoot with confidence — don’t poke it"
+          ]
+        },
+        {
+          "time": "10–22 MIN",
+          "tag": "Lesson 1",
+          "title": "Laces Technique on the Big Goal",
+          "space": "10 yd from a proper goal",
+          "desc": "Stationary ball, plant foot pointing at goal, toe down, strike with the laces. Coach checks each player individually and gives one cue each. Then two steps and strike.",
+          "focus": [
+            "Toe DOWN, ankle locked",
+            "Look at the ball when you strike",
+            "Aim for the corners, not the middle"
+          ]
+        },
+        {
+          "time": "22–33 MIN",
+          "tag": "Lesson 2",
+          "title": "Rebound & React Finishing",
+          "space": "12 yd to a proper goal",
+          "desc": "Coach serves a rolling or bouncing ball; the player attacks it and finishes first-time. Keeper in goal for the last rounds. Every player gets at least eight shots.",
+          "focus": [
+            "Get to the ball first",
+            "One touch to set, one to shoot",
+            "Follow your shot for the rebound"
+          ]
+        },
+        {
+          "time": "33–45 MIN",
+          "tag": "Scrimmage",
+          "title": "4v4 — Shoot on Sight",
+          "space": "30x22 yd, two proper goals",
+          "desc": "Big goals, no restrictions, keepers rotating. Coach counts total shots as a team score alongside goals, so trying counts.",
+          "focus": [
+            "If you can see goal, SHOOT",
+            "Laces — remember the lesson",
+            "Celebrate every single goal"
+          ]
+        }
+      ],
+      "elem": [
+        {
+          "time": "0–10 MIN",
+          "tag": "Opening Game",
+          "title": "Crossbar Challenge + Juggling PR",
+          "space": "18 yd from the goal",
+          "desc": "Two-part opener: beat your personal juggling record, then hit the crossbar from 18 yards. First to two bar hits sets the challenge for the group.",
+          "focus": [
+            "Clean strike beats a hard strike",
+            "Beat your own juggling PR",
+            "Reset fast between attempts"
+          ]
+        },
+        {
+          "time": "10–22 MIN",
+          "tag": "Lesson 1",
+          "title": "Finishing Types — Laces, Placement, Chip",
+          "space": "16 yd to a proper goal",
+          "desc": "Three finishes, three techniques: driven laces low into the corner, inside-foot placement across the keeper, and the chip when the keeper commits. Coach demos the body shape for each, then it’s reps with a live keeper.",
+          "focus": [
+            "Pick the finish before you strike",
+            "Head steady, body over the ball",
+            "Placement beats power under pressure"
+          ]
+        },
+        {
+          "time": "22–33 MIN",
+          "tag": "Lesson 2",
+          "title": "Finishing from a Cross",
+          "space": "Wide channels + 18 yd box",
+          "desc": "Winger drives, then crosses to the near post, far post, or cutback. Strikers attack all three zones. Volley and half-volley technique coached on the spot — side-on, eyes on the ball.",
+          "focus": [
+            "Attack the ball, don’t wait for it",
+            "Near-post run drags the defender",
+            "One touch in the box, always"
+          ]
+        },
+        {
+          "time": "33–45 MIN",
+          "tag": "Scrimmage",
+          "title": "7v7 — Finishing Zones",
+          "space": "Full field, two proper goals",
+          "desc": "Goals from inside the box count one; a first-time finish counts two. Rewards the crossing-and-finishing patterns from Lesson 2 in a real game.",
+          "focus": [
+            "Get bodies in the box on every cross",
+            "First-time finishes count double",
+            "Strike it — hesitation is the only miss"
+          ]
+        }
+      ]
+    },
+    {
+      "weekOf": "2026-10-05",
+      "label": "Week 5 — Defending & Winning the Ball Back",
+      "groups": {
+        "prek": {
+          "label": "Grades K–5",
+          "sub": "5:15–6:00 PM · 45 min"
+        },
+        "elem": {
+          "label": "Grades 6–8",
+          "sub": "6:00–6:45 PM · 45 min"
+        }
+      },
+      "prek": [
+        {
+          "time": "0–10 MIN",
+          "tag": "Opening Game",
+          "title": "Ball Thieves",
+          "space": "20x20 yd grid",
+          "desc": "Half the group has balls, half are thieves trying to steal one. Steal a ball and you become the dribbler. Teaches pressure and protecting the ball at the same time — and it is chaos in the best way.",
+          "focus": [
+            "Shield the ball with your body",
+            "Thieves: get close, then poke",
+            "Never give up on a ball"
+          ]
+        },
+        {
+          "time": "10–22 MIN",
+          "tag": "Lesson 1",
+          "title": "The Spider Stance",
+          "space": "10 yd pairs",
+          "desc": "Sideways, knees bent, low, one arm out for balance — the \"spider stance.\" Kids mirror a partner’s dribbling without tackling, staying goal-side the whole time. Then one poke tackle is allowed.",
+          "focus": [
+            "Sideways and low, like a spider",
+            "Stay between the ball and your goal",
+            "Wait for the big touch, THEN steal"
+          ]
+        },
+        {
+          "time": "22–33 MIN",
+          "tag": "Lesson 2",
+          "title": "1v1 Defending Duels",
+          "space": "12x10 yd channels",
+          "desc": "The same 1v1 channels as Week 3, but this time the defender is the star. Stop the attacker crossing the line and your team scores a point. Everyone defends and everyone attacks.",
+          "focus": [
+            "Close the space fast, then slow down",
+            "Don’t dive in — be patient",
+            "Win it clean, then dribble away"
+          ]
+        },
+        {
+          "time": "33–45 MIN",
+          "tag": "Scrimmage",
+          "title": "4v4 — Defend Your Goal",
+          "space": "30x20 yd, two small goals",
+          "desc": "Normal 4v4 with the coach rewarding tackles, blocks, and hustle just as loudly as goals. Kids learn defending is not a punishment — it is how you get the ball back.",
+          "focus": [
+            "Everyone defends when we lose it",
+            "Get goal-side",
+            "Win it back and go the other way"
+          ]
+        }
+      ],
+      "elem": [
+        {
+          "time": "0–10 MIN",
+          "tag": "Opening Game",
+          "title": "Pressing Rondo 6v3",
+          "space": "12x12 yd square",
+          "desc": "Three defenders press together instead of chasing individually. Win the ball in under six seconds and the defenders swap out. First look at pressing as a unit.",
+          "focus": [
+            "Press together, not alone",
+            "Cut the pass, then attack the ball",
+            "Six seconds to win it back"
+          ]
+        },
+        {
+          "time": "10–22 MIN",
+          "tag": "Lesson 1",
+          "title": "1v1 Defending — Approach, Angle, Steal",
+          "space": "15x12 yd channels",
+          "desc": "The three-part habit: sprint to close the space, break down and get side-on to show them one way, then steal on the attacker’s heavy touch. Coach freezes the approach step until the body shape is right.",
+          "focus": [
+            "Fast approach, slow arrival",
+            "Side-on — show them where to go",
+            "Tackle on THEIR bad touch"
+          ]
+        },
+        {
+          "time": "22–33 MIN",
+          "tag": "Lesson 2",
+          "title": "Second Defender & Cover",
+          "space": "25x20 yd, 2v2",
+          "desc": "How the second defender covers the first: angle, distance, and communication. Live 2v2 to two goals, with the coach freezing play to show the cover position.",
+          "focus": [
+            "First defender presses, second covers",
+            "Talk — \"I’ve got you\"",
+            "Squeeze together, never flat"
+          ]
+        },
+        {
+          "time": "33–45 MIN",
+          "tag": "Scrimmage",
+          "title": "7v7 — Six-Second Press",
+          "space": "Full field, two proper goals",
+          "desc": "Win the ball within six seconds of losing it and the team earns a point. Everything from the session shows up in a full game — and the fitness takes care of itself.",
+          "focus": [
+            "Counter-press the instant we lose it",
+            "Cover behind the presser",
+            "Win it high, score fast"
+          ]
+        }
+      ]
+    },
+    {
+      "weekOf": "2026-10-12",
+      "label": "Week 6 — Game Day Finale & Season Celebration",
+      "groups": {
+        "prek": {
+          "label": "Grades K–5",
+          "sub": "5:15–6:00 PM · 45 min"
+        },
+        "elem": {
+          "label": "Grades 6–8",
+          "sub": "6:00–6:45 PM · 45 min"
+        }
+      },
+      "prek": [
+        {
+          "time": "0–10 MIN",
+          "tag": "Opening Game",
+          "title": "Kids’ Choice Warm-Up",
+          "space": "20x20 yd grid",
+          "desc": "The players vote: Traffic Lights, Sharks & Minnows, or Ball Thieves. Their favourite of the fall, one last time, with maximum noise.",
+          "focus": [
+            "Play YOUR favourite way",
+            "Lots of touches",
+            "Bring the Week 6 energy"
+          ]
+        },
+        {
+          "time": "10–22 MIN",
+          "tag": "Lesson 1",
+          "title": "Fall Skills Showcase",
+          "space": "Personal space + 10 yd lanes",
+          "desc": "Every player shows one skill they learned this fall — a step-over, a sole roll, a laces strike — while the coach announces them like a stadium announcer and everyone cheers.",
+          "focus": [
+            "Pick your best skill and own it",
+            "Showing off is allowed today",
+            "Cheer loud for every teammate"
+          ]
+        },
+        {
+          "time": "22–33 MIN",
+          "tag": "Lesson 2",
+          "title": "Penalty Shootout on the Big Goal",
+          "space": "8 yd to a proper goal",
+          "desc": "Everyone takes penalties on the full-size goal with the coach in net, diving dramatically and mysteriously slowly. Every player scores at least once. Photos and celebrations encouraged.",
+          "focus": [
+            "Pick your corner before you run up",
+            "Plant foot, laces through",
+            "Your best World Cup celebration"
+          ]
+        },
+        {
+          "time": "33–45 MIN",
+          "tag": "Scrimmage",
+          "title": "Season Finale — 5v5 Championship",
+          "space": "35x25 yd, two proper goals",
+          "desc": "The last game of the fall on the full field with proper goals. Everything from the six weeks in one joyful game, and the coach celebrates every player by name before the final whistle.",
+          "focus": [
+            "Use everything you learned",
+            "Every kid scores today",
+            "Finish the season smiling"
+          ]
+        }
+      ],
+      "elem": [
+        {
+          "time": "0–10 MIN",
+          "tag": "Opening Game",
+          "title": "Juggling PR + 1v1 Knockout",
+          "space": "20x20 yd grid",
+          "desc": "Beat your season-best juggling record, then 1v1 knockout to crown a fall champion. The competitive edge of the season, one last time.",
+          "focus": [
+            "Beat your season juggling PR",
+            "Use your signature move from Week 3",
+            "Compete like it’s a final"
+          ]
+        },
+        {
+          "time": "10–22 MIN",
+          "tag": "Lesson 1",
+          "title": "Positions & Shape on the Full Field",
+          "space": "Full field walk-through",
+          "desc": "Chalk talk and walk-through: where defenders, midfielders, and strikers live, and how the shape stretches with the ball and squeezes without it. Everyone tries a position they haven’t played.",
+          "focus": [
+            "Where do I go WITHOUT the ball?",
+            "Stretch wide with it, squeeze without it",
+            "Every position communicates"
+          ]
+        },
+        {
+          "time": "22–33 MIN",
+          "tag": "Lesson 2",
+          "title": "Crossbar Challenge & Team Penalties",
+          "space": "18 yd to a proper goal",
+          "desc": "Two finale classics on the big goal: crossbar challenge from 18 yards, then a full team penalty shootout with walk-ups and keepers. Week 4 technique under the best kind of pressure — teammates watching.",
+          "focus": [
+            "Clean laces strike for the bar",
+            "Penalties: pick a side and commit",
+            "Breathe, then strike"
+          ]
+        },
+        {
+          "time": "33–45 MIN",
+          "tag": "Scrimmage",
+          "title": "Season Finale — Full-Field 7v7",
+          "space": "Full field, two proper goals",
+          "desc": "The finale: 7v7 with keepers and real positions from Lesson 1. Coach referees and calls out the season’s growth in every sequence — turns, combinations, take-ons, finishes, and the six-second press. Awards after the whistle.",
+          "focus": [
+            "Play your position, apply the whole season",
+            "Compete hard, play with joy",
+            "Celebrate your teammates — you built this"
+          ]
+        }
       ]
     }
   ]

@@ -8,9 +8,9 @@ Live at: **qmtk.org**
 ## File Map
 | File | What it controls | Edit when... |
 |------|-----------------|--------------|
-| `public/index.html` | Page structure, all HTML content, section order | Adding/removing sections, changing text, adding new elements |
-| `public/style.css` | All styling — layout, colors, fonts, responsive breakpoints | Changing appearance, spacing, colors, mobile behavior |
-| `public/main.js` | All JavaScript — survey popup, scroll animations, card toggles | Adding interactivity, changing popup behavior, new animations |
+| `public/index.html` | Page structure, ALL content, ALL live CSS and JS (everything is inline) | Any change to the live page — text, styles, behavior |
+| `public/style.css` | ⚠️ NOT loaded by index.html — legacy/reference only | Never (live styles are in index.html's inline `<style>`) |
+| `public/main.js` | ⚠️ NOT loaded by index.html — legacy/reference only | Never (live JS is in index.html's inline `<script>` blocks) |
 | `public/logo.png` | qmtk logo (128×128) used in nav + footer | Replacing logo |
 | `public/hero.jpg` | Hero section photo (1200×1600 portrait) | Replacing hero image |
 | `public/ac-team.jpg` | Card 01 — AC Arlington (900×1949 portrait) | Replacing image |
@@ -72,16 +72,37 @@ To swap form: find the `src=` in `#survey-modal iframe` in `index.html`.
 - **Image swap** → push new image file only
 
 ## Weekly Training Plans (auto-rotating)
-The `#sessions` block on the homepage shows a different plan each week, auto-selected by today's date. Source of truth: `public/training-plans.json`.
+The `#sessions` block on the homepage shows a different plan each week, auto-selected by today's date. Source of truth: `public/training-plans.json`. The renderer is the inline `loadTrainingPlans()` script near the bottom of `index.html` (NOT main.js).
+
+**JSON shape (as of Fall 2026):**
+- Top-level `location` / `time` = current-season defaults (Fall 2026: Sanborn Elementary School Lower Field, Thursdays, K–5 5:15–6:00 PM / Gr. 6–8 6:00–6:45 PM).
+- Each week: `weekOf` (a Monday), `label`, optional `location`/`time` overrides (the Spring **and Summer** 2026 history weeks carry these so old weeks/decks keep their own venue and times), optional `groups` (`prek`/`elem` → `{label, sub}` shown on the age tabs), and the two drill arrays.
+- Group keys are still `prek` and `elem` for historical reasons — since Summer 2026 `prek` = Grades K–5 and `elem` = Grades 6–8. The `groups` metadata controls what visitors actually see.
+- Fields per drill: `time`, `tag` (must be exactly Opening Game / Lesson 1 / Lesson 2 / Scrimmage — colors key on these), `title`, `space`, `desc`, `focus[]`.
 
 **To update a week's plan:**
-1. Edit the relevant entry in `public/training-plans.json` (each `weekOf` is a Monday). Fields per drill: `time`, `tag` (Opening Game / Lesson 1 / Lesson 2 / Scrimmage), `title`, `space`, `desc`, `focus[]`.
-2. Regenerate the coach PowerPoints: `python3 scripts/generate_pptx.py` (writes `public/plans/<weekOf>.pptx`, one per week).
+1. Edit the relevant entry in `public/training-plans.json`.
+2. Regenerate the coach PowerPoints: `python scripts/generate_pptx.py` (writes `public/plans/<weekOf>.pptx`, one per week). Python 3.12 lives at `%LOCALAPPDATA%\Programs\Python\Python312\python.exe` on this machine; requires `python-pptx` (`python -m pip install --user python-pptx`).
 3. Commit + push. Vercel deploys automatically.
 
-The site picks the latest week whose `weekOf` is on or before today. The "Download Coach's PowerPoint" button at the bottom of the section points to `/plans/<weekOf>.pptx` for the current week.
+**Week picking:** the site shows the week whose Mon–Sun window contains today; between seasons / before the first week it previews the NEXT upcoming week with a "New season kicks off Thursday, …" note; after the final week it shows the last week. Test any date with `?planDate=YYYY-MM-DD` (e.g. `qmtk.org/?planDate=2026-08-03`).
 
-`scripts/generate_pptx.py` requires `python-pptx` (`pip3 install --user python-pptx`).
+The "Download Coach's PowerPoint" button points to `/plans/<weekOf>.pptx` for the shown week and hides itself (HEAD request) if that file doesn't exist.
+
+## Current Season — Fall 2026
+Andover Rec program page (both sessions): `https://andoverma.myrec.com/info/activities/program_details.aspx?ProgramID=30817`
+
+| | Grades K–5 | Grades 6–8 |
+|---|---|---|
+| Activity code | REC408 | REC409 |
+| Thursdays | 5:15–6:00 PM | 6:00–6:45 PM |
+| Dates | Sep 10 – Oct 15, 2026 (6 weeks) | Sep 10 – Oct 15, 2026 (6 weeks) |
+| Venue | Sanborn Elementary School – Lower Field, Andover | same |
+| Fee | $130 resident / $145 non-resident | same |
+
+Plan weeks for this season: `2026-09-07` … `2026-10-12` (Mondays). Season copy lives in
+`public/index.html` in five places — the sticky enroll bar, the `#plan-meta-line` default, the
+two `#programs` cards, and three FAQ answers (age groups / location / pricing).
 
 ## Checkout Flow (current architecture)
 Buy buttons across the site (`data-buy="<product_key>"`) navigate same-tab to Square's hosted checkout (`square.link/u/...`). Square's page includes Apple Pay / Google Pay automatically. On payment, Square redirects back to `qmtk.org/?purchase=success` which triggers a thank-you modal via `showThanksIfReturning` in index.html.
