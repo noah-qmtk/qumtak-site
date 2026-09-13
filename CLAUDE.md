@@ -89,21 +89,26 @@ The `#sessions` block on the homepage shows a different plan each week, auto-sel
 
 The "Download Coach's PowerPoint" button points to `/plans/<weekOf>.pptx` for the shown week and hides itself (HEAD request) if that file doesn't exist.
 
-## Current Season — Fall 2026
-Andover Rec program page (both sessions): `https://andoverma.myrec.com/info/activities/program_details.aspx?ProgramID=30817`
+## Current Season: Fall 2026 (one group, Grades K-5 only)
+The Grades 6-8 group (REC409) is not running this fall. The homepage (redesigned 2026-09-13:
+light/dark modern layout, lime + green accents) sells ONE class, with 1-on-1 private training
+as an optional add-on.
 
-| | Grades K–5 | Grades 6–8 |
-|---|---|---|
-| Activity code | REC408 | REC409 |
-| Thursdays | 5:15–6:00 PM | 6:00–6:45 PM |
-| Dates | Sep 10 – Oct 15, 2026 (6 weeks) | Sep 10 – Oct 15, 2026 (6 weeks) |
-| Session dates | Sep 10, 17, 24 · Oct 1, 8, 15 | same |
-| Venue | Sanborn Elementary School – Lower Field, Andover | same |
-| Fee | $130 resident / $145 non-resident | same |
+Andover Rec program page: `https://andoverma.myrec.com/info/activities/program_details.aspx?ProgramID=30817`
 
-Plan weeks for this season: `2026-09-07` … `2026-10-12` (Mondays). Season copy lives in
-`public/index.html` in five places — the sticky enroll bar, the `#plan-meta-line` default, the
-two `#programs` cards, and three FAQ answers (age groups / location / pricing).
+| | Grades K-5 |
+|---|---|
+| Activity code | REC408 |
+| Thursdays | 5:15-6:00 PM |
+| Dates | Sep 10 to Oct 15, 2026 (6 weeks: Sep 10, 17, 24, Oct 1, 8, 15) |
+| Venue | Sanborn Elementary School, Lower Field, Andover |
+| Fee | $130 resident / $145 non-resident |
+
+Homepage season copy in `public/index.html`: announcement bar, hero pill + facts row, `#class`
+card, `#plan-meta-line` default, FAQ answers, final CTA, mobile sticky CTA.
+**Sign-up count** ("10 players signed up") is hardcoded; search `index.html` for `signed up`
+and `10 players` to update every spot. The weekly plan renders only the `prek` (K-5) track;
+`elem` data stays in the JSON for the PPTX generator. No em dashes in site copy.
 
 ## Checkout Flow (current architecture)
 Buy buttons across the site (`data-buy="<product_key>"`) navigate same-tab to Square's hosted checkout (`square.link/u/...`). Square's page includes Apple Pay / Google Pay automatically. On payment, Square redirects back to `qmtk.org/?purchase=success` which triggers a thank-you modal via `showThanksIfReturning` in index.html.

@@ -1,6 +1,6 @@
 {
   "location": "Sanborn Elementary School Lower Field, Andover, MA",
-  "time": "Thursdays · K–5 5:15–6:00 PM · Gr. 6–8 6:00–6:45 PM",
+  "time": "Thursdays · 5:15–6:00 PM",
   "weeks": [
     {
       "weekOf": "2026-04-27",
@@ -352,7 +352,7 @@
     },
     {
       "weekOf": "2026-05-18",
-      "label": "Week 4 — Shooting & Finishing",
+      "label": "Week 4: Shooting & Finishing",
       "location": "Sanborn Elementary School Lower Field, Andover, MA",
       "time": "5:50–6:50 PM (Mon & Fri)",
       "groups": {
@@ -934,7 +934,7 @@
     {
       "weekOf": "2026-07-13",
       "sessionDate": "2026-07-16",
-      "label": "Week 2 — Passing & Receiving",
+      "label": "Week 2: Passing & Receiving",
       "groups": {
         "prek": {
           "label": "Grades K–5",
@@ -1168,7 +1168,7 @@
     {
       "weekOf": "2026-07-27",
       "sessionDate": "2026-07-30",
-      "label": "Week 4 — Shooting & Finishing",
+      "label": "Week 4: Shooting & Finishing",
       "groups": {
         "prek": {
           "label": "Grades K–5",
@@ -1570,7 +1570,7 @@
         {
           "time": "33–45 MIN",
           "tag": "Scrimmage",
-          "title": "Season Finale — 5v5 Championship",
+          "title": "Season Finale: 5v5 Championship",
           "space": "35x25 yd, two proper goals",
           "desc": "The last game of the summer on the full field with the proper goals. Everything we built — first touch, passing, superhero moves, big shots — in one joyful game. Coach celebrates every kid by name before the final whistle.",
           "focus": [
@@ -1636,7 +1636,7 @@
     {
       "weekOf": "2026-09-07",
       "sessionDate": "2026-09-10",
-      "label": "Week 1 — Welcome Back: Ball Mastery & First Touch",
+      "label": "Week 1: Welcome Back with Ball Mastery & First Touch",
       "groups": {
         "prek": {
           "label": "Grades K–5",
@@ -1653,7 +1653,7 @@
           "tag": "Opening Game",
           "title": "Traffic Lights Dribble",
           "space": "20x20 yd grid",
-          "desc": "Everyone has a ball. Green means dribble, yellow means slow sole-rolls, red means stop the ball dead with the bottom of the foot. Coach adds \"roundabout\" (turn) and \"speed bump\" (toe taps) as the kids catch on. First Thursday back — names, high-fives, and a thousand touches.",
+          "desc": "Everyone has a ball. Green means dribble, yellow means slow sole-rolls, red means stop the ball dead with the bottom of the foot. Coach adds \"roundabout\" (turn) and \"speed bump\" (toe taps) as the kids catch on. First Thursday back, names, high-fives, and a thousand touches.",
           "focus": [
             "Keep the ball within one step",
             "Head up to see the light change",
@@ -1667,7 +1667,7 @@
           "space": "Personal space, one ball each",
           "desc": "The three foundation moves of the fall, taught slowly then raced. Toe taps for rhythm, bells (inside-inside) for both feet, sole rolls for control. Coach counts down from ten and every kid tries to beat their own number.",
           "focus": [
-            "Small, quick touches — not big kicks",
+            "Small, quick touches: not big kicks",
             "Use BOTH feet, every rep",
             "Beat your own count"
           ]
@@ -1675,9 +1675,9 @@
         {
           "time": "22–33 MIN",
           "tag": "Lesson 2",
-          "title": "Soft Feet — First Touch Gates",
+          "title": "Soft Feet: First Touch Gates",
           "space": "15 yd, cone gates",
-          "desc": "Coach rolls the ball in; the player cushions it through a gate with one touch, then dribbles back. \"Soft feet\" — pretend the ball is an egg. Progresses to receiving from a partner.",
+          "desc": "Coach rolls the ball in; the player cushions it through a gate with one touch, then dribbles back. \"Soft feet\", pretend the ball is an egg. Progresses to receiving from a partner.",
           "focus": [
             "Meet the ball, don’t let it hit you",
             "One touch out of your feet",
@@ -1689,11 +1689,11 @@
           "tag": "Scrimmage",
           "title": "4v4 to Small Goals",
           "space": "30x20 yd, four small goals",
-          "desc": "Small-sided games so every kid touches the ball constantly. Coach freezes play once or twice to celebrate a first touch or a sole roll from the lessons — nothing else. Free play to finish.",
+          "desc": "Small-sided games so every kid touches the ball constantly. Coach freezes play once or twice to celebrate a first touch or a sole roll from the lessons, nothing else. Free play to finish.",
           "focus": [
             "Everybody chases, everybody scores",
             "Try a sole roll in the game",
-            "Fun first — it’s Week 1"
+            "Fun first: it’s Week 1"
           ]
         }
       ],
@@ -1751,7 +1751,7 @@
     {
       "weekOf": "2026-09-14",
       "sessionDate": "2026-09-17",
-      "label": "Week 2 — Passing & Receiving",
+      "label": "Week 2: Passing & Receiving",
       "groups": {
         "prek": {
           "label": "Grades K–5",
@@ -1778,11 +1778,11 @@
         {
           "time": "10–22 MIN",
           "tag": "Lesson 1",
-          "title": "Push Pass — Big Flat Foot",
+          "title": "Push Pass: Big Flat Foot",
           "space": "8 yd pairs",
           "desc": "Side-on foot, ankle locked, plant foot pointing at the target. Coach demos the \"big flat foot\" and the kids pass through a cone gate to a partner. Ten in a row without a miss and the whole pair celebrates.",
           "focus": [
-            "Inside of the foot — the big flat part",
+            "Inside of the foot: the big flat part",
             "Plant foot points where the ball goes",
             "Follow through at your target"
           ]
@@ -1802,11 +1802,11 @@
         {
           "time": "33–45 MIN",
           "tag": "Scrimmage",
-          "title": "4v4 — Pass to Score",
+          "title": "4v4: Pass to Score",
           "space": "30x20 yd, two small goals",
           "desc": "Normal 4v4, but a goal scored after a pass counts double. Coach shouts \"nice pass!\" louder than \"nice goal!\" all game long.",
           "focus": [
-            "Share the ball — passing goals count double",
+            "Share the ball: passing goals count double",
             "Spread out so your friend can find you",
             "Everyone tries a pass before they shoot"
           ]
@@ -1866,7 +1866,7 @@
     {
       "weekOf": "2026-09-21",
       "sessionDate": "2026-09-24",
-      "label": "Week 3 — Dribbling & 1v1 Take-Ons",
+      "label": "Week 3: Dribbling & 1v1 Take-Ons",
       "groups": {
         "prek": {
           "label": "Grades K–5",
@@ -1893,7 +1893,7 @@
         {
           "time": "10–22 MIN",
           "tag": "Lesson 1",
-          "title": "Superhero Moves — Step-Over & Scissor",
+          "title": "Superhero Moves: Step-Over & Scissor",
           "space": "Personal space + 10 yd lanes",
           "desc": "Two moves with big names so they stick: the \"superhero step-over\" and the \"scissor.\" Walk it, jog it, then race it down a lane past a cone defender. Silly names, real technique.",
           "focus": [
@@ -1910,18 +1910,18 @@
           "desc": "One attacker, one defender, dribble through your gate to score. Everyone gets many turns and everyone both attacks and defends. Coach celebrates brave attempts louder than successful ones.",
           "focus": [
             "Attack the defender, don’t run away",
-            "Use a move — any move",
+            "Use a move: any move",
             "Try again if it doesn’t work"
           ]
         },
         {
           "time": "33–45 MIN",
           "tag": "Scrimmage",
-          "title": "4v4 — Dribble-In Goals",
+          "title": "4v4: Dribble-In Goals",
           "space": "30x20 yd, two big cone goals",
           "desc": "Dribbling the ball THROUGH the goal line counts as a goal, which pulls every kid into taking players on. Free play for the last four minutes.",
           "focus": [
-            "Be brave — take someone on",
+            "Be brave: take someone on",
             "Ball close, then explode",
             "Cheer for your teammates’ tries"
           ]
@@ -1981,7 +1981,7 @@
     {
       "weekOf": "2026-09-28",
       "sessionDate": "2026-10-01",
-      "label": "Week 4 — Shooting & Finishing",
+      "label": "Week 4: Shooting & Finishing",
       "groups": {
         "prek": {
           "label": "Grades K–5",
@@ -2002,7 +2002,7 @@
           "focus": [
             "Laces through the middle of the ball",
             "Plant foot beside the ball",
-            "Shoot with confidence — don’t poke it"
+            "Shoot with confidence: don’t poke it"
           ]
         },
         {
@@ -2032,12 +2032,12 @@
         {
           "time": "33–45 MIN",
           "tag": "Scrimmage",
-          "title": "4v4 — Shoot on Sight",
+          "title": "4v4: Shoot on Sight",
           "space": "30x22 yd, two proper goals",
           "desc": "Big goals, no restrictions, keepers rotating. Coach counts total shots as a team score alongside goals, so trying counts.",
           "focus": [
             "If you can see goal, SHOOT",
-            "Laces — remember the lesson",
+            "Laces: remember the lesson",
             "Celebrate every single goal"
           ]
         }
@@ -2096,7 +2096,7 @@
     {
       "weekOf": "2026-10-05",
       "sessionDate": "2026-10-08",
-      "label": "Week 5 — Defending & Winning the Ball Back",
+      "label": "Week 5: Defending & Winning the Ball Back",
       "groups": {
         "prek": {
           "label": "Grades K–5",
@@ -2113,7 +2113,7 @@
           "tag": "Opening Game",
           "title": "Ball Thieves",
           "space": "20x20 yd grid",
-          "desc": "Half the group has balls, half are thieves trying to steal one. Steal a ball and you become the dribbler. Teaches pressure and protecting the ball at the same time — and it is chaos in the best way.",
+          "desc": "Half the group has balls, half are thieves trying to steal one. Steal a ball and you become the dribbler. Teaches pressure and protecting the ball at the same time, and it is chaos in the best way.",
           "focus": [
             "Shield the ball with your body",
             "Thieves: get close, then poke",
@@ -2125,7 +2125,7 @@
           "tag": "Lesson 1",
           "title": "The Spider Stance",
           "space": "10 yd pairs",
-          "desc": "Sideways, knees bent, low, one arm out for balance — the \"spider stance.\" Kids mirror a partner’s dribbling without tackling, staying goal-side the whole time. Then one poke tackle is allowed.",
+          "desc": "Sideways, knees bent, low, one arm out for balance, the \"spider stance.\" Kids mirror a partner’s dribbling without tackling, staying goal-side the whole time. Then one poke tackle is allowed.",
           "focus": [
             "Sideways and low, like a spider",
             "Stay between the ball and your goal",
@@ -2140,16 +2140,16 @@
           "desc": "The same 1v1 channels as Week 3, but this time the defender is the star. Stop the attacker crossing the line and your team scores a point. Everyone defends and everyone attacks.",
           "focus": [
             "Close the space fast, then slow down",
-            "Don’t dive in — be patient",
+            "Don’t dive in: be patient",
             "Win it clean, then dribble away"
           ]
         },
         {
           "time": "33–45 MIN",
           "tag": "Scrimmage",
-          "title": "4v4 — Defend Your Goal",
+          "title": "4v4: Defend Your Goal",
           "space": "30x20 yd, two small goals",
-          "desc": "Normal 4v4 with the coach rewarding tackles, blocks, and hustle just as loudly as goals. Kids learn defending is not a punishment — it is how you get the ball back.",
+          "desc": "Normal 4v4 with the coach rewarding tackles, blocks, and hustle just as loudly as goals. Kids learn defending is not a punishment, it is how you get the ball back.",
           "focus": [
             "Everyone defends when we lose it",
             "Get goal-side",
@@ -2211,7 +2211,7 @@
     {
       "weekOf": "2026-10-12",
       "sessionDate": "2026-10-15",
-      "label": "Week 6 — Game Day Finale & Season Celebration",
+      "label": "Week 6: Game Day Finale & Season Celebration",
       "groups": {
         "prek": {
           "label": "Grades K–5",
@@ -2240,7 +2240,7 @@
           "tag": "Lesson 1",
           "title": "Fall Skills Showcase",
           "space": "Personal space + 10 yd lanes",
-          "desc": "Every player shows one skill they learned this fall — a step-over, a sole roll, a laces strike — while the coach announces them like a stadium announcer and everyone cheers.",
+          "desc": "Every player shows one skill they learned this fall, a step-over, a sole roll, a laces strike, while the coach announces them like a stadium announcer and everyone cheers.",
           "focus": [
             "Pick your best skill and own it",
             "Showing off is allowed today",
@@ -2262,7 +2262,7 @@
         {
           "time": "33–45 MIN",
           "tag": "Scrimmage",
-          "title": "Season Finale — 5v5 Championship",
+          "title": "Season Finale: 5v5 Championship",
           "space": "35x25 yd, two proper goals",
           "desc": "The last game of the fall on the full field with proper goals. Everything from the six weeks in one joyful game, and the coach celebrates every player by name before the final whistle.",
           "focus": [

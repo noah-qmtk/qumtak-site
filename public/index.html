@@ -3,8 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>qmtk Soccer | Youth Soccer Classes · Andover & Reading, MA</title>
-  <meta name="description" content="Structured youth soccer development in Andover and Reading, MA. Group classes for K–8 in two groups: Grades K–5 and Grades 6–8. Private training open to all ages. No tryouts. No club fees.">
+  <title>qmtk Soccer | Grades K&ndash;5 Soccer Classes in Andover, MA</title>
+  <meta name="description" content="Technical youth soccer classes for Grades K-5 in Andover, MA with Coach Shaya. Thursday evenings at Sanborn Elementary. Optional 1-on-1 private training for all ages. No tryouts.">
+  <meta name="theme-color" content="#08130d">
 
   <!-- Canonical -->
   <link rel="canonical" href="https://qmtk.org/">
@@ -17,8 +18,8 @@
   <!-- Open Graph (Facebook, LinkedIn, iMessage) -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="qmtk Soccer">
-  <meta property="og:title" content="qmtk Soccer | Youth Soccer Classes · Andover & Reading, MA">
-  <meta property="og:description" content="Professional soccer development for kids in Andover & Reading, MA. Real coaching, no tryouts, no club fees. Start with a 20-minute call with Coach Shaya.">
+  <meta property="og:title" content="qmtk Soccer | Grades K-5 Soccer Classes in Andover, MA">
+  <meta property="og:description" content="Thursday evening technical soccer training for Grades K-5 with Coach Shaya. 10 players signed up and more joining. No tryouts.">
   <meta property="og:url" content="https://qmtk.org/">
   <meta property="og:image" content="https://qmtk.org/og-image.jpg">
   <meta property="og:image:width" content="1200">
@@ -27,8 +28,8 @@
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="qmtk Soccer | Andover & Reading, MA">
-  <meta name="twitter:description" content="Professional soccer development for kids. Real coaching, no tryouts, no club fees. Start with a 20-minute call with Coach Shaya.">
+  <meta name="twitter:title" content="qmtk Soccer | Andover, MA">
+  <meta name="twitter:description" content="Thursday evening technical soccer training for Grades K-5 with Coach Shaya. No tryouts.">
   <meta name="twitter:image" content="https://qmtk.org/og-image.jpg">
 
   <!-- JSON-LD: LocalBusiness / SportsActivityLocation -->
@@ -41,7 +42,7 @@
     "url": "https://qmtk.org/",
     "logo": "https://qmtk.org/logo.png",
     "image": "https://qmtk.org/og-image.jpg",
-    "description": "Structured youth soccer development in Andover and Reading, MA. Group classes for K–8 (Grades K–5 and Grades 6–8). Private training for all ages. No tryouts. No club fees.",
+    "description": "Technical youth soccer classes for Grades K-5 in Andover, MA, plus optional 1-on-1 private training for all ages. No tryouts.",
     "email": "noah@qmtk.org",
     "areaServed": [
       { "@type": "City", "name": "Andover", "addressRegion": "MA", "addressCountry": "US" },
@@ -60,470 +61,397 @@
   }
   </script>
 
+  <script>document.documentElement.classList.add('js');</script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 :root {
-  --green: #22a24d;
-  --green-dark: #178038;
-  --green-dim: rgba(34,162,77,0.15);
-  --green-border: rgba(34,162,77,0.3);
-  --gold: #f0a500;
-  --bg: #0a0f0c;
-  --bg-card: #111810;
-  --bg-raised: #161d13;
-  --border: rgba(255,255,255,0.07);
-  --border-bright: rgba(255,255,255,0.13);
-  --text: #f1f5f2;
-  --text-dim: rgba(241,245,242,0.58);
-  --text-mid: rgba(241,245,242,0.78);
-  --white: #ffffff;
+  --ink: #08130d;
+  --ink-2: #0f1f16;
+  --paper: #f5f6f1;
+  --card: #ffffff;
+  --line: rgba(8,19,13,0.09);
+  --line-2: rgba(8,19,13,0.16);
+  --text: #0d1a12;
+  --muted: #56625a;
+  --soft: #7f8a83;
+  --green: #1f9d4c;
+  --green-600: #157a3b;
+  --green-50: #e7f4eb;
+  --lime: #c6f36d;
+  --on-dark: #f2f5f0;
+  --on-dark-muted: rgba(242,245,240,0.7);
+  --r-sm: 10px;
+  --r: 18px;
+  --r-lg: 28px;
+  --shadow: 0 1px 2px rgba(8,19,13,0.05), 0 10px 30px -12px rgba(8,19,13,0.14);
+  --shadow-lg: 0 40px 80px -30px rgba(0,0,0,0.55);
+  --display: 'Barlow Condensed', 'Arial Narrow', Impact, sans-serif;
+  --sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 }
 
-html { scroll-behavior: smooth; overflow-x: hidden; }
-section[id] { scroll-margin-top: 102px; }
-
+html { scroll-behavior: smooth; }
 body {
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.6;
   color: var(--text);
-  background: var(--bg);
-  line-height: 1.65;
-  letter-spacing: -0.011em;
-  font-feature-settings: 'ss01' on, 'cv11' on, 'kern' on;
+  background: var(--paper);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  text-rendering: optimizeLegibility;
   overflow-x: hidden;
-  max-width: 100%;
 }
-h1, h2, h3, h4, h5, h6 { letter-spacing: -0.02em; }
-p { letter-spacing: -0.008em; }
+img { max-width: 100%; display: block; }
+a { color: inherit; }
+.container { width: 100%; max-width: 1180px; margin: 0 auto; padding-inline: 24px; }
+section[id] { scroll-margin-top: 96px; }
+.ico { width: 20px; height: 20px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 
-/* NAV */
-nav {
-  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
-  height: 96px;
-  background: rgba(10,15,12,0.92);
-  backdrop-filter: blur(16px);
-  border-bottom: 1px solid var(--border);
-  display: flex; align-items: center; justify-content: space-between;
-  padding: 0 3rem;
-}
-.nav-logo { display: flex; align-items: center; gap: 10px; text-decoration: none; }
-.nav-logo-icon { width: 84px; height: 84px; border-radius: 12px; overflow: hidden; display: flex; align-items: center; justify-content: center; }
-.nav-logo-icon img { width: 100%; height: 100%; object-fit: cover; border-radius: 12px; }
-.nav-logo-text { color: var(--white); font-weight: 700; font-size: 1.4rem; letter-spacing: -0.4px; font-family: 'Barlow Condensed', sans-serif; }
-.nav-logo-text .brand-suffix { font-weight: 500; font-size: 0.85em; letter-spacing: 0; opacity: 0.85; margin-left: 0.3em; }
-.nav-cta { background: var(--green) !important; color: var(--white) !important; padding: 0.45rem 1.1rem; border-radius: 6px; font-weight: 700 !important; text-decoration: none; transition: background 0.2s !important; border: none; cursor: pointer; font-size: 0.875rem; }
-.nav-cta:hover { background: var(--green-dark) !important; }
-.nav-links { display: flex; align-items: center; gap: 1.5rem; }
-.nav-links a { color: rgba(232,237,233,0.75); font-size: 0.9rem; font-weight: 500; text-decoration: none; transition: color 0.2s; white-space: nowrap; }
-.nav-links a:hover { color: var(--white); }
-.nav-right { display: flex; align-items: center; gap: 0.75rem; }
-.nav-hamburger { display: none; flex-direction: column; gap: 5px; background: none; border: none; cursor: pointer; padding: 4px; }
-.nav-hamburger span { display: block; width: 22px; height: 2px; background: var(--white); border-radius: 2px; transition: 0.2s; }
-.nav-mobile-menu { display: none; flex-direction: column; background: var(--bg-card); border-bottom: 1px solid var(--border); padding: 1rem 1.5rem 1.5rem; gap: 0.25rem; position: sticky; top: 64px; z-index: 999; }
-.nav-mobile-menu a { color: rgba(232,237,233,0.8); text-decoration: none; font-size: 1rem; font-weight: 500; padding: 0.6rem 0; border-bottom: 1px solid rgba(255,255,255,0.06); }
-.nav-mobile-menu a:last-child { border-bottom: none; }
-.nav-mobile-menu .nav-mobile-enroll { color: var(--green) !important; font-weight: 700; }
-.nav-mobile-menu.open { display: flex; }
+/* BUTTONS */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; font-family: inherit; font-weight: 700; font-size: 0.95rem; line-height: 1; padding: 0.85rem 1.3rem; border-radius: 999px; border: 1px solid transparent; text-decoration: none; cursor: pointer; white-space: nowrap; transition: transform 0.15s ease, background 0.2s, box-shadow 0.2s, border-color 0.2s, color 0.2s; }
+.btn:hover { transform: translateY(-1px); }
+.btn .arrow { transition: transform 0.2s; }
+.btn:hover .arrow { transform: translateX(3px); }
+.btn-primary { background: var(--green); color: #fff; box-shadow: 0 10px 24px -10px rgba(31,157,76,0.8); }
+.btn-primary:hover { background: var(--green-600); }
+.btn-lime { background: var(--lime); color: var(--ink); box-shadow: 0 10px 30px -10px rgba(198,243,109,0.6); }
+.btn-lime:hover { background: #d6fa8c; }
+.btn-light { background: #fff; color: var(--ink); }
+.btn-ghost-light { background: rgba(255,255,255,0.06); color: #fff; border-color: rgba(255,255,255,0.24); }
+.btn-ghost-light:hover { background: rgba(255,255,255,0.12); border-color: rgba(255,255,255,0.4); }
+.btn-ghost { background: transparent; color: var(--text); border-color: var(--line-2); }
+.btn-ghost:hover { border-color: var(--green); color: var(--green-600); }
+.btn-lg { padding: 1.05rem 1.6rem; font-size: 1rem; }
+.btn-sm { padding: 0.6rem 1rem; font-size: 0.85rem; }
 
-/* HERO COMPACT */
-.hero-compact { display: grid; grid-template-columns: 1.1fr 1fr; gap: 2rem; padding: 4rem 2.5rem 3rem; background: var(--bg); position: relative; overflow: hidden; margin-top: 66px; align-items: start; }
-.hero-compact::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at 30% 60%, rgba(34,162,77,0.12) 0%, transparent 60%); pointer-events: none; }
-.hero-left { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: flex-start; text-align: left; }
-.hero-eyebrow { display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--green-border); background: var(--green-dim); color: #6fcf97; padding: 5px 14px; border-radius: 100px; font-size: 0.73rem; font-weight: 700; letter-spacing: 0.8px; text-transform: uppercase; margin-bottom: 1rem; width: fit-content; }
-.hero-compact h1 { font-family: 'Barlow Condensed', sans-serif; font-size: clamp(3rem, 5vw, 4.5rem); font-weight: 800; color: var(--white); line-height: 1.0; letter-spacing: -0.5px; margin-bottom: 0.8rem; }
-.hero-sub { font-size: 1.1rem; color: var(--text-mid); max-width: 480px; line-height: 1.65; margin-bottom: 1.4rem; }
-.hero-ctas { display: flex; gap: 0.9rem; flex-wrap: wrap; margin-bottom: 1.2rem; }
-.btn-hero-primary { font-size: 1.05rem; padding: 0.95rem 1.6rem; box-shadow: 0 4px 14px rgba(34,162,77,0.35); }
-.btn-hero-primary:hover { transform: translateY(-1px); box-shadow: 0 6px 18px rgba(34,162,77,0.5); }
-.btn-green { display: inline-flex; align-items: center; gap: 6px; background: var(--green); color: var(--white); padding: 0.9rem 1.9rem; border-radius: 8px; font-weight: 700; font-size: 1rem; text-decoration: none; border: none; cursor: pointer; transition: background 0.2s, transform 0.15s; }
-.btn-green:hover { background: var(--green-dark); transform: translateY(-1px); }
-.btn-outline { display: inline-flex; align-items: center; gap: 6px; background: transparent; color: var(--green); padding: 0.9rem 1.9rem; border-radius: 8px; font-weight: 700; font-size: 1rem; text-decoration: none; border: 2px solid var(--green); cursor: pointer; transition: background 0.2s, color 0.2s, box-shadow 0.2s, transform 0.15s; }
-.btn-outline:hover { background: var(--green); color: var(--white); box-shadow: 0 0 22px rgba(34,162,77,0.65); transform: translateY(-1px); }
+/* HEADER */
+.site-header { position: sticky; top: 0; z-index: 100; }
+.announce { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 0.35rem 0.6rem; padding: 0.55rem 1rem; background: var(--green); color: #fff; font-size: 0.86rem; font-weight: 500; text-align: center; text-decoration: none; }
+.announce b { font-weight: 800; }
+.announce .go { font-weight: 700; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+.announce:hover .go { text-decoration-thickness: 2px; }
+.nav { background: rgba(8,19,13,0.86); backdrop-filter: saturate(160%) blur(16px); -webkit-backdrop-filter: saturate(160%) blur(16px); border-bottom: 1px solid rgba(255,255,255,0.08); }
+.nav-inner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; height: 68px; }
+.brand { display: flex; align-items: center; gap: 10px; color: #fff; text-decoration: none; }
+.brand img { width: 44px; height: 44px; border-radius: 10px; object-fit: cover; }
+.brand-name { font-family: var(--display); font-size: 1.55rem; font-weight: 800; letter-spacing: 0.2px; line-height: 1; }
+.brand-name span { font-weight: 600; opacity: 0.65; margin-left: 0.2em; }
+.nav-links { display: flex; align-items: center; gap: 1.75rem; }
+.nav-links a { color: var(--on-dark-muted); font-size: 0.92rem; font-weight: 500; text-decoration: none; transition: color 0.2s; }
+.nav-links a:hover { color: #fff; }
+.nav-actions { display: flex; align-items: center; gap: 0.5rem; }
+.menu-btn { display: none; width: 42px; height: 42px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.16); background: transparent; color: #fff; cursor: pointer; align-items: center; justify-content: center; }
+.mobile-menu { display: none; background: var(--ink); border-bottom: 1px solid rgba(255,255,255,0.08); padding: 0.25rem 24px 1.25rem; }
+.mobile-menu.open { display: block; }
+.mobile-menu a { display: block; padding: 0.9rem 0; color: var(--on-dark); font-weight: 500; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,0.07); }
+.mobile-menu a.btn { margin-top: 1rem; border-bottom: 0; padding: 1rem; display: flex; }
 
-/* GLANCE MINI GRID */
-.glance-mini { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.75rem; margin-bottom: 0.9rem; margin-top: 1rem; }
-.glance-mini-item { font-size: 0.95rem; color: #dddddd; line-height: 1.5; }
-.glance-mini-item strong { color: var(--white); font-weight: 600; display: block; margin-bottom: 2px; }
+/* HERO */
+.hero { position: relative; background: var(--ink); color: var(--on-dark); overflow: hidden; padding-top: 72px; }
+.hero::before { content: ""; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(55% 60% at 85% 15%, rgba(31,157,76,0.38), transparent 65%), radial-gradient(40% 50% at 0% 100%, rgba(198,243,109,0.10), transparent 60%); }
+.hero-lines { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0.06; pointer-events: none; }
+.hero-grid { position: relative; display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 64px; align-items: center; }
+.pill { display: inline-flex; align-items: center; gap: 0.55rem; padding: 0.45rem 0.9rem; border-radius: 999px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.14); font-size: 0.8rem; font-weight: 600; }
+.pulse { width: 8px; height: 8px; border-radius: 50%; background: var(--lime); animation: pulse 2s infinite; }
+@keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(198,243,109,0.6); } 70% { box-shadow: 0 0 0 10px rgba(198,243,109,0); } 100% { box-shadow: 0 0 0 0 rgba(198,243,109,0); } }
+.hero h1 { font-family: var(--display); font-weight: 800; text-transform: uppercase; font-size: clamp(3.2rem, 7.2vw, 6rem); line-height: 0.9; letter-spacing: -0.005em; color: #fff; margin: 1.3rem 0 1.4rem; }
+.hero h1 .hl { color: var(--lime); }
+.hero-lede { font-size: 1.15rem; color: var(--on-dark-muted); max-width: 540px; }
+.hero-ctas { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 2rem 0 1.8rem; }
+.proof { display: flex; align-items: center; gap: 0.9rem; }
+.jerseys { display: flex; }
+.jerseys span { width: 36px; height: 36px; margin-left: -10px; border-radius: 50%; border: 2px solid var(--ink); display: grid; place-items: center; font-family: var(--display); font-weight: 800; font-size: 0.95rem; color: #fff; }
+.jerseys span:first-child { margin-left: 0; }
+.jerseys span:nth-child(1) { background: #2563eb; }
+.jerseys span:nth-child(2) { background: #e11d48; }
+.jerseys span:nth-child(3) { background: #f59e0b; }
+.jerseys span:nth-child(4) { background: var(--lime); color: var(--ink); }
+.proof p { font-size: 0.9rem; line-height: 1.35; color: var(--on-dark-muted); }
+.proof strong { display: block; color: #fff; font-size: 1rem; }
+.hero-media { position: relative; }
+.hero-photo { position: relative; aspect-ratio: 4 / 5; border-radius: var(--r-lg); overflow: hidden; box-shadow: var(--shadow-lg); }
+.hero-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 72%; }
+.hero-photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(8,19,13,0.35), transparent 35%); }
+.float { position: absolute; display: flex; align-items: center; gap: 0.75rem; padding: 0.8rem 1rem; border-radius: 16px; background: rgba(255,255,255,0.96); color: var(--text); font-size: 0.82rem; line-height: 1.25; box-shadow: 0 24px 50px -16px rgba(0,0,0,0.55); }
+.float strong { display: block; font-size: 0.95rem; }
+.float span { color: var(--muted); }
+.float-ico { width: 38px; height: 38px; border-radius: 11px; display: grid; place-items: center; background: var(--green-50); color: var(--green); flex: none; }
+.float-a { left: -32px; bottom: 12%; }
+.float-b { right: -20px; top: 8%; }
+.hero-facts { position: relative; display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 72px; padding-block: 28px; border-top: 1px solid rgba(255,255,255,0.1); }
+.fact { display: flex; gap: 0.8rem; align-items: flex-start; }
+.fact .ico { color: var(--lime); margin-top: 3px; }
+.fact small { display: block; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--on-dark-muted); }
+.fact b { display: block; color: #fff; font-weight: 600; font-size: 0.98rem; line-height: 1.35; margin-top: 0.15rem; }
 
-/* STATS MINI STRIP */
-.stats-mini { display: flex; gap: 1.5rem; margin-top: 1rem; font-size: 1rem; color: #4CAF50; font-weight: 700; flex-wrap: wrap; }
+/* CREDENTIALS STRIP */
+.creds { background: var(--card); border-bottom: 1px solid var(--line); }
+.creds-inner { display: grid; grid-template-columns: auto repeat(3, 1fr); gap: 28px; align-items: center; padding-block: 24px; }
+.creds-label { font-size: 0.72rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--soft); max-width: 120px; line-height: 1.4; }
+.cred { display: flex; align-items: center; gap: 0.8rem; }
+.cred-mark { width: 42px; height: 42px; flex: none; border-radius: 12px; display: grid; place-items: center; background: var(--ink); color: var(--lime); font-size: 1.15rem; }
+.flag-de { width: 22px; height: 15px; border-radius: 3px; background: linear-gradient(#111 0 33.3%, #dd0000 33.3% 66.6%, #ffce00 66.6%); }
+.cred b { display: block; font-family: var(--display); font-size: 1.2rem; font-weight: 800; text-transform: uppercase; line-height: 1.05; }
+.cred span { font-size: 0.82rem; color: var(--muted); }
 
-.hero-image { position: relative; overflow: hidden; border-radius: 12px; height: 100%; min-height: 400px; }
-.hero-image img { width: 100%; height: 100%; object-fit: cover; object-position: center 15%; display: block; }
-.hero-image::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to right, var(--bg) 0%, transparent 35%), linear-gradient(to top, var(--bg) 0%, transparent 20%); }
+/* SECTIONS */
+.section { padding-block: 104px; }
+.section.white { background: var(--card); }
+.section-head { max-width: 720px; margin-bottom: 52px; }
+.section-head.center { margin-inline: auto; text-align: center; }
+.eyebrow { display: inline-block; margin-bottom: 0.9rem; font-size: 0.76rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--green); }
+.h2 { font-family: var(--display); font-weight: 800; text-transform: uppercase; font-size: clamp(2.4rem, 4.8vw, 3.8rem); line-height: 0.95; letter-spacing: -0.005em; }
+.lead { margin-top: 1.1rem; font-size: 1.1rem; color: var(--muted); }
+.lead strong { color: var(--text); }
 
-/* SECTION BASE */
-.section { padding: 3rem 2.5rem; }
-.section-inner { max-width: 1140px; margin: 0 auto; }
-.section-tag { display: inline-flex; align-items: center; gap: 6px; background: rgba(74,222,128,0.1); border: 1px solid rgba(74,222,128,0.28); color: #6fcf97; font-size: 0.72rem; font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase; padding: 6px 14px; border-radius: 100px; margin-bottom: 1rem; backdrop-filter: blur(8px); }
-.section-tag::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: #4ade80; box-shadow: 0 0 8px rgba(74,222,128,0.7); }
-.section h2 { font-family: 'Barlow Condensed', sans-serif; font-size: clamp(2.1rem, 3.2vw, 2.8rem); font-weight: 700; color: var(--white); line-height: 1.08; letter-spacing: -0.015em; margin-bottom: 0.85rem; }
-.section-sub { font-size: 1.05rem; color: var(--text-mid); line-height: 1.7; max-width: 600px; }
+/* CLASS CARD */
+.class-card { display: grid; grid-template-columns: 1.2fr 1fr; background: var(--card); border: 1px solid var(--line); border-radius: var(--r-lg); overflow: hidden; box-shadow: var(--shadow); }
+.class-main { padding: 44px; }
+.class-side { padding: 44px; background: linear-gradient(180deg, #eef7f0 0%, #e5f1e8 100%); border-left: 1px solid var(--line); }
+.chips { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.2rem; }
+.chip { display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.35rem 0.75rem; border-radius: 999px; font-size: 0.76rem; font-weight: 700; color: var(--muted); background: var(--paper); border: 1px solid var(--line); }
+.chip-live { color: var(--green-600); background: var(--green-50); border-color: rgba(31,157,76,0.28); }
+.chip-live::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--green); }
+.class-main h3 { font-family: var(--display); font-size: clamp(1.9rem, 3.2vw, 2.5rem); font-weight: 800; text-transform: uppercase; line-height: 0.98; margin-bottom: 1.7rem; }
+.details { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; margin-bottom: 1.9rem; background: var(--line); border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; }
+.details > div { background: var(--card); padding: 1rem 1.15rem; }
+.details dt { display: flex; align-items: center; gap: 0.4rem; margin-bottom: 0.3rem; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--soft); }
+.details dt .ico { width: 15px; height: 15px; color: var(--green); }
+.details dd { font-weight: 700; font-size: 1.02rem; line-height: 1.3; }
+.details dd small { display: block; margin-top: 0.15rem; font-weight: 500; font-size: 0.85rem; color: var(--muted); }
+.fine { margin-top: 1rem; font-size: 0.86rem; color: var(--muted); }
+.class-side h4 { margin-bottom: 1rem; font-size: 0.76rem; font-weight: 800; letter-spacing: 0.13em; text-transform: uppercase; color: var(--green-600); }
+.checks { list-style: none; display: grid; gap: 0.85rem; margin-bottom: 2.2rem; }
+.checks li { position: relative; padding-left: 2rem; font-size: 0.98rem; line-height: 1.45; }
+.checks li::before { content: ""; position: absolute; left: 0; top: 0.05rem; width: 1.3rem; height: 1.3rem; border-radius: 50%; background: var(--green) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center / 62% no-repeat; }
+.steps { list-style: none; counter-reset: step; display: grid; gap: 0.85rem; }
+.steps li { counter-increment: step; display: flex; align-items: flex-start; gap: 0.8rem; font-size: 0.95rem; line-height: 1.45; }
+.steps li::before { content: counter(step); flex: none; width: 1.6rem; height: 1.6rem; border-radius: 50%; display: grid; place-items: center; background: var(--ink); color: #fff; font-size: 0.78rem; font-weight: 800; }
 
-/* THIS WEEK SESSION CARDS */
-.session-intro { text-align: center; margin-bottom: 2rem; }
-.session-intro h2 { margin-bottom: 0.3rem; }
-.session-sub { font-size: 0.9rem; color: var(--text-mid); margin-top: 0.5rem; }
-.session-cards-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; }
-.session-card { background: var(--bg-raised); border: 1px solid var(--border); border-radius: 12px; padding: 1.4rem; transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s; }
-.session-card:hover { transform: translateY(-3px); box-shadow: 0 10px 32px rgba(34,162,77,0.12); border-color: rgba(34,162,77,0.35); }
-.session-card-num { font-family: 'Barlow Condensed', sans-serif; font-size: 1.8rem; font-weight: 700; color: var(--green); line-height: 1; margin-bottom: 0.8rem; display: inline-block; }
-.session-card-type { display: inline-block; background: var(--green-dim); border: 1px solid var(--green-border); color: #6fcf97; font-size: 0.65rem; font-weight: 700; letter-spacing: 0.5px; padding: 2px 8px; border-radius: 100px; text-transform: uppercase; margin-bottom: 0.8rem; }
-.session-card-title { font-family: 'Barlow Condensed', sans-serif; font-size: 1.2rem; font-weight: 700; color: var(--white); margin-bottom: 0.4rem; line-height: 1.2; }
-.session-card-time { font-size: 0.78rem; color: var(--text-dim); margin-bottom: 0.8rem; display: block; }
-.session-card-desc { font-size: 0.95rem; color: var(--text-mid); line-height: 1.55; }
-.session-card-svg { width: 100%; height: auto; margin-top: 1rem; display: block; }
+/* WEEKLY PLAN */
+.plan-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px 48px; flex-wrap: wrap; margin-bottom: 40px; }
+.plan-head .section-head { margin-bottom: 0; }
+.plan-note { display: none; margin-top: 1rem; font-weight: 700; color: #b76e00; }
+.plan-meta { font-size: 0.95rem; color: var(--muted); max-width: 360px; }
+.plan-meta b { display: block; color: var(--text); font-size: 0.76rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 0.3rem; }
+.plan-flow { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.plan-step { --step-color: var(--green); position: relative; display: flex; flex-direction: column; padding: 24px 22px 22px; background: var(--paper); border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; transition: transform 0.2s, box-shadow 0.2s, background 0.2s; }
+.plan-step::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 4px; background: var(--step-color); }
+.plan-step:hover { transform: translateY(-3px); background: var(--card); box-shadow: var(--shadow); }
+.plan-step-head { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; margin-bottom: 0.9rem; }
+.plan-step-time { padding: 0.25rem 0.6rem; border-radius: 999px; font-size: 0.74rem; font-weight: 800; color: var(--text); background: color-mix(in srgb, var(--step-color) 20%, white); }
+.plan-step-tag { font-size: 0.7rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: var(--soft); }
+.plan-step-title { font-family: var(--display); font-size: 1.4rem; font-weight: 800; text-transform: uppercase; line-height: 1.02; margin-bottom: 0.65rem; }
+.plan-step-space { align-self: flex-start; margin-bottom: 0.75rem; padding: 0.2rem 0.6rem; border-radius: 999px; font-size: 0.72rem; font-weight: 600; color: var(--muted); background: var(--card); border: 1px solid var(--line); }
+.plan-step-desc { font-size: 0.9rem; color: var(--muted); margin-bottom: 1rem; }
+.plan-step-focus { margin-top: auto; padding-top: 0.85rem; border-top: 1px dashed var(--line-2); }
+.plan-step-focus-label { margin-bottom: 0.35rem; font-size: 0.68rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: var(--step-color); }
+.plan-step-focus ul { padding-left: 1rem; font-size: 0.85rem; line-height: 1.5; }
+.plan-foot { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px 24px; margin-top: 28px; font-size: 0.9rem; color: var(--muted); }
+.plan-foot a { display: inline-flex; align-items: center; gap: 0.45rem; font-weight: 700; color: var(--green-600); text-decoration: none; }
+.plan-foot a:hover { text-decoration: underline; }
 
-/* WEEKLY TRAINING PLAN — age tabs + flow */
-.age-tabs { display: flex; gap: 0.75rem; max-width: 640px; margin: 0 auto 2.25rem; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 14px; padding: 0.4rem; }
-.age-tab { flex: 1; background: transparent; border: 1px solid transparent; border-radius: 10px; padding: 0.85rem 0.9rem; cursor: pointer; color: rgba(232,237,233,0.6); text-align: center; transition: background 0.2s, color 0.2s, border-color 0.2s, transform 0.15s; font-family: inherit; }
-.age-tab:hover { color: rgba(232,237,233,0.9); background: rgba(255,255,255,0.03); }
-.age-tab.active { background: rgba(34,162,77,0.14); border-color: rgba(34,162,77,0.45); color: #fff; }
-.age-tab-label { font-family: 'Barlow Condensed', sans-serif; font-size: 1.05rem; font-weight: 700; letter-spacing: 0.3px; text-transform: uppercase; line-height: 1.1; }
-.age-tab-sub { font-size: 0.75rem; margin-top: 0.25rem; opacity: 0.8; }
+/* WHY */
+.why-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.why-card { padding: 34px 32px; background: var(--card); border: 1px solid var(--line); border-radius: var(--r); transition: transform 0.2s, box-shadow 0.2s; }
+.why-card:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
+.why-num { margin-bottom: 1.2rem; font-family: var(--display); font-size: 3rem; font-weight: 800; line-height: 1; color: var(--green); }
+.why-card h3 { margin-bottom: 0.5rem; font-size: 1.22rem; font-weight: 700; line-height: 1.3; letter-spacing: -0.01em; }
+.why-card p { font-size: 0.97rem; color: var(--muted); }
 
-.plan-flow { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
-.plan-step { position: relative; background: var(--bg-raised); border: 1px solid rgba(255,255,255,0.06); border-top: 3px solid var(--step-color, var(--green)); border-radius: 12px; padding: 1.25rem 1.1rem; display: flex; flex-direction: column; transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s; }
-.plan-step:hover { transform: translateY(-3px); box-shadow: 0 10px 32px rgba(0,0,0,0.25); }
-.plan-step-head { display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 0.7rem; }
-.plan-step-time { font-family: 'Barlow Condensed', sans-serif; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.5px; text-transform: uppercase; color: #111; background: var(--step-color, var(--green)); padding: 0.2rem 0.55rem; border-radius: 12px; }
-.plan-step-tag { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.8px; text-transform: uppercase; color: rgba(232,237,233,0.65); }
-.plan-step-title { font-family: 'Barlow Condensed', sans-serif; font-size: 1.2rem; font-weight: 700; color: #fff; line-height: 1.2; margin: 0 0 0.55rem; text-transform: uppercase; letter-spacing: 0.3px; }
-.plan-step-desc { font-size: 0.9rem; color: rgba(232,237,233,0.75); line-height: 1.6; margin: 0 0 0.9rem; }
-.plan-step-focus { margin-top: auto; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.06); border-radius: 8px; padding: 0.7rem 0.85rem; }
-.plan-step-focus-label { font-size: 0.65rem; font-weight: 800; letter-spacing: 0.7px; text-transform: uppercase; color: var(--step-color, var(--green)); margin-bottom: 0.4rem; }
-.plan-step-focus ul { margin: 0; padding-left: 1rem; color: rgba(232,237,233,0.75); font-size: 0.82rem; line-height: 1.55; }
-.plan-step-focus li { margin-bottom: 0.15rem; }
-.plan-step-space { display: inline-flex; align-items: center; gap: 0.35rem; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 100px; padding: 0.18rem 0.6rem; font-size: 0.7rem; font-weight: 600; color: rgba(232,237,233,0.78); margin-bottom: 0.75rem; }
-.plan-step-space::before { content: "📏"; font-size: 0.8rem; }
+/* COACH */
+.dark { background: var(--ink); color: var(--on-dark); }
+.dark .h2 { color: #fff; }
+.dark .eyebrow { color: var(--lime); }
+.dark .lead { color: var(--on-dark-muted); }
+.coach-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 72px; align-items: center; }
+.coach-photos { position: relative; padding-bottom: 40px; }
+.coach-photos .p1 { width: 80%; aspect-ratio: 4 / 5; object-fit: cover; object-position: top; border-radius: var(--r-lg); }
+.coach-photos .p2 { position: absolute; right: 0; bottom: 0; width: 56%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--r); border: 6px solid var(--ink); box-shadow: var(--shadow-lg); }
+.coach-photos figcaption { position: absolute; left: 14px; top: 14px; padding: 0.35rem 0.7rem; border-radius: 999px; background: rgba(8,19,13,0.75); backdrop-filter: blur(6px); color: #fff; font-size: 0.75rem; font-weight: 600; }
+.cred-list { list-style: none; display: grid; gap: 12px; margin: 2rem 0; }
+.cred-list li { display: flex; align-items: center; gap: 1rem; padding: 16px 18px; border-radius: var(--r); background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.09); }
+.cred-list .cred-mark { background: rgba(198,243,109,0.12); }
+.cred-list b { display: block; color: #fff; font-size: 1rem; }
+.cred-list span { font-size: 0.88rem; color: var(--on-dark-muted); }
+.mission { margin-top: 0.5rem; padding-left: 1rem; border-left: 3px solid var(--lime); color: var(--on-dark); font-size: 1rem; }
+.coach-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2rem; }
 
-/* Coach PPTX download button */
-.btn-pptx { display: inline-flex; align-items: center; gap: 0.7rem; padding: 0.9rem 1.5rem; background: rgba(34,162,77,0.14); border: 1px solid rgba(34,162,77,0.5); color: #6fcf97; border-radius: 10px; font-family: 'Barlow Condensed', sans-serif; font-size: 1.05rem; font-weight: 700; letter-spacing: 0.4px; text-transform: uppercase; text-decoration: none; transition: background 0.2s, transform 0.2s, border-color 0.2s; }
-.btn-pptx:hover { background: rgba(34,162,77,0.24); border-color: rgba(34,162,77,0.75); color: #fff; transform: translateY(-2px); }
+/* PRIVATE TRAINING ADD-ON */
+.private-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; }
+.addon-list { list-style: none; display: grid; gap: 0.7rem; margin: 1.8rem 0; }
+.addon-list li { display: flex; align-items: center; gap: 0.7rem; font-weight: 500; }
+.addon-list .ico { color: var(--green); }
+.intro-note { padding: 16px 18px; border-radius: var(--r); background: var(--card); border: 1px solid var(--line); font-size: 0.92rem; color: var(--muted); }
+.intro-note a { font-weight: 700; color: var(--green-600); }
+.price-list { display: grid; gap: 12px; }
+.price-row { display: grid; grid-template-columns: 1fr auto auto; align-items: center; gap: 20px; padding: 20px 22px; background: var(--card); border: 1px solid var(--line); border-radius: var(--r); transition: border-color 0.2s, box-shadow 0.2s; }
+.price-row:hover { border-color: rgba(31,157,76,0.4); box-shadow: var(--shadow); }
+.price-row.featured { border-color: var(--green); box-shadow: 0 0 0 3px rgba(31,157,76,0.12); }
+.price-name { display: flex; align-items: center; flex-wrap: wrap; gap: 0.5rem; font-weight: 700; font-size: 1.02rem; }
+.price-save { padding: 0.15rem 0.55rem; border-radius: 999px; font-size: 0.7rem; font-weight: 800; color: var(--green-600); background: var(--green-50); }
+.price-note { font-size: 0.86rem; color: var(--muted); }
+.price-row .btn { min-width: 116px; }
+.price-amt { font-family: var(--display); font-size: 2.1rem; font-weight: 800; line-height: 1; }
+.pricing-loading { padding: 1.5rem; text-align: center; color: var(--muted); }
+.test-banner { display: none; margin-bottom: 12px; padding: 0.7rem 1rem; border-radius: var(--r-sm); background: #fff6e0; border: 1px solid #f3cf7a; color: #8a5a00; font-size: 0.85rem; font-weight: 600; }
+.gift-row { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px 20px; margin-top: 16px; padding: 18px 22px; border: 1px dashed var(--line-2); border-radius: var(--r); }
+.gift-row h3 { font-size: 1rem; font-weight: 700; }
+.gift-row p { font-size: 0.85rem; color: var(--muted); }
+.gift-btns { display: flex; flex-wrap: wrap; gap: 0.5rem; }
 
-/* WHY qmtk - 3 CARDS */
-.why-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 2rem; }
-.why-card { background: var(--bg-raised); border: 1px solid var(--border); border-radius: 12px; padding: 1.6rem; transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s; }
-.why-card:hover { transform: translateY(-3px); box-shadow: 0 10px 32px rgba(34,162,77,0.12); border-color: rgba(34,162,77,0.35); }
-.why-card-icon { font-size: 1.8rem; margin-bottom: 0.8rem; line-height: 1; }
-.why-card h3 { font-family: 'Barlow Condensed', sans-serif; font-size: 1.3rem; font-weight: 700; color: var(--white); margin-bottom: 0.5rem; line-height: 1.2; }
-.why-card p { font-size: 0.95rem; color: var(--text-mid); line-height: 1.6; }
+/* FAQ */
+.faq-list { max-width: 860px; margin: 0 auto; display: grid; gap: 10px; }
+.faq-list details { background: var(--paper); border: 1px solid var(--line); border-radius: var(--r); transition: background 0.2s, border-color 0.2s, box-shadow 0.2s; }
+.faq-list details[open] { background: var(--card); border-color: rgba(31,157,76,0.3); box-shadow: var(--shadow); }
+.faq-list summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 20px 22px; font-weight: 700; font-size: 1.02rem; }
+.faq-list summary::-webkit-details-marker { display: none; }
+.faq-list summary::after { content: "+"; flex: none; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; background: var(--card); border: 1px solid var(--line); color: var(--green); font-size: 1.2rem; font-weight: 500; transition: transform 0.25s; }
+.faq-list details[open] summary::after { transform: rotate(45deg); }
+.faq-list details p { padding: 0 22px 22px; color: var(--muted); }
+.faq-list details p a { color: var(--green-600); font-weight: 600; }
 
-/* MISSION SECTION */
-#mission { background: linear-gradient(180deg, var(--bg) 0%, rgba(34,162,77,0.04) 100%); border-top: 1px solid var(--border); }
-.mission-wrap { max-width: 920px; margin: 0 auto; text-align: center; }
-.mission-statement { font-family: 'Barlow Condensed', sans-serif; font-size: clamp(1.8rem, 3.6vw, 2.7rem); font-weight: 800; line-height: 1.18; color: var(--white); margin: 0.8rem 0 1rem; letter-spacing: -0.01em; }
-.mission-statement .accent { color: var(--green); }
-.mission-sub { color: var(--text-dim); font-size: 0.95rem; margin: 0 auto 3rem; max-width: 540px; }
-.mission-values { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; margin-top: 2rem; text-align: left; }
-.mission-value { padding: 1.2rem 0 0; border-top: 2px solid rgba(34,162,77,0.5); }
-.mission-value-num { font-family: 'Barlow Condensed', sans-serif; font-size: 0.85rem; font-weight: 700; color: var(--green); letter-spacing: 0.18em; }
-.mission-value h3 { font-family: 'Barlow Condensed', sans-serif; font-size: 1.18rem; font-weight: 700; color: var(--white); margin: 0.45rem 0 0.55rem; line-height: 1.3; }
-.mission-value p { font-size: 0.92rem; color: var(--text-mid); line-height: 1.6; margin: 0; }
-@media (max-width: 900px) {
-  .mission-values { grid-template-columns: 1fr; gap: 1.4rem; }
-}
+/* INSTAGRAM */
+.ig-head { display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 20px; margin-bottom: 32px; }
+.ig-head .section-head { margin-bottom: 0; }
+.ig-rail { display: flex; gap: 18px; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; padding: 6px 2px 24px; scrollbar-width: thin; scrollbar-color: rgba(31,157,76,0.5) transparent; }
+.ig-card { flex: 0 0 330px; scroll-snap-align: start; border-radius: var(--r); overflow: hidden; background: #fff; border: 1px solid var(--line); box-shadow: var(--shadow); }
+.ig-card .instagram-media { margin: 0 !important; border: 0 !important; border-radius: 0 !important; box-shadow: none !important; min-width: 0 !important; width: 100% !important; max-width: 100% !important; }
 
-/* PROGRAMS - 3 CARDS TIGHT */
-.programs-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.2rem; margin-top: 2rem; }
-.prog-card { background: var(--bg-raised); border: 1px solid var(--border); border-radius: 12px; padding: 1.6rem; transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s; }
-.prog-card:hover { transform: translateY(-3px); box-shadow: 0 10px 32px rgba(34,162,77,0.12); border-color: rgba(34,162,77,0.35); }
-.prog-card.featured { background: rgba(34,162,77,0.08); border-color: rgba(34,162,77,0.35); }
-.prog-card.featured:hover { box-shadow: 0 10px 32px rgba(34,162,77,0.22); }
-.prog-card.private { background: rgba(99,102,241,0.08); border-color: rgba(99,102,241,0.3); }
-.prog-card.private:hover { transform: translateY(-3px); box-shadow: 0 10px 32px rgba(99,102,241,0.15); border-color: rgba(99,102,241,0.55); }
-.prog-card.partnership { background: rgba(234,179,8,0.07); border-color: rgba(234,179,8,0.28); }
-.prog-card.partnership:hover { transform: translateY(-3px); box-shadow: 0 10px 32px rgba(234,179,8,0.12); border-color: rgba(234,179,8,0.5); }
-.prog-icon { font-size: 1.8rem; margin-bottom: 0.8rem; display: block; }
-.prog-card h3 { font-family: 'Barlow Condensed', sans-serif; font-size: 1.3rem; font-weight: 700; color: var(--white); margin-bottom: 0.5rem; }
-.prog-card p { font-size: 0.95rem; color: var(--text-mid); line-height: 1.6; margin-bottom: 0.8rem; }
-.prog-meta { font-size: 0.76rem; color: var(--text-dim); line-height: 1.5; }
-.prog-meta strong { color: var(--green); font-weight: 700; }
-.prog-link { display: inline-block; color: var(--green); text-decoration: none; font-weight: 700; font-size: 0.82rem; margin-top: 0.8rem; transition: opacity 0.2s; }
-.prog-link:hover { opacity: 0.8; }
-.prog-card.private .prog-link { color: #818cf8; }
-.prog-card.partnership .prog-link { color: #facc15; }
-
-/* PRICING / PACKAGES */
-.pricing-section { background: linear-gradient(180deg, var(--bg) 0%, var(--bg-card) 100%); position: relative; overflow: hidden; }
-.pricing-section::before { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 0%, rgba(34,162,77,0.08) 0%, transparent 60%); pointer-events: none; }
-.pricing-header { text-align: center; max-width: 640px; margin: 0 auto 2.5rem; position: relative; z-index: 1; }
-.pricing-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; max-width: 1080px; margin: 0 auto; position: relative; z-index: 1; }
-.pricing-card { position: relative; background: var(--bg-raised); border: 1px solid rgba(255,255,255,0.08); border-radius: 16px; padding: 1.8rem 1.6rem; display: flex; flex-direction: column; transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease; }
-.pricing-card:hover { transform: translateY(-4px); box-shadow: 0 18px 44px rgba(0,0,0,0.35); border-color: rgba(34,162,77,0.4); }
-.pricing-card.featured { background: linear-gradient(155deg, rgba(34,162,77,0.16) 0%, rgba(34,162,77,0.04) 100%); border-color: rgba(34,162,77,0.5); box-shadow: 0 14px 38px rgba(34,162,77,0.18); }
-.pricing-card.featured:hover { box-shadow: 0 22px 56px rgba(34,162,77,0.28); }
-.pricing-badge { position: absolute; top: -10px; left: 50%; transform: translateX(-50%); background: var(--green); color: #fff; font-size: 0.65rem; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase; padding: 4px 12px; border-radius: 100px; box-shadow: 0 4px 14px rgba(34,162,77,0.45); }
-.pricing-card-eyebrow { font-size: 0.72rem; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #6fcf97; margin-bottom: 0.6rem; }
-.pricing-card-name { font-family: 'Barlow Condensed', sans-serif; font-size: 1.5rem; font-weight: 700; color: #fff; margin-bottom: 0.5rem; line-height: 1.1; letter-spacing: -0.01em; }
-.pricing-card-price { display: flex; align-items: baseline; gap: 0.5rem; margin: 0.6rem 0 0.4rem; }
-.pricing-card-price .amount { font-family: 'Barlow Condensed', sans-serif; font-size: 3rem; font-weight: 800; color: #fff; line-height: 1; }
-.pricing-card-price .unit { color: var(--text-mid); font-size: 0.9rem; font-weight: 500; }
-.pricing-card-saving { display: inline-block; font-size: 0.78rem; color: #6fcf97; font-weight: 700; margin-bottom: 1rem; background: rgba(34,162,77,0.12); border: 1px solid rgba(34,162,77,0.3); border-radius: 100px; padding: 3px 10px; width: fit-content; }
-.pricing-card-features { list-style: none; padding: 0; margin: 0.5rem 0 1.4rem; }
-.pricing-card-features li { font-size: 0.9rem; color: var(--text-mid); padding: 0.3rem 0; padding-left: 1.5rem; position: relative; line-height: 1.5; }
-.pricing-card-features li::before { content: "✓"; position: absolute; left: 0; color: #4ade80; font-weight: 800; }
-.pricing-card-cta { display: inline-flex; align-items: center; justify-content: center; gap: 6px; width: 100%; background: var(--green); color: #fff; border: none; padding: 0.85rem 1.2rem; border-radius: 10px; font-weight: 700; font-size: 0.95rem; text-decoration: none; cursor: pointer; margin-top: auto; transition: background 0.2s, transform 0.15s, box-shadow 0.2s; font-family: inherit; }
-.pricing-card-cta:hover { background: var(--green-dark); transform: translateY(-1px); box-shadow: 0 8px 20px rgba(34,162,77,0.4); }
-.pricing-card.featured .pricing-card-cta { box-shadow: 0 6px 16px rgba(34,162,77,0.45); }
-
-.gift-row { max-width: 1080px; margin: 2.5rem auto 0; padding: 1.6rem 1.8rem; border-radius: 16px; background: linear-gradient(135deg, rgba(124,93,250,0.1) 0%, rgba(99,102,241,0.05) 100%); border: 1px solid rgba(124,93,250,0.25); display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap; justify-content: space-between; position: relative; z-index: 1; }
-.gift-row-text h3 { font-family: 'Barlow Condensed', sans-serif; font-size: 1.4rem; font-weight: 700; color: #fff; margin: 0 0 0.2rem; letter-spacing: -0.01em; }
-.gift-row-text p { font-size: 0.92rem; color: var(--text-mid); margin: 0; max-width: 380px; }
-.gift-row-buttons { display: flex; gap: 0.6rem; flex-wrap: wrap; }
-.gift-btn { display: inline-flex; align-items: center; gap: 4px; background: rgba(124,93,250,0.18); border: 1px solid rgba(124,93,250,0.5); color: #c4b5fd; padding: 0.6rem 1.1rem; border-radius: 10px; font-weight: 700; font-size: 0.9rem; text-decoration: none; transition: background 0.2s, transform 0.15s, color 0.2s; }
-.gift-btn:hover { background: rgba(124,93,250,0.32); color: #fff; transform: translateY(-1px); }
-
-.pricing-loading { text-align: center; color: var(--text-dim); padding: 3rem 1rem; font-size: 0.9rem; }
-
-/* THANK YOU MODAL after Square checkout */
-.thanks-overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.7); backdrop-filter: blur(8px); z-index: 9999; display: flex; align-items: center; justify-content: center; padding: 1.5rem; opacity: 0; pointer-events: none; transition: opacity 0.25s ease; }
-.thanks-overlay.show { opacity: 1; pointer-events: auto; }
-.thanks-modal { background: linear-gradient(155deg, rgba(34,162,77,0.18) 0%, var(--bg-card) 60%); border: 1px solid rgba(34,162,77,0.4); border-radius: 20px; max-width: 480px; width: 100%; padding: 2.4rem 2rem; text-align: center; box-shadow: 0 30px 80px rgba(0,0,0,0.6), 0 8px 24px rgba(34,162,77,0.2); transform: translateY(20px); transition: transform 0.3s ease; }
-.thanks-overlay.show .thanks-modal { transform: translateY(0); }
-.thanks-icon { width: 72px; height: 72px; margin: 0 auto 1.2rem; border-radius: 50%; background: rgba(74,222,128,0.18); display: flex; align-items: center; justify-content: center; font-size: 2.2rem; border: 2px solid rgba(74,222,128,0.5); }
-.thanks-modal h2 { font-family: 'Barlow Condensed', sans-serif; font-size: 2rem; font-weight: 800; color: #fff; margin-bottom: 0.5rem; letter-spacing: -0.02em; }
-.thanks-modal p { color: var(--text-mid); font-size: 1rem; line-height: 1.55; margin-bottom: 0.8rem; }
-.thanks-modal .next-steps { background: rgba(255,255,255,0.04); border: 1px solid var(--border); border-radius: 12px; padding: 1rem 1.2rem; margin: 1.4rem 0; text-align: left; }
-.thanks-modal .next-steps .label { color: #6fcf97; font-weight: 700; display: block; margin-bottom: 0.4rem; font-size: 0.78rem; letter-spacing: 0.8px; text-transform: uppercase; }
-.thanks-modal .next-steps p { font-size: 0.92rem; margin: 0; }
-.thanks-close { background: var(--green); color: #fff; border: none; padding: 0.8rem 1.6rem; border-radius: 10px; font-family: inherit; font-weight: 700; font-size: 0.95rem; cursor: pointer; transition: background 0.2s, transform 0.15s; box-shadow: 0 6px 18px rgba(34,162,77,0.4); }
-.thanks-close:hover { background: #1f924a; transform: translateY(-1px); }
-
-/* FAQ - 2 COLUMN ACCORDION */
-.faq-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.8rem; margin-top: 2rem; }
-.faq-item { background: var(--bg-raised); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; cursor: pointer; transition: border-color 0.2s; }
-.faq-item:hover { border-color: rgba(34,162,77,0.35); }
-.faq-item.open { border-color: var(--green-border); background: rgba(34,162,77,0.06); }
-.faq-q { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 1rem 1.3rem; font-size: 1rem; font-weight: 700; color: var(--white); line-height: 1.3; }
-.faq-chevron { color: var(--green); font-size: 0.7rem; transition: transform 0.25s ease; flex-shrink: 0; }
-.faq-item.open .faq-chevron { transform: rotate(180deg); }
-.faq-a { max-height: 0; overflow: hidden; transition: max-height 0.35s cubic-bezier(0.16,1,0.3,1); }
-.faq-item.open .faq-a { max-height: 300px; }
-.faq-a-inner { padding: 0 1.3rem 1rem; font-size: 0.95rem; color: var(--text-mid); line-height: 1.65; border-top: 1px solid var(--border); padding-top: 0.8rem; }
-
-/* INSTAGRAM SECTION */
-.instagram-section { background: linear-gradient(180deg, var(--bg) 0%, var(--bg-card) 100%); border-top: 1px solid var(--border); padding: 4rem 0 3rem; position: relative; overflow: hidden; }
-.instagram-header { max-width: 720px; margin: 0 auto 2.5rem; text-align: center; padding: 0 1.5rem; }
-.instagram-header .section-tag { display: inline-block; margin-bottom: 0.85rem; }
-.instagram-header h2 { margin-bottom: 0.75rem; font-size: clamp(1.8rem, 3.5vw, 2.4rem); }
-.instagram-header p { font-size: 0.98rem; color: var(--text-mid); margin-bottom: 1.25rem; line-height: 1.6; }
-
-/* Horizontal scrolling reel rail */
-.instagram-rail-wrap { position: relative; max-width: 100%; margin: 0 auto; }
-.instagram-rail-wrap::before,
-.instagram-rail-wrap::after { content: ""; position: absolute; top: 0; bottom: 0; width: 64px; pointer-events: none; z-index: 2; }
-.instagram-rail-wrap::before { left: 0; background: linear-gradient(90deg, var(--bg-card) 0%, transparent 100%); }
-.instagram-rail-wrap::after  { right: 0; background: linear-gradient(270deg, var(--bg-card) 0%, transparent 100%); }
-.instagram-posts-grid {
-  display: flex; gap: 1.25rem;
-  overflow-x: auto; overflow-y: hidden;
-  scroll-snap-type: x mandatory;
-  scroll-behavior: smooth;
-  -webkit-overflow-scrolling: touch;
-  padding: 0.5rem 3rem 1.75rem;
-  scrollbar-width: thin;
-  scrollbar-color: rgba(34,162,77,0.5) transparent;
-}
-.instagram-posts-grid::-webkit-scrollbar { height: 8px; }
-.instagram-posts-grid::-webkit-scrollbar-track { background: rgba(255,255,255,0.04); border-radius: 100px; }
-.instagram-posts-grid::-webkit-scrollbar-thumb { background: rgba(34,162,77,0.45); border-radius: 100px; }
-.instagram-posts-grid::-webkit-scrollbar-thumb:hover { background: rgba(34,162,77,0.7); }
-.instagram-post-card {
-  flex: 0 0 340px;
-  width: 340px;
-  scroll-snap-align: start;
-  border-radius: 14px;
-  overflow: hidden;
-  border: 1px solid rgba(255,255,255,0.08);
-  background: #fff;
-  box-shadow: 0 10px 30px rgba(0,0,0,0.35), 0 2px 8px rgba(0,0,0,0.2);
-  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
-}
-.instagram-post-card:hover { transform: translateY(-4px); box-shadow: 0 18px 44px rgba(0,0,0,0.45), 0 4px 12px rgba(34,162,77,0.18); border-color: rgba(34,162,77,0.45); }
-.instagram-post-card .instagram-media { margin: 0 !important; border-radius: 0 !important; box-shadow: none !important; min-width: 0 !important; width: 100% !important; max-width: 100% !important; }
-
-.instagram-scroll-hint { text-align: center; color: var(--text-dim); font-size: 0.78rem; margin-top: 0.5rem; letter-spacing: 0.4px; text-transform: uppercase; font-weight: 600; }
-.instagram-scroll-hint span { opacity: 0.7; }
-
-/* INTRO CALL CTA */
-.intro-call-cta { margin-top: 1.2rem; }
-.intro-call-btn {
-  display: inline-flex; align-items: center; gap: 0.5rem;
-  background: rgba(74,222,128,0.08); border: 1px solid rgba(74,222,128,0.4);
-  color: #4ade80; border-radius: 30px; padding: 0.55rem 1.25rem;
-  font-size: 0.85rem; font-weight: 600; text-decoration: none;
-  transition: background 0.2s, border-color 0.2s;
-}
-.intro-call-btn:hover { background: rgba(74,222,128,0.18); border-color: rgba(74,222,128,0.7); }
+/* FINAL CTA */
+.final-card { position: relative; overflow: hidden; display: grid; grid-template-columns: 1.4fr auto; align-items: center; gap: 32px; padding: 64px; border-radius: var(--r-lg); color: #fff; background: linear-gradient(135deg, #1f9d4c 0%, #116a33 100%); }
+.final-card::before, .final-card::after { content: ""; position: absolute; border-radius: 50%; border: 2px solid rgba(255,255,255,0.14); pointer-events: none; }
+.final-card::before { width: 440px; height: 440px; right: -140px; top: -160px; }
+.final-card::after { width: 220px; height: 220px; right: -30px; top: -50px; }
+.final-card .h2 { color: #fff; position: relative; }
+.final-card p { position: relative; margin-top: 1rem; color: rgba(255,255,255,0.85); font-size: 1.05rem; max-width: 560px; }
+.final-actions { position: relative; display: flex; flex-direction: column; gap: 0.7rem; }
 
 /* FOOTER */
-footer { background: var(--bg-card); border-top: 1px solid var(--border); padding: 1.5rem 2.5rem; display: flex; justify-content: space-between; align-items: flex-start; gap: 1.5rem; flex-wrap: wrap; }
-.footer-brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
-.footer-brand-icon { width: 40px; height: 40px; border-radius: 8px; overflow: hidden; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
-.footer-brand-icon img { width: 100%; height: 100%; object-fit: cover; }
-.footer-brand-text { color: var(--white); font-weight: 700; font-size: 1rem; font-family: 'Barlow Condensed', sans-serif; }
-.footer-brand-text .brand-suffix { font-weight: 500; font-size: 0.85em; opacity: 0.85; margin-left: 0.3em; }
-.footer-socials { display: flex; gap: 0.6rem; margin-top: 0.6rem; }
-.social-btn { width: 32px; height: 32px; border-radius: 6px; background: var(--bg-raised); border: 1px solid var(--border); display: flex; align-items: center; justify-content: center; text-decoration: none; font-size: 0.9rem; transition: background 0.2s, border-color 0.2s; }
-.social-btn:hover { background: var(--bg); border-color: var(--border-bright); }
-.footer-copy { color: var(--text-dim); font-size: 0.72rem; margin-top: 0.5rem; }
-.footer-links { list-style: none; display: flex; flex-direction: column; gap: 0.6rem; }
-.footer-links span { display: block; font-size: 0.68rem; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: var(--green); margin-bottom: 0.3rem; }
-.footer-links a { color: var(--text-dim); text-decoration: none; font-size: 0.82rem; transition: color 0.2s; }
-.footer-links a:hover { color: var(--white); }
+footer { background: var(--ink); color: var(--on-dark-muted); padding-block: 64px 32px; font-size: 0.92rem; }
+.foot-grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr; gap: 40px; }
+.foot-grid p { max-width: 340px; margin-top: 1rem; }
+.foot-grid h5 { margin-bottom: 1rem; font-size: 0.74rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: #fff; }
+.foot-grid ul { list-style: none; display: grid; gap: 0.6rem; }
+.foot-grid a { color: var(--on-dark-muted); text-decoration: none; transition: color 0.2s; }
+.foot-grid a:hover { color: #fff; }
+.socials { display: flex; gap: 0.5rem; margin-top: 1.3rem; }
+.socials a { width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; border: 1px solid rgba(255,255,255,0.12); color: #fff; }
+.socials a:hover { border-color: var(--lime); color: var(--lime); }
+.foot-bottom { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.75rem; margin-top: 48px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.08); font-size: 0.8rem; }
 
-/* CONTACT BUTTON & MODAL */
-#survey-btn { position: fixed; bottom: 1.6rem; right: 1.6rem; z-index: 9998; background: var(--green); color: var(--white); border: none; border-radius: 50px; cursor: pointer; padding: 0.8rem 1.4rem; font-family: 'DM Sans', sans-serif; font-weight: 700; font-size: 0.9rem; box-shadow: 0 4px 24px rgba(34,162,77,0.45); display: flex; align-items: center; gap: 8px; white-space: nowrap; transition: transform 0.2s, box-shadow 0.2s; }
-#survey-btn:hover { transform: translateY(-2px); box-shadow: 0 6px 32px rgba(34,162,77,0.6); }
-#survey-overlay { position: fixed; inset: 0; z-index: 9999; display: none; align-items: center; justify-content: center; padding: 1rem; background: rgba(0,0,0,0.85); backdrop-filter: blur(12px); }
-#survey-modal { background: #0d1410; border: 1px solid rgba(34,162,77,0.35); border-radius: 24px; width: 100%; max-width: 520px; overflow: hidden; box-shadow: 0 40px 100px rgba(0,0,0,0.8); display: flex; flex-direction: column; animation: modalIn 0.4s cubic-bezier(0.22,1,0.36,1); }
-@keyframes modalIn { from { opacity: 0; transform: scale(0.93) translateY(20px); } to { opacity: 1; transform: scale(1) translateY(0); } }
-#survey-modal-header { display: flex; align-items: center; justify-content: space-between; padding: 1.4rem 1.8rem; border-bottom: 1px solid rgba(255,255,255,0.07); background: rgba(34,162,77,0.08); flex-shrink: 0; }
-#survey-modal-header img { width: 40px; height: 40px; border-radius: 10px; box-shadow: 0 2px 12px rgba(34,162,77,0.4); }
-#survey-close-btn { background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.1); cursor: pointer; color: rgba(232,237,233,0.7); font-size: 1.1rem; line-height: 1; padding: 6px 12px; border-radius: 8px; transition: background 0.2s, color 0.2s; font-family: inherit; }
-#survey-close-btn:hover { background: rgba(255,255,255,0.13); color: #fff; }
-#contact-form { display: flex; flex-direction: column; gap: 0.75rem; padding: 2rem; flex: 1; }
-#contact-form input, #contact-form textarea { background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.15); border-radius: 10px; padding: 0.75rem 1rem; color: var(--white); font-family: 'DM Sans', sans-serif; font-size: 0.95rem; outline: none; transition: border-color 0.2s; }
-#contact-form input:focus, #contact-form textarea:focus { border-color: var(--green); }
-#contact-form textarea { resize: vertical; min-height: 100px; }
-#contact-form button { background: var(--green); color: var(--white); border: none; border-radius: 50px; padding: 0.9rem 2rem; font-family: 'DM Sans', sans-serif; font-weight: 700; font-size: 1rem; cursor: pointer; box-shadow: 0 4px 24px rgba(34,162,77,0.45); transition: background 0.2s, transform 0.2s; margin-top: 0.25rem; }
-#contact-form button:hover { background: var(--green-dark); transform: translateY(-2px); }
+/* CONTACT BUTTON + MODAL */
+#survey-btn { position: fixed; right: 22px; bottom: 22px; z-index: 90; display: flex; align-items: center; gap: 0.55rem; padding: 0.8rem 1.2rem; border-radius: 999px; border: 1px solid rgba(255,255,255,0.14); background: var(--ink); color: #fff; font: 700 0.9rem var(--sans); cursor: pointer; box-shadow: 0 16px 36px -10px rgba(8,19,13,0.55); transition: transform 0.2s; }
+#survey-btn:hover { transform: translateY(-2px); }
+#survey-overlay { position: fixed; inset: 0; z-index: 300; display: none; align-items: center; justify-content: center; padding: 16px; background: rgba(8,19,13,0.6); backdrop-filter: blur(6px); }
+#survey-modal { width: 100%; max-width: 480px; overflow: hidden; border-radius: var(--r-lg); background: var(--card); box-shadow: var(--shadow-lg); animation: modalIn 0.35s cubic-bezier(0.22,1,0.36,1); }
+@keyframes modalIn { from { opacity: 0; transform: scale(0.95) translateY(16px); } to { opacity: 1; transform: none; } }
+.modal-head { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 20px 24px; border-bottom: 1px solid var(--line); }
+.modal-head .who { display: flex; align-items: center; gap: 12px; }
+.modal-head img { width: 40px; height: 40px; border-radius: 10px; }
+.modal-head b { display: block; font-size: 1.02rem; }
+.modal-head span { font-size: 0.8rem; color: var(--muted); }
+#survey-close-btn { width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--line); background: var(--paper); color: var(--text); font-size: 1rem; cursor: pointer; }
+#contact-form { display: grid; gap: 10px; padding: 24px; }
+#contact-form input, #contact-form textarea { width: 100%; padding: 0.85rem 1rem; border-radius: 12px; border: 1px solid var(--line-2); background: var(--paper); color: var(--text); font: inherit; outline: none; transition: border-color 0.2s, box-shadow 0.2s; }
+#contact-form input:focus, #contact-form textarea:focus { border-color: var(--green); box-shadow: 0 0 0 3px rgba(31,157,76,0.15); background: #fff; }
+#contact-form textarea { resize: vertical; min-height: 110px; }
+#contact-form button { margin-top: 4px; }
 
-/* ANIMATIONS */
-.reveal, .reveal-left, .reveal-right { will-change: transform, opacity; opacity: 0; transform: translateY(40px); transition: opacity 0.7s cubic-bezier(0.16,1,0.3,1), transform 0.7s cubic-bezier(0.16,1,0.3,1); }
-.reveal.visible, .reveal-left.visible, .reveal-right.visible { opacity: 1; transform: translateY(0); }
-.reveal-left { transform: translateX(-50px); transition: opacity 0.75s cubic-bezier(0.16,1,0.3,1), transform 0.75s cubic-bezier(0.16,1,0.3,1); }
-.reveal-left.visible { transform: translateX(0); }
-.reveal-right { transform: translateX(50px); transition: opacity 0.75s cubic-bezier(0.16,1,0.3,1), transform 0.75s cubic-bezier(0.16,1,0.3,1); }
-.reveal-right.visible { transform: translateX(0); }
+/* THANK YOU MODAL after Square checkout */
+.thanks-overlay { position: fixed; inset: 0; z-index: 400; display: flex; align-items: center; justify-content: center; padding: 16px; background: rgba(8,19,13,0.65); backdrop-filter: blur(8px); opacity: 0; pointer-events: none; transition: opacity 0.25s ease; }
+.thanks-overlay.show { opacity: 1; pointer-events: auto; }
+.thanks-modal { width: 100%; max-width: 460px; padding: 40px 32px; border-radius: var(--r-lg); background: var(--card); text-align: center; box-shadow: var(--shadow-lg); transform: translateY(20px); transition: transform 0.3s ease; }
+.thanks-overlay.show .thanks-modal { transform: none; }
+.thanks-icon { width: 72px; height: 72px; margin: 0 auto 1.2rem; border-radius: 50%; display: grid; place-items: center; background: var(--green-50); font-size: 2.2rem; }
+.thanks-modal h2 { margin-bottom: 0.4rem; font-family: var(--display); font-size: 2.2rem; font-weight: 800; text-transform: uppercase; }
+.thanks-modal p { color: var(--muted); }
+.next-steps { margin: 1.4rem 0; padding: 1rem 1.2rem; border-radius: var(--r); background: var(--paper); text-align: left; }
+.next-steps .label { display: block; margin-bottom: 0.35rem; font-size: 0.74rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--green-600); }
+.next-steps p { font-size: 0.92rem; }
+.next-steps a { color: var(--green-600); font-weight: 600; }
+
+/* MOBILE STICKY CTA */
+.mobile-cta { display: none; }
+
+/* SCROLL REVEAL (only hides content when JS is running) */
+.js .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.7s cubic-bezier(0.16,1,0.3,1), transform 0.7s cubic-bezier(0.16,1,0.3,1); }
+.js .reveal.visible { opacity: 1; transform: none; }
 .reveal-d1 { transition-delay: 0.06s; }
 .reveal-d2 { transition-delay: 0.14s; }
 .reveal-d3 { transition-delay: 0.22s; }
-@media (prefers-reduced-motion: reduce) { .reveal, .reveal-left, .reveal-right { opacity: 1 !important; transform: none !important; transition: none !important; } }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .js .reveal { opacity: 1; transform: none; transition: none; }
+  .pulse { animation: none; }
+}
 
 /* RESPONSIVE */
 @media (max-width: 1080px) {
-  .hero-compact { grid-template-columns: 1fr; padding: 2.5rem 1.5rem 2rem; }
-  .hero-image { order: -1; min-height: 300px; margin-bottom: 1.5rem; }
-  .glance-mini { grid-template-columns: repeat(2, 1fr); }
-  .session-cards-grid { grid-template-columns: repeat(2, 1fr); }
-  .plan-flow { grid-template-columns: repeat(2, 1fr); }
-  .pricing-grid { grid-template-columns: 1fr; max-width: 480px; }
-  .why-cards { grid-template-columns: repeat(2, 1fr); }
-  .programs-grid { grid-template-columns: repeat(2, 1fr); }
-  .faq-grid { grid-template-columns: 1fr; }
-  .instagram-rail-wrap::before, .instagram-rail-wrap::after { width: 40px; }
-}
-
-@media (max-width: 640px) {
-  nav { padding: 0 1rem; height: 76px; }
-  .nav-logo-icon { width: 64px; height: 64px; }
-  .nav-logo-text { font-size: 1rem; }
   .nav-links { display: none; }
-  .nav-hamburger { display: flex; }
-  .hero-compact { padding: 1.5rem 1.2rem; }
-  .hero-compact h1 { font-size: 2.6rem; }
-  .hero-sub { font-size: 0.9rem; }
-  .hero-ctas { flex-direction: column; }
-  .hero-ctas a { width: 100%; justify-content: center; }
-  .glance-mini { grid-template-columns: 1fr; gap: 0.6rem; }
-  .glance-mini-item { font-size: 0.8rem; }
-  .stats-mini { gap: 1rem; font-size: 0.82rem; }
-  .section { padding: 2rem 1.2rem; }
-  .section h2 { font-size: 1.8rem; }
-  .session-cards-grid { grid-template-columns: 1fr; }
+  .menu-btn { display: flex; }
+  .hero-grid { grid-template-columns: 1fr; gap: 48px; }
+  .hero-media { max-width: 520px; }
+  .float-a { left: 16px; }
+  .float-b { right: 16px; }
+  .hero-facts { grid-template-columns: repeat(2, 1fr); margin-top: 56px; }
+  .creds-inner { grid-template-columns: repeat(3, 1fr); }
+  .creds-label { grid-column: 1 / -1; max-width: none; }
+  .class-card { grid-template-columns: 1fr; }
+  .class-side { border-left: 0; border-top: 1px solid var(--line); }
+  .plan-flow { grid-template-columns: repeat(2, 1fr); }
+  .coach-grid, .private-grid { grid-template-columns: 1fr; gap: 56px; }
+  .coach-photos { max-width: 560px; }
+  .final-card { grid-template-columns: 1fr; padding: 48px; }
+  .final-actions { flex-direction: row; flex-wrap: wrap; }
+}
+@media (max-width: 860px) {
+  .why-grid { grid-template-columns: 1fr; }
+  .creds-inner { grid-template-columns: 1fr; gap: 16px; }
+  .foot-grid { grid-template-columns: 1fr 1fr; }
+  .foot-brand { grid-column: 1 / -1; }
+}
+@media (max-width: 760px) {
+  .mobile-cta { position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 90; display: flex; align-items: center; gap: 8px; padding: 8px 8px 8px 18px; border-radius: 999px; background: rgba(8,19,13,0.94); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); color: #fff; box-shadow: 0 18px 40px -12px rgba(0,0,0,0.55); }
+  .mobile-cta-text { flex: 1; min-width: 0; font-size: 0.78rem; line-height: 1.25; color: var(--on-dark-muted); }
+  .mobile-cta-text strong { display: block; color: #fff; font-size: 0.88rem; }
+  .mobile-cta-ask { width: 40px; height: 40px; flex: none; border-radius: 50%; border: 1px solid rgba(255,255,255,0.2); background: transparent; color: #fff; font-weight: 800; font-size: 1rem; cursor: pointer; }
+  #survey-btn { display: none; }
+  body { padding-bottom: 80px; }
+}
+@media (max-width: 640px) {
+  .container { padding-inline: 18px; }
+  .mobile-menu { padding-inline: 18px; }
+  .section { padding-block: 72px; }
+  .announce { font-size: 0.78rem; padding: 0.5rem 0.75rem; }
+  .nav-inner { height: 62px; }
+  .brand img { width: 38px; height: 38px; }
+  .brand-name { font-size: 1.35rem; }
+  .hero { padding-top: 44px; }
+  .hero-lede { font-size: 1.03rem; }
+  .hero-ctas .btn { width: 100%; }
+  .float { font-size: 0.76rem; padding: 0.6rem 0.8rem; }
+  .float-ico { width: 32px; height: 32px; }
+  .hero-facts { gap: 20px 16px; margin-top: 44px; }
+  .class-main, .class-side { padding: 26px 22px; }
+  .details > div { padding: 0.9rem; }
+  .details dd { font-size: 0.95rem; }
   .plan-flow { grid-template-columns: 1fr; }
-  .age-tabs { flex-direction: column; }
-  .why-cards { grid-template-columns: 1fr; }
-  .programs-grid { grid-template-columns: 1fr; }
-  .instagram-section { padding: 2.5rem 0 2rem; }
-  .instagram-post-card { flex: 0 0 88vw; width: 88vw; max-width: 340px; }
-  .instagram-posts-grid { padding: 0.5rem 1.5rem 1.5rem; }
-  .instagram-rail-wrap::before, .instagram-rail-wrap::after { width: 24px; }
-  footer { flex-direction: column; gap: 1.5rem; padding: 2rem 1.2rem; }
-  #survey-modal { max-width: 90vw; }
+  .price-row { grid-template-columns: 1fr auto; gap: 12px 16px; }
+  .price-row .btn { grid-column: 1 / -1; }
+  .final-card { padding: 36px 24px; }
+  .final-actions .btn { width: 100%; }
+  .ig-card { flex-basis: 84vw; max-width: 330px; }
+  .foot-grid { gap: 32px 20px; }
 }
-
 @media (max-width: 400px) {
-  .hero-compact h1 { font-size: 1.7rem; }
-  .nav-logo-text { font-size: 0.9rem; }
-}
-
-
-
-
-
-
-
-
-/* =========================================================
-   STICKY ENROLLMENT BANNER (fixed top, stays on scroll)
-   ========================================================= */
-.enroll-bar {
-  position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  z-index: 200;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 0.6rem 0.9rem;
-  padding: 0.6rem 1.2rem;
-  background: linear-gradient(90deg, #178038 0%, #22a24d 55%, #2dbd5d 100%);
-  color: #fff;
-  text-decoration: none;
-  font-size: 0.9rem;
-  font-weight: 700;
-  letter-spacing: 0.2px;
-  line-height: 1.3;
-  text-align: center;
-  border-bottom: 1px solid rgba(0,0,0,0.25);
-  box-shadow: 0 2px 12px rgba(0,0,0,0.35);
-  transition: filter 0.18s ease;
-}
-.enroll-bar:hover { filter: brightness(1.08); }
-.enroll-bar-pill {
-  display: inline-block;
-  background: rgba(0,0,0,0.28);
-  border-radius: 100px;
-  padding: 3px 11px;
-  font-size: 0.7rem;
-  font-weight: 800;
-  letter-spacing: 0.9px;
-  text-transform: uppercase;
-}
-.enroll-bar-text { color: #fff; }
-.enroll-bar-cta {
-  background: rgba(255,255,255,0.18);
-  border: 1px solid rgba(255,255,255,0.35);
-  padding: 4px 14px;
-  border-radius: 100px;
-  font-weight: 800;
-  font-size: 0.82rem;
-  white-space: nowrap;
-}
-/* Override the fixed nav and hero offsets so the banner doesn't cover them */
-body.has-enroll-bar nav { top: 44px !important; }
-body.has-enroll-bar .hero-compact { margin-top: 110px !important; }
-@media (max-width: 720px) {
-  .enroll-bar { font-size: 0.78rem; padding: 0.55rem 0.7rem; gap: 0.45rem; }
-  .enroll-bar-pill { font-size: 0.62rem; padding: 2px 8px; }
-  .enroll-bar-cta { font-size: 0.72rem; padding: 3px 10px; }
-}
-@media (max-width: 480px) {
-  .enroll-bar-pill { display: none; }
-  .enroll-bar { padding: 0.5rem 0.6rem; }
-  body.has-enroll-bar nav { top: 56px !important; }
-  body.has-enroll-bar .hero-compact { margin-top: 120px !important; }
+  .nav-actions .btn { display: none; }
+  .hero h1 { font-size: 2.9rem; }
+  .details { grid-template-columns: 1fr; }
 }
 </style>
 <!-- Meta Pixel Code -->
@@ -544,508 +472,467 @@ src="https://www.facebook.com/tr?id=1771205577188699&ev=PageView&noscript=1"
 /></noscript>
 <!-- End Meta Pixel Code -->
 </head>
-<body class="has-enroll-bar">
+<body>
 
-<!-- STICKY ENROLLMENT BANNER (fixed to top of viewport) -->
-<a href="https://andoverma.myrec.com/info/activities/program_details.aspx?ProgramID=30817"
-   target="_blank" rel="noopener"
-   class="enroll-bar">
-  <span class="enroll-bar-pill">★ Now Enrolling</span>
-  <span class="enroll-bar-text">Fall Thursday Sessions · K–8 · Sep 10 – Oct 15</span>
-  <span class="enroll-bar-cta">Sign up on Andover Rec →</span>
-</a>
+<!-- Shared icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="16" rx="3"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+  <symbol id="i-dollar" viewBox="0 0 24 24"><path d="M12 2.5v19M16.5 7c0-1.9-2-3-4.5-3S7.5 5.2 7.5 7.2c0 4.6 9 2.4 9 7 0 2-2 3.3-4.5 3.3S7.5 16.4 7.5 14.5"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.6 3.3-6 6.5-6s5.9 2.4 6.5 6M16 4.8a3.5 3.5 0 0 1 0 6.4M18 14.3c1.9.8 3.2 2.9 3.5 5.7"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.8l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9.5"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></symbol>
+  <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M8 21h8M12 16.5V21M7 3.5h10V9a5 5 0 0 1-10 0V3.5zM7 5.5H4v1a3.5 3.5 0 0 0 3.2 3.5M17 5.5h3v1a3.5 3.5 0 0 1-3.2 3.5"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+</svg>
 
-<!-- NAV -->
-<nav id="main-nav">
-  <a href="#hero" class="nav-logo" id="nav-logo">
-    <div class="nav-logo-icon"><img src="/logo.webp" alt="qmtk Soccer Logo"></div>
-    <span class="nav-logo-text">qmtk<span class="brand-suffix">Soccer</span></span>
+<!-- HEADER: announcement + nav -->
+<header class="site-header">
+  <a class="announce" href="https://andoverma.myrec.com/info/activities/program_details.aspx?ProgramID=30817" target="_blank" rel="noopener">
+    <span><b>Fall K&ndash;5 class:</b> 10 players signed up and more joining</span>
+    <span class="go">Sign up on Andover Rec &rarr;</span>
   </a>
-  <div class="nav-links" id="nav-links">
-    <a href="#sessions">Sessions</a>
-    <a href="#why">Why qmtk</a>
-    <a href="#programs">Programs</a>
-    <a href="#pricing">Pricing</a>
-    <a href="#faq">FAQ</a>
-    <a href="/worldcup">World Cup</a>
+  <nav class="nav" id="main-nav">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <img src="/logo.webp" alt="qmtk Soccer logo">
+        <span class="brand-name">qmtk<span>Soccer</span></span>
+      </a>
+      <div class="nav-links">
+        <a href="#class">The Class</a>
+        <a href="#sessions">This Week</a>
+        <a href="#coach">Coach</a>
+        <a href="#private">Private Training</a>
+        <a href="#faq">FAQ</a>
+        <a href="/worldcup">World Cup</a>
+      </div>
+      <div class="nav-actions">
+        <a href="https://andoverma.myrec.com/info/activities/program_details.aspx?ProgramID=30817" target="_blank" rel="noopener" class="btn btn-lime btn-sm">Sign up</a>
+        <button class="menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false" onclick="toggleMobileNav()">
+          <svg class="ico"><use href="#i-menu"/></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#class" onclick="closeMobileNav()">The Class</a>
+    <a href="#sessions" onclick="closeMobileNav()">This Week's Plan</a>
+    <a href="#coach" onclick="closeMobileNav()">Coach Shaya</a>
+    <a href="#private" onclick="closeMobileNav()">Private Training</a>
+    <a href="#faq" onclick="closeMobileNav()">FAQ</a>
+    <a href="/worldcup" onclick="closeMobileNav()">World Cup Predictor</a>
+    <a href="https://andoverma.myrec.com/info/activities/program_details.aspx?ProgramID=30817" target="_blank" rel="noopener" class="btn btn-lime">Sign up on Andover Rec &rarr;</a>
   </div>
-  <div class="nav-right">
-    <a href="#" data-buy="intro_call" class="nav-cta">Book Intro Call</a>
-    <button class="nav-hamburger" id="nav-hamburger" aria-label="Open menu" onclick="toggleMobileNav()">
-      <span></span><span></span><span></span>
-    </button>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <svg class="hero-lines" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <g fill="none" stroke="#fff" stroke-width="2">
+      <rect x="40" y="40" width="1120" height="620"/>
+      <line x1="600" y1="40" x2="600" y2="660"/>
+      <circle cx="600" cy="350" r="95"/>
+      <rect x="40" y="190" width="170" height="320"/>
+      <rect x="990" y="190" width="170" height="320"/>
+      <rect x="40" y="275" width="60" height="150"/>
+      <rect x="1100" y="275" width="60" height="150"/>
+    </g>
+  </svg>
+
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-copy reveal">
+        <div class="pill"><span class="pulse"></span> Fall 2026 &middot; Andover, MA &middot; Grades K&ndash;5</div>
+        <h1>Real skills.<br>Real fun.<br><span class="hl">Every Thursday.</span></h1>
+        <p class="hero-lede">Technical soccer training with Coach Shaya. Kids build first touch, passing, dribbling and confidence, then put it all together in real scrimmages with proper goals.</p>
+        <div class="hero-ctas">
+          <a href="https://andoverma.myrec.com/info/activities/program_details.aspx?ProgramID=30817" target="_blank" rel="noopener" class="btn btn-lime btn-lg">Sign up on Andover Rec <span class="arrow">&rarr;</span></a>
+          <a href="#class" class="btn btn-ghost-light btn-lg">See class details</a>
+        </div>
+        <div class="proof">
+          <div class="jerseys" aria-hidden="true"><span>7</span><span>9</span><span>11</span><span>10</span></div>
+          <p><strong>10 players signed up</strong>and we're expecting more</p>
+        </div>
+      </div>
+
+      <div class="hero-media reveal reveal-d2">
+        <div class="hero-photo">
+          <img src="/hero.jpg" alt="Coach Shaya with a young player on the field in Andover, MA" fetchpriority="high">
+        </div>
+        <div class="float float-b">
+          <div class="float-ico"><svg class="ico"><use href="#i-clock"/></svg></div>
+          <div><strong>Thursdays</strong><span>5:15&ndash;6:00 PM</span></div>
+        </div>
+        <div class="float float-a">
+          <div class="float-ico"><svg class="ico"><use href="#i-star"/></svg></div>
+          <div><strong>Coach Shaya</strong><span>Pro experience in Germany</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-facts">
+      <div class="fact"><svg class="ico"><use href="#i-cal"/></svg><div><small>Dates</small><b>6 Thursdays, Sep 10 to Oct 15</b></div></div>
+      <div class="fact"><svg class="ico"><use href="#i-clock"/></svg><div><small>Time</small><b>5:15&ndash;6:00 PM (45 min)</b></div></div>
+      <div class="fact"><svg class="ico"><use href="#i-pin"/></svg><div><small>Where</small><b>Sanborn Elementary, Lower Field</b></div></div>
+      <div class="fact"><svg class="ico"><use href="#i-dollar"/></svg><div><small>Cost</small><b>$130 residents &middot; $145 non-res</b></div></div>
+    </div>
   </div>
-</nav>
-<div class="nav-mobile-menu" id="nav-mobile-menu">
-  <a href="#sessions" onclick="closeMobileNav()">Sessions</a>
-  <a href="#why" onclick="closeMobileNav()">Why qmtk</a>
-  <a href="#programs" onclick="closeMobileNav()">Programs</a>
-  <a href="#pricing" onclick="closeMobileNav()">Pricing</a>
-  <a href="#faq" onclick="closeMobileNav()">FAQ</a>
-  <a href="/worldcup" onclick="closeMobileNav()">World Cup Predictor</a>
-  <a href="https://andoverma.myrec.com/info/activities/program_details.aspx?ProgramID=30817" target="_blank" class="nav-mobile-enroll">Enroll Now</a>
+</section>
+
+<!-- CREDENTIALS STRIP -->
+<div class="creds">
+  <div class="container creds-inner">
+    <div class="creds-label">Coach Shaya's playing career</div>
+    <div class="cred"><div class="cred-mark"><span class="flag-de"></span></div><div><b>FC K&ouml;ln</b><span>German Professional League</span></div></div>
+    <div class="cred"><div class="cred-mark"><svg class="ico"><use href="#i-trophy"/></svg></div><div><b>KC Andre Cup Champion</b><span>MAPLE League</span></div></div>
+    <div class="cred"><div class="cred-mark"><svg class="ico"><use href="#i-shield"/></svg></div><div><b>Seacoast United</b><span>MLS Academy</span></div></div>
+  </div>
 </div>
 
-<!-- HERO + GLANCE COMBO -->
-<section class="hero-compact" id="hero">
-  <div class="hero-left reveal-left">
-    <div class="hero-eyebrow">⚽ Andover &amp; Reading, MA</div>
-    <h1>Start with a call.<br>Then we'll find the right fit.</h1>
-    <p class="hero-sub">A 20-minute call with Coach Shaya. We'll talk about your child's goals, current level, and the right next step — group classes, 1-on-1 training, or both.</p>
-
-    <div class="hero-ctas">
-      <a href="#" data-buy="intro_call" class="btn-green btn-hero-primary">Book your intro call →</a>
+<!-- THE CLASS -->
+<section class="section" id="class">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Fall 2026 group class</span>
+      <h2 class="h2">One class this fall.<br>Built for Grades K&ndash;5.</h2>
+      <p class="lead">We're putting everything into a single Thursday evening group in Andover this season. <strong>10 players have already signed up</strong> and we're expecting more, so now is a great time to join them.</p>
     </div>
-    <p style="font-size:0.78rem;color:var(--text-dim);margin-top:0.6rem;">$20 deposit — applies in full to your first session.</p>
-    <p style="font-size:0.85rem;color:var(--text-mid);margin-top:1rem;">Already know you want 1-on-1? <a href="#" data-buy="private_1" style="color:#6fcf97;text-decoration:underline;font-weight:600;">Book private training →</a></p>
 
-    <!-- SOCIAL PROOF -->
-    <div class="stats-mini" style="margin-top:1.6rem;">
-      <span>⭐⭐⭐⭐⭐ 5-star rated</span>
-      <span>100% re-enroll</span>
-      <span>No pressure. No sales pitch.</span>
+    <div class="class-card reveal">
+      <div class="class-main">
+        <div class="chips">
+          <span class="chip chip-live">10 signed up &middot; more joining</span>
+          <span class="chip">REC408</span>
+          <span class="chip">No tryouts</span>
+        </div>
+        <h3>Technical Soccer Training<br>Grades K&ndash;5</h3>
+        <dl class="details">
+          <div><dt><svg class="ico"><use href="#i-cal"/></svg>Dates</dt><dd>Sep 10 to Oct 15, 2026<small>6 Thursdays</small></dd></div>
+          <div><dt><svg class="ico"><use href="#i-clock"/></svg>Time</dt><dd>5:15&ndash;6:00 PM<small>45 minutes</small></dd></div>
+          <div><dt><svg class="ico"><use href="#i-pin"/></svg>Where</dt><dd>Sanborn Elementary<small>Lower Field, Andover</small></dd></div>
+          <div><dt><svg class="ico"><use href="#i-dollar"/></svg>Cost</dt><dd>$130 residents<small>$145 non-residents</small></dd></div>
+        </dl>
+        <a href="https://andoverma.myrec.com/info/activities/program_details.aspx?ProgramID=30817" target="_blank" rel="noopener" class="btn btn-primary btn-lg">Sign up on Andover Rec <span class="arrow">&rarr;</span></a>
+        <p class="fine">Registration is handled by Andover Recreation. Look for <strong>Fall Session K-5 (REC408)</strong>.</p>
+      </div>
+
+      <div class="class-side">
+        <h4>Every session includes</h4>
+        <ul class="checks">
+          <li>A fun opening game to get everyone moving</li>
+          <li>Two skill lessons: first touch, passing, dribbling or shooting</li>
+          <li>A scrimmage on a full outdoor field with proper goals</li>
+          <li>A weekly plan posted on this site, so you know what's coming</li>
+        </ul>
+        <h4>How to sign up</h4>
+        <ol class="steps">
+          <li>Open the Andover Rec program page</li>
+          <li>Log in and register for Fall Session K-5 (REC408)</li>
+          <li>Bring cleats, shin guards and water. See you Thursday!</li>
+        </ol>
+      </div>
     </div>
-  </div>
-
-  <div class="hero-image reveal-right">
-    <img src="/hero.jpg" alt="Coach Shaya training young players in Andover, MA">
   </div>
 </section>
 
 <!-- WEEKLY TRAINING PLAN -->
-<section class="section" id="sessions" style="background:var(--bg-alt, #0f1f14);">
-  <div class="section-inner">
-    <div style="text-align:center; margin-bottom:2rem;">
-      <div style="display:inline-block; background:rgba(74,222,128,0.12); border:1px solid rgba(74,222,128,0.3); border-radius:20px; padding:0.35rem 1rem; font-size:0.75rem; font-weight:700; color:#4ade80; letter-spacing:1px; text-transform:uppercase; margin-bottom:1rem;">Weekly Training Plan</div>
-      <h2 style="font-family:'Barlow Condensed',sans-serif; font-size:clamp(2rem,5vw,3rem); font-weight:800; color:#fff; margin:0 0 0.75rem; text-transform:uppercase; letter-spacing:0.5px;"><span id="plan-date-prefix">Week of </span><span id="next-session-date">—</span></h2>
-      <p id="plan-week-label" style="color:#6fcf97; font-weight:700; font-size:0.95rem; margin:0 0 0.4rem;">&nbsp;</p>
-      <p id="plan-meta-line" style="color:rgba(232,237,233,0.65); font-size:1rem; max-width:620px; margin:0 auto;">Sanborn Elementary School Lower Field &middot; Thursdays &middot; K&ndash;5 5:15&ndash;6:00 PM &middot; Gr. 6&ndash;8 6:00&ndash;6:45 PM &middot; Andover, MA</p>
-      <p style="color:rgba(232,237,233,0.55); font-size:0.9rem; max-width:620px; margin:0.75rem auto 0;">Every session: opening game &rarr; two skill lessons &rarr; scrimmage. Separate plans for our Grades K&ndash;5 and Grades 6&ndash;8 groups &mdash; now on a full outdoor field with proper goals and larger-format scrimmages.</p>
-      <p id="plan-upcoming-note" style="display:none; color:#f0a500; font-weight:700; font-size:0.95rem; max-width:620px; margin:0.75rem auto 0;"></p>
+<section class="section white" id="sessions">
+  <div class="container">
+    <div class="plan-head">
+      <div class="section-head reveal">
+        <span class="eyebrow">What a session looks like</span>
+        <h2 class="h2"><span id="plan-date-prefix">Week of </span><span id="next-session-date">This week</span></h2>
+        <p class="lead" id="plan-week-label">&nbsp;</p>
+        <p class="plan-note" id="plan-upcoming-note"></p>
+      </div>
+      <p class="plan-meta reveal"><b>Grades K&ndash;5</b><span id="plan-meta-line">Sanborn Elementary School Lower Field, Andover, MA &middot; Thursdays &middot; 5:15&ndash;6:00 PM</span></p>
     </div>
 
-    <div class="age-tabs reveal">
-      <button class="age-tab active" data-group="prek" onclick="switchAgeGroup('prek')">
-        <div class="age-tab-label">Grades K&ndash;5</div>
-        <div class="age-tab-sub">5:15&ndash;6:00 PM &middot; 45 min</div>
-      </button>
-      <button class="age-tab" data-group="elem" onclick="switchAgeGroup('elem')">
-        <div class="age-tab-label">Grades 6&ndash;8</div>
-        <div class="age-tab-sub">6:00&ndash;6:45 PM &middot; 45 min</div>
-      </button>
-    </div>
+    <div class="plan-flow reveal" id="plan-flow-prek"></div>
 
-    <div class="plan-block reveal" id="plan-prek">
-      <div class="plan-flow" id="plan-flow-prek"></div>
+    <div class="plan-foot">
+      <span>Every session: opening game, two skill lessons, then a scrimmage.</span>
+      <span id="plan-download"><a id="plan-pptx-link" href="/plans/2026-09-14.pptx" download><svg class="ico"><use href="#i-file"/></svg>Coach's PowerPoint (.pptx)</a></span>
     </div>
-
-    <div class="plan-block reveal" id="plan-elem" style="display:none;">
-      <div class="plan-flow" id="plan-flow-elem"></div>
-    </div>
-
-    <div class="plan-download reveal" id="plan-download" style="margin-top:2.5rem; text-align:center;">
-      <a id="plan-pptx-link" href="/plans/2026-07-06.pptx" download class="btn-pptx">
-        <span style="font-size:1.1rem;">📊</span>
-        <span>Download Coach&rsquo;s PowerPoint</span>
-        <span style="opacity:0.65; font-size:0.78rem; font-weight:600;">.pptx · This week</span>
-      </a>
-      <p style="color:rgba(232,237,233,0.55); font-size:0.82rem; margin-top:0.7rem;">Includes field diagrams, space &amp; equipment setup, and key coaching cues for every drill.</p>
-    </div>
-
   </div>
 </section>
 
 <!-- WHY qmtk -->
 <section class="section" id="why">
-  <div class="section-inner">
-    <div style="margin-bottom: 1rem;">
-      <span class="section-tag">Why qmtk</span>
-      <h2>Quality Minds. Technical Knowledge.</h2>
-      <p style="color:var(--text-mid);margin-top:0.5rem;max-width:620px;">That's what QMTK stands for &mdash; and what every session is built around. Sharper decisions, stronger technique, and a deeper understanding of the game. <strong style="color:#6fcf97;">Train Smart. Play Smart.</strong></p>
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Why parents choose qmtk</span>
+      <h2 class="h2">Quality Minds.<br>Technical Knowledge.</h2>
+      <p class="lead">That's what QMTK stands for, and every session is built around it. Train smart. Play smart.</p>
     </div>
-
-    <div class="why-cards">
+    <div class="why-grid">
       <div class="why-card reveal reveal-d1">
-        <div class="why-card-icon">🎯</div>
-        <h3>Structured sessions, real curriculum</h3>
-        <p>Every session builds specific skills. Not free play, not babysitting.</p>
+        <div class="why-num">01</div>
+        <h3>Fun first. Skill follows.</h3>
+        <p>Kids who love the game keep playing, and kids who keep playing get great. Every session is packed with touches on the ball.</p>
       </div>
-
       <div class="why-card reveal reveal-d2">
-        <div class="why-card-icon">👦</div>
-        <h3>Grouped by age and ability</h3>
-        <p>Elementary and Middle School separated. A dedicated K–1 group will be added depending on sign-up volume. Every child appropriately challenged.</p>
+        <div class="why-num">02</div>
+        <h3>A real curriculum, every week</h3>
+        <p>Not free play, not babysitting. Each week has a plan with specific skills, and we post it here so you know what your child is working on.</p>
       </div>
-
       <div class="why-card reveal reveal-d3">
-        <div class="why-card-icon">⭐</div>
-        <h3>Coach with real credentials</h3>
-        <p>Coach Shaya has national and international game experience &mdash; German Professional League with FC K&ouml;ln (Germany), KC Andre Cup Champion (MAPLE League), and Seacoast United (MLS Academy).</p>
+        <div class="why-num">03</div>
+        <h3>No tryouts. No egos.</h3>
+        <p>Beginners are welcome. Every kid who shows up gets real instruction from a coach who has played at a high level.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- MISSION -->
-<section class="section" id="mission">
-  <div class="section-inner">
-    <div class="mission-wrap">
-      <span class="section-tag">Our Mission</span>
-      <h2 class="mission-statement">To raise the standard of youth soccer by developing players &mdash; and the <span class="accent">coaches who shape them.</span></h2>
-      <p class="mission-sub">Three things we hold to, no exceptions.</p>
-
-      <div class="mission-values">
-        <div class="mission-value reveal reveal-d1">
-          <span class="mission-value-num">01 &mdash; FUN FIRST</span>
-          <h3>Fun first. Skill follows.</h3>
-          <p>Kids who love the game keep playing. Kids who keep playing get great. That order matters.</p>
-        </div>
-        <div class="mission-value reveal reveal-d2">
-          <span class="mission-value-num">02 &mdash; COACH THE COACHES</span>
-          <h3>A great coach reaches more kids than a great trainer ever could.</h3>
-          <p>That&rsquo;s why we develop coaches, not just players. Better coaches everywhere means a better game for every kid.</p>
-        </div>
-        <div class="mission-value reveal reveal-d3">
-          <span class="mission-value-num">03 &mdash; NO EGOS</span>
-          <h3>No egos. No tryouts. Just the game.</h3>
-          <p>We coach to develop, not to chase youth trophies. Every kid who walks in gets real instruction.</p>
-        </div>
+<!-- COACH -->
+<section class="section dark" id="coach">
+  <div class="container coach-grid">
+    <figure class="coach-photos reveal">
+      <img class="p1" src="/monchengladbach.jpg" alt="Coach Shaya as a player in Germany" loading="lazy">
+      <img class="p2" src="/coach2.jpg" alt="Coach Shaya with a player after a session" loading="lazy">
+      <figcaption>Playing in Germany</figcaption>
+    </figure>
+    <div class="reveal reveal-d2">
+      <span class="eyebrow">Meet your coach</span>
+      <h2 class="h2">Coach Shaya</h2>
+      <p class="lead">Coach Shaya has national and international game experience. In our sessions we focus on building fundamentals and technical skills, with and without the ball, so they transfer directly to real games.</p>
+      <ul class="cred-list">
+        <li><div class="cred-mark"><span class="flag-de"></span></div><div><b>German Professional League</b><span>Played with FC K&ouml;ln (Germany)</span></div></li>
+        <li><div class="cred-mark"><svg class="ico"><use href="#i-trophy"/></svg></div><div><b>KC Andre Cup Champion</b><span>MAPLE League</span></div></li>
+        <li><div class="cred-mark"><svg class="ico"><use href="#i-shield"/></svg></div><div><b>Seacoast United</b><span>MLS Academy</span></div></li>
+      </ul>
+      <p class="mission">Our mission: raise the standard of youth soccer by developing players and the coaches who shape them.</p>
+      <div class="coach-actions">
+        <a href="https://andoverma.myrec.com/info/activities/program_details.aspx?ProgramID=30817" target="_blank" rel="noopener" class="btn btn-lime">Train with Coach Shaya <span class="arrow">&rarr;</span></a>
+        <a href="/resume.pdf" target="_blank" rel="noopener" class="btn btn-ghost-light">View coaching resume</a>
       </div>
     </div>
   </div>
 </section>
 
-<!-- PROGRAMS -->
-<section class="section" id="programs" style="background: var(--bg-card); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
-  <div class="section-inner">
-    <div style="margin-bottom: 1rem;">
-      <span class="section-tag">Programs</span>
-      <h2>Training for every player</h2>
-    <p style="color:var(--text-mid);margin-top:0.5rem;max-width:580px;">Fall group classes run K&ndash;8 at Sanborn Elementary in Andover &mdash; back-to-back Thursdays so siblings can come together. Private training is open to all ages, K through high school.</p>
+<!-- PRIVATE TRAINING ADD-ON -->
+<section class="section" id="private">
+  <span id="pricing"></span>
+  <div class="container private-grid">
+    <div class="reveal">
+      <span class="eyebrow">Optional extra</span>
+      <h2 class="h2">Want extra reps?<br>Add 1-on-1 training.</h2>
+      <p class="lead">The group class is all most players need. For kids who want more, Coach Shaya offers private sessions built around one player's goals. Open to all ages, K through high school, by appointment.</p>
+      <ul class="addon-list">
+        <li><svg class="ico"><use href="#i-check"/></svg>A plan built around your child</li>
+        <li><svg class="ico"><use href="#i-check"/></svg>Flexible times and locations</li>
+        <li><svg class="ico"><use href="#i-check"/></svg>Session packs never expire</li>
+      </ul>
+      <p class="intro-note">Not sure it's the right fit? <a href="#" data-buy="intro_call">Book a 20-minute intro call</a>. The $20 deposit applies in full to your first session.</p>
     </div>
 
-    <div class="programs-grid">
-      <div class="prog-card featured reveal">
-        <div class="prog-icon">📞</div>
-        <h3>Intro Call</h3>
-        <p>Not sure where to start? Jump on a quick call — we'll talk about your child's goals and find the right fit. $20 deposit counts toward your first session.</p>
-        <div class="prog-meta">
-          $20 deposit · applies to your first session
-        </div>
-        <a href="#" data-buy="intro_call" class="btn-green" style="display:inline-block;margin-top:1.2rem;font-size:0.9rem;padding:0.55rem 1.2rem;">Book Intro Call →</a>
+    <div class="reveal reveal-d2">
+      <div class="test-banner" id="pricing-test-banner">Test mode: payments are sandbox only and will not charge a real card.</div>
+      <div class="price-list" id="pricing-grid">
+        <div class="pricing-loading">Loading pricing&hellip;</div>
       </div>
-
-      <div class="prog-card private reveal reveal-d1">
-        <div class="prog-icon">🎯</div>
-        <h3>1-on-1 Private Training</h3>
-        <p>Targeted sessions built around your child's specific needs. Open to all ages &mdash; K through high school. By appointment.</p>
-        <div style="display:flex; align-items:baseline; gap:0.5rem; margin-top:1rem;">
-          <span style="font-family:'Barlow Condensed',sans-serif; font-size:2rem; font-weight:800; color:#fff; line-height:1;">$85</span>
-          <span style="color:var(--text-mid); font-size:0.9rem;">/ session (60 min)</span>
+      <div class="gift-row" id="gift-row" style="display:none;">
+        <div>
+          <h3>&#127873; Give the gift of soccer</h3>
+          <p>Gift cards work on any qmtk service.</p>
         </div>
-        <a href="#" data-buy="private_1" style="display:inline-block;margin-top:1rem;padding:0.55rem 1.2rem;background:rgba(99,102,241,0.15);border:1px solid rgba(99,102,241,0.5);color:#818cf8;border-radius:8px;font-size:0.9rem;font-weight:700;text-decoration:none;transition:background 0.2s;" onmouseover="this.style.background='rgba(99,102,241,0.28)'" onmouseout="this.style.background='rgba(99,102,241,0.15)'">Book Private Session →</a>
-      </div>
-
-      <div class="prog-card featured reveal reveal-d2">
-        <div class="prog-icon">🍂</div>
-        <h3>Fall Group · K–5</h3>
-        <p>Thursday-evening technical training for elementary players. Six-week run at Sanborn Elementary in Andover. The K&ndash;5 years are the foundation window before club &mdash; this is where technical habits get built.</p>
-        <div class="prog-meta">
-          <strong>🍂 Fall Thursdays — REC408</strong><br>
-          Sep 10 – Oct 15 · Thursdays 5:15–6:00 PM<br>
-          📍 Sanborn Elementary School, Lower Field, Andover<br>
-          $130 residents · $145 non-residents
-        </div>
-        <a href="https://andoverma.myrec.com/info/activities/program_details.aspx?ProgramID=30817" target="_blank" rel="noopener" class="btn-green" style="display:inline-block;margin-top:1.2rem;font-size:0.9rem;padding:0.55rem 1.2rem;">Enroll on Andover Rec →</a>
-      </div>
-
-      <div class="prog-card featured reveal reveal-d3">
-        <div class="prog-icon">⚡</div>
-        <h3>Fall Group · 6–8</h3>
-        <p>Thursday-evening sessions for middle-school players. Faster-paced, more game-realistic — technique under pressure, decision-making, and the habits players need to step up to high-school and club levels.</p>
-        <div class="prog-meta">
-          <strong>🍂 Fall Thursdays — REC409</strong><br>
-          Sep 10 – Oct 15 · Thursdays 6:00–6:45 PM<br>
-          📍 Sanborn Elementary School, Lower Field, Andover<br>
-          $130 residents · $145 non-residents
-        </div>
-        <a href="https://andoverma.myrec.com/info/activities/program_details.aspx?ProgramID=30817" target="_blank" rel="noopener" class="btn-green" style="display:inline-block;margin-top:1.2rem;font-size:0.9rem;padding:0.55rem 1.2rem;">Enroll on Andover Rec →</a>
+        <div class="gift-btns" id="gift-buttons"></div>
       </div>
     </div>
   </div>
 </section>
-
-
-<!-- PRICING / PACKAGES -->
-<section class="section pricing-section" id="pricing">
-  <div class="section-inner">
-    <div class="pricing-header reveal">
-      <span class="section-tag">Pricing</span>
-      <h2>Train more, save more</h2>
-      <p style="color:var(--text-mid); margin-top:0.5rem; line-height:1.6;">Pre-pay for sessions and lock in lower per-session rates. Cards billed securely through Square. Use them whenever — no expiration.</p>
-    </div>
-
-    <div id="pricing-test-banner" style="display:none; max-width:880px; margin:0 auto 1.5rem; padding:0.7rem 1.1rem; background:rgba(245,166,35,0.1); border:1px solid rgba(245,166,35,0.4); border-radius:10px; color:#f5a623; font-size:0.85rem; text-align:center; font-weight:600;">
-      🧪 Test mode — payments are sandbox only and will not charge a real card.
-    </div>
-
-    <div class="pricing-grid reveal" id="pricing-grid">
-      <div class="pricing-loading">Loading pricing…</div>
-    </div>
-
-    <div class="gift-row reveal" id="gift-row" style="display:none;">
-      <div class="gift-row-text">
-        <h3>🎁 Give the gift of soccer</h3>
-        <p>Birthdays, holidays, or a "you got this" boost. Gift cards work on any qmtk service.</p>
-      </div>
-      <div class="gift-row-buttons" id="gift-buttons"></div>
-    </div>
-  </div>
-</section>
-
 
 <!-- FAQ -->
-<section class="section" id="faq">
-  <div class="section-inner">
-    <div style="margin-bottom: 1.5rem;">
-      <span class="section-tag">FAQ</span>
-      <h2>Questions parents ask</h2>
+<section class="section white" id="faq">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">FAQ</span>
+      <h2 class="h2">Questions parents ask</h2>
     </div>
-
-    <div class="faq-grid">
-      <div class="faq-item reveal reveal-d1" onclick="toggleFaq(this)">
-        <div class="faq-q">
-          <span>What ages is this for?</span>
-          <span class="faq-chevron">▼</span>
-        </div>
-        <div class="faq-a">
-          <div class="faq-a-inner">Fall group classes run K&ndash;8, in two groups: Grades K&ndash;5 and Grades 6&ndash;8. K&ndash;5 remains the technical foundation window before club soccer &mdash; kids who develop with qmtk in elementary school typically enter club at U10/U11 ahead of peers who started club at U6 &mdash; and the 6&ndash;8 group keeps that development going into middle school. Private training is open to all ages, K through high school.</div>
-        </div>
-      </div>
-
-      <div class="faq-item reveal reveal-d2" onclick="toggleFaq(this)">
-        <div class="faq-q">
-          <span>Are sessions split by age?</span>
-          <span class="faq-chevron">▼</span>
-        </div>
-        <div class="faq-a">
-          <div class="faq-a-inner">Yes. Elementary and Middle School groups run separately. A dedicated Kindergarten–1st grade group will be added depending on sign-up volume. Dedicated coaches for each group starting next season.</div>
-        </div>
-      </div>
-
-      <div class="faq-item reveal reveal-d1" onclick="toggleFaq(this)">
-        <div class="faq-q">
-          <span>Does my child need prior experience?</span>
-          <span class="faq-chevron">▼</span>
-        </div>
-        <div class="faq-a">
-          <div class="faq-a-inner">No. Beginners are absolutely welcome. qmtk is designed to build fundamentals from the ground up.</div>
-        </div>
-      </div>
-
-      <div class="faq-item reveal reveal-d2" onclick="toggleFaq(this)">
-        <div class="faq-q">
-          <span>How do I know what's happening each week?</span>
-          <span class="faq-chevron">▼</span>
-        </div>
-        <div class="faq-a">
-          <div class="faq-a-inner">Check this site — we post the full weekly session plan every week so you know exactly what's happening.</div>
-        </div>
-      </div>
-
-      <div class="faq-item reveal reveal-d1" onclick="toggleFaq(this)">
-        <div class="faq-q">
-          <span>Are there tryouts?</span>
-          <span class="faq-chevron">▼</span>
-        </div>
-        <div class="faq-a">
-          <div class="faq-a-inner">No tryouts. Ever. qmtk is open enrollment — any child in the age range can sign up. We believe elite coaching should be accessible to every kid.</div>
-        </div>
-      </div>
-
-      <div class="faq-item reveal reveal-d2" onclick="toggleFaq(this)">
-        <div class="faq-q">
-          <span>How do I register?</span>
-          <span class="faq-chevron">▼</span>
-        </div>
-        <div class="faq-a">
-          <div class="faq-a-inner">Group classes in Andover are registered through the Andover Recreation Department on MyRec. Click Enroll on this page. For private training, book through the link above or email noah@qmtk.org.</div>
-        </div>
-      </div>
-
-      <div class="faq-item reveal reveal-d1" onclick="toggleFaq(this)">
-        <div class="faq-q">
-          <span>What should my child bring?</span>
-          <span class="faq-chevron">▼</span>
-        </div>
-        <div class="faq-a">
-          <div class="faq-a-inner">Soccer cleats or athletic shoes, shin guards, a ball (extras available), and water. Dress for the weather — sessions run rain or shine unless fields are unsafe.</div>
-        </div>
-      </div>
-
-      <div class="faq-item reveal reveal-d2" onclick="toggleFaq(this)">
-        <div class="faq-q">
-          <span>Do sessions include scrimmages?</span>
-          <span class="faq-chevron">▼</span>
-        </div>
-        <div class="faq-a">
-          <div class="faq-a-inner">Yes. Every session ends with competitive scrimmage time — real game situations with goalies and proper goals. The best way to develop is to play.</div>
-        </div>
-      </div>
-
-      <div class="faq-item reveal reveal-d1" onclick="toggleFaq(this)">
-        <div class="faq-q">
-          <span>Is qmtk coming to Reading?</span>
-          <span class="faq-chevron">▼</span>
-        </div>
-        <div class="faq-a">
-          <div class="faq-a-inner">Yes. qmtk is actively working to launch sessions in Reading. Interested Reading parents or rec officials should reach out to noah@qmtk.org.</div>
-        </div>
-      </div>
-
-      <div class="faq-item reveal reveal-d2" onclick="toggleFaq(this)">
-        <div class="faq-q">
-          <span>Where are classes held?</span>
-          <span class="faq-chevron">▼</span>
-        </div>
-        <div class="faq-a">
-          <div class="faq-a-inner">Fall 2026 classes (Thursdays, Sep 10 – Oct 15) are at Sanborn Elementary School — Lower Field, Andover, on a full outdoor field with proper goals. Private training locations are flexible. Reading-area sessions are coming soon.</div>
-        </div>
-      </div>
-
-      <div class="faq-item reveal reveal-d1" onclick="toggleFaq(this)">
-        <div class="faq-q">
-          <span>How much does it cost?</span>
-          <span class="faq-chevron">▼</span>
-        </div>
-        <div class="faq-a">
-          <div class="faq-a-inner">Fall 2026 Thursday sessions are $130 for Andover residents and $145 for non-residents — covering the full six-week run (Sep 10 – Oct 15) at Sanborn Elementary’s Lower Field. Grades K–5 train 5:15–6:00 PM and Grades 6–8 train 6:00–6:45 PM. Private training is $85 per 60-minute session, billed through Square at booking.</div>
-        </div>
-      </div>
+    <div class="faq-list reveal">
+      <details>
+        <summary>Who is the fall class for?</summary>
+        <p>Players in Grades K&ndash;5. This fall we're running one focused group on Thursday evenings in Andover. Private training is open to all ages, K through high school.</p>
+      </details>
+      <details>
+        <summary>How many kids are signed up?</summary>
+        <p>10 players have signed up so far and we're expecting more to join.</p>
+      </details>
+      <details>
+        <summary>How do I sign up?</summary>
+        <p>The group class is registered through Andover Recreation on MyRec. Open the <a href="https://andoverma.myrec.com/info/activities/program_details.aspx?ProgramID=30817" target="_blank" rel="noopener">Andover Rec program page</a>, log in, and choose Fall Session K-5 (REC408). Private training is booked on this page or by emailing <a href="mailto:noah@qmtk.org">noah@qmtk.org</a>.</p>
+      </details>
+      <details>
+        <summary>When and where are classes held?</summary>
+        <p>Thursdays from 5:15 to 6:00 PM, September 10 to October 15, 2026, at Sanborn Elementary School's Lower Field in Andover. We train on a full outdoor field with proper goals.</p>
+      </details>
+      <details>
+        <summary>How much does it cost?</summary>
+        <p>The six-week fall class is $130 for Andover residents and $145 for non-residents. Private training is optional and costs $85 per 60-minute session, with discounted 5 and 10 session packs.</p>
+      </details>
+      <details>
+        <summary>Does my child need prior experience?</summary>
+        <p>No. Beginners are absolutely welcome. qmtk is designed to build fundamentals from the ground up.</p>
+      </details>
+      <details>
+        <summary>Do I need to sign up for private training too?</summary>
+        <p>No. Private training is an optional extra for players who want more one-on-one reps. The group class stands on its own.</p>
+      </details>
+      <details>
+        <summary>What should my child bring?</summary>
+        <p>Soccer cleats or athletic shoes, shin guards, a ball (extras available) and water. Dress for the weather. Sessions run rain or shine unless the field is unsafe.</p>
+      </details>
+      <details>
+        <summary>Do sessions include scrimmages?</summary>
+        <p>Yes. Every session ends with scrimmage time on a full field with proper goals. The best way to develop is to play.</p>
+      </details>
+      <details>
+        <summary>Are there tryouts?</summary>
+        <p>No tryouts, ever. Any child in Grades K&ndash;5 can sign up. We believe great coaching should be accessible to every kid.</p>
+      </details>
+      <details>
+        <summary>Is qmtk coming to Reading?</summary>
+        <p>We're working on it. Interested Reading parents or rec officials can reach out to <a href="mailto:noah@qmtk.org">noah@qmtk.org</a>.</p>
+      </details>
     </div>
   </div>
 </section>
 
 <!-- INSTAGRAM -->
-<section class="instagram-section">
-  <div class="instagram-header reveal">
-    <span class="section-tag">Follow Along</span>
-    <h2>On the pitch &amp; behind the scenes</h2>
-    <p>Real sessions, real players, real development. Follow us on Instagram.</p>
-    <a href="https://www.instagram.com/qmtk.soccer" target="_blank" class="btn-green" style="width: fit-content; margin: 1rem auto 0;">Follow @qmtk.soccer →</a>
+<section class="section" style="padding-bottom:64px;">
+  <div class="container ig-head">
+    <div class="section-head reveal">
+      <span class="eyebrow">Follow along</span>
+      <h2 class="h2">On the pitch</h2>
+      <p class="lead">Real sessions, real players, real development.</p>
+    </div>
+    <a href="https://www.instagram.com/qmtk.soccer" target="_blank" rel="noopener" class="btn btn-ghost">Follow @qmtk.soccer <span class="arrow">&rarr;</span></a>
   </div>
-  <div class="instagram-rail-wrap reveal">
-    <div class="instagram-posts-grid" id="ig-rail">
-      <div class="instagram-post-card">
-        <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/reel/DYrVIdZjBty/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14"></blockquote>
+  <div class="container">
+  <div class="ig-rail">
+    <div class="ig-card"><blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/reel/DYrVIdZjBty/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14"></blockquote></div>
+    <div class="ig-card"><blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/reel/DYpLzbmoOQ1/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14"></blockquote></div>
+    <div class="ig-card"><blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/p/DXfQDplEfO5/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14"></blockquote></div>
+    <div class="ig-card"><blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/p/DXkuZTelt0C/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14"></blockquote></div>
+    <div class="ig-card"><blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/reel/DYIidBPt7Av/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14"></blockquote></div>
+    <div class="ig-card"><blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/reel/DYIm4nltpG8/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14"></blockquote></div>
+    <div class="ig-card"><blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/reel/DYIpwCHtmDh/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14"></blockquote></div>
+  </div>
+  </div>
+  <script async src="//www.instagram.com/embed.js"></script>
+</section>
+
+<!-- FINAL CTA -->
+<section class="section" style="padding-top:0;">
+  <div class="container">
+    <div class="final-card reveal">
+      <div>
+        <h2 class="h2">Join the 10 players<br>already training this fall.</h2>
+        <p>Grades K&ndash;5 &middot; Thursdays 5:15&ndash;6:00 PM &middot; Sanborn Elementary Lower Field, Andover &middot; $130 residents, $145 non-residents.</p>
       </div>
-      <div class="instagram-post-card">
-        <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/reel/DYpLzbmoOQ1/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14"></blockquote>
-      </div>
-      <div class="instagram-post-card">
-        <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/p/DXfQDplEfO5/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14"></blockquote>
-      </div>
-      <div class="instagram-post-card">
-        <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/p/DXkuZTelt0C/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14"></blockquote>
-      </div>
-      <div class="instagram-post-card">
-        <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/reel/DYIidBPt7Av/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14"></blockquote>
-      </div>
-      <div class="instagram-post-card">
-        <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/reel/DYIm4nltpG8/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14"></blockquote>
-      </div>
-      <div class="instagram-post-card">
-        <blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/reel/DYIpwCHtmDh/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14"></blockquote>
+      <div class="final-actions">
+        <a href="https://andoverma.myrec.com/info/activities/program_details.aspx?ProgramID=30817" target="_blank" rel="noopener" class="btn btn-light btn-lg">Sign up on Andover Rec <span class="arrow">&rarr;</span></a>
+        <button type="button" class="btn btn-ghost-light btn-lg" onclick="openSurvey()">Ask a question</button>
       </div>
     </div>
   </div>
-  <p class="instagram-scroll-hint"><span>← Scroll to see more reels →</span></p>
-  <script async src="//www.instagram.com/embed.js"></script>
 </section>
 
 <!-- FOOTER -->
 <footer>
-  <div>
-    <a href="#" class="footer-brand">
-      <div class="footer-brand-icon"><img src="/logo.webp" alt="qmtk Soccer Logo"></div>
-      <div class="footer-brand-text">qmtk<span class="brand-suffix">Soccer</span></div>
-    </a>
-    <p class="footer-copy">© 2026 qmtk Soccer · Professional soccer development</p>
-    <div class="footer-socials">
-      <a href="https://www.instagram.com/qmtk.soccer" target="_blank" class="social-btn" title="Instagram">📸</a>
-      <a href="https://www.facebook.com/profile.php?id=61584861148256" target="_blank" class="social-btn" title="Facebook">📘</a>
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="#top" class="brand">
+          <img src="/logo.webp" alt="qmtk Soccer logo" loading="lazy">
+          <span class="brand-name">qmtk<span>Soccer</span></span>
+        </a>
+        <p>Technical youth soccer training in Andover, MA. Quality Minds, Technical Knowledge.</p>
+        <div class="socials">
+          <a href="https://www.instagram.com/qmtk.soccer" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg class="ico" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="0.6" fill="currentColor"/></svg>
+          </a>
+          <a href="https://www.facebook.com/profile.php?id=61584861148256" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg class="ico" viewBox="0 0 24 24"><path d="M14.5 8.5H17V5h-2.5A3.5 3.5 0 0 0 11 8.5V11H8.5v3.5H11V21h3.5v-6.5H17l.5-3.5h-3V8.5z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <h5>Explore</h5>
+        <ul>
+          <li><a href="#class">The Class</a></li>
+          <li><a href="#sessions">This Week's Plan</a></li>
+          <li><a href="#coach">Coach Shaya</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="/worldcup">World Cup Predictor</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Enroll</h5>
+        <ul>
+          <li><a href="https://andoverma.myrec.com/info/activities/program_details.aspx?ProgramID=30817" target="_blank" rel="noopener">Fall K&ndash;5 Class</a></li>
+          <li><a href="#" data-buy="private_1">Private Training</a></li>
+          <li><a href="#" data-buy="intro_call">Intro Call</a></li>
+          <li><a href="mailto:noah@qmtk.org">noah@qmtk.org</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>&copy; 2026 qmtk Soccer</span>
+      <span>Andover, MA</span>
     </div>
   </div>
-  <ul class="footer-links">
-    <span>Navigation</span>
-    <li><a href="#programs">Programs</a></li>
-    <li><a href="#why">Why qmtk</a></li>
-    <li><a href="#faq">FAQ</a></li>
-  </ul>
-  <ul class="footer-links">
-    <span>Enroll</span>
-    <li><a href="https://andoverma.myrec.com/info/activities/program_details.aspx?ProgramID=30817" target="_blank">Group Classes</a></li>
-    <li><a href="#" data-buy="private_1">Private Training</a></li>
-    <li><a href="mailto:noah@qmtk.org">noah@qmtk.org</a></li>
-  </ul>
 </footer>
+
+<!-- MOBILE STICKY CTA -->
+<div class="mobile-cta">
+  <div class="mobile-cta-text"><strong>Fall K&ndash;5 &middot; Thursdays</strong>10 signed up, more joining</div>
+  <button type="button" class="mobile-cta-ask" onclick="openSurvey()" aria-label="Ask a question">?</button>
+  <a href="https://andoverma.myrec.com/info/activities/program_details.aspx?ProgramID=30817" target="_blank" rel="noopener" class="btn btn-lime btn-sm">Sign up</a>
+</div>
 
 <!-- THANK YOU MODAL after Square checkout success -->
 <div class="thanks-overlay" id="thanks-overlay" role="dialog" aria-modal="true" aria-labelledby="thanks-title">
   <div class="thanks-modal">
-    <div class="thanks-icon">⚽</div>
+    <div class="thanks-icon">&#9917;</div>
     <h2 id="thanks-title">You're in.</h2>
-    <p id="thanks-sub">Payment confirmed — your receipt is on its way to your email.</p>
+    <p id="thanks-sub">Payment confirmed. Your receipt is on its way to your email.</p>
     <div class="next-steps">
       <span class="label">What happens next</span>
-      <p>Coach Shaya will reach out within 24 hours to schedule. Questions? Email <a href="mailto:noah@qmtk.org" style="color:#6fcf97;font-weight:600;">noah@qmtk.org</a>.</p>
+      <p>Coach Shaya will reach out within 24 hours to schedule. Questions? Email <a href="mailto:noah@qmtk.org">noah@qmtk.org</a>.</p>
     </div>
-    <button class="thanks-close" onclick="closeThanks()">Got it →</button>
+    <button class="btn btn-primary" onclick="closeThanks()">Got it &rarr;</button>
   </div>
 </div>
 
 <!-- CONTACT POPUP -->
 <div id="survey-overlay">
-  <div id="survey-modal">
-    <div id="survey-modal-header">
-      <div style="display:flex; align-items:center; gap:14px;">
-        <img src="/logo.webp" style="width:40px;height:40px;border-radius:10px;box-shadow:0 2px 12px rgba(34,162,77,0.4);">
-        <div>
-          <div style="color:#fff;font-weight:800;font-size:1.05rem;letter-spacing:-0.3px;">Get in Touch</div>
-          <div style="color:rgba(232,237,233,0.5);font-size:0.78rem;margin-top:2px;">Questions? We'll get back to you fast ⚽</div>
-        </div>
+  <div id="survey-modal" role="dialog" aria-modal="true" aria-labelledby="contact-title">
+    <div class="modal-head">
+      <div class="who">
+        <img src="/logo.webp" alt="">
+        <div><b id="contact-title">Get in touch</b><span>Ask about the class, private training, or anything else</span></div>
       </div>
-      <button id="survey-close-btn" onclick="closeSurvey()">✕ Close</button>
+      <button id="survey-close-btn" onclick="closeSurvey()" aria-label="Close">&#10005;</button>
     </div>
-    <div style="display:flex; flex-direction:column; padding:2rem; gap:1rem; flex:1;">
-      <div style="text-align:center; margin-bottom:0.5rem;">
-        <div style="color:#fff; font-family:'Barlow Condensed',sans-serif; font-size:1.8rem; font-weight:700; margin-bottom:0.3rem;">Send Us a Message</div>
-        <div style="color:rgba(232,237,233,0.6); font-size:0.88rem;">Ask about classes, private training, or anything else</div>
-      </div>
-      <form id="contact-form" onsubmit="submitContact(event)">
-        <input type="text" id="contact-name" placeholder="Your name" required>
-        <input type="email" id="contact-email" placeholder="Your email" required>
-        <textarea id="contact-msg" placeholder="Your message" rows="4" required></textarea>
-        <button type="submit">Send Message →</button>
-      </form>
-    </div>
+    <form id="contact-form" onsubmit="submitContact(event)">
+      <input type="text" id="contact-name" placeholder="Your name" required>
+      <input type="email" id="contact-email" placeholder="Your email" required>
+      <textarea id="contact-msg" placeholder="Your message" rows="4" required></textarea>
+      <button type="submit" class="btn btn-primary btn-lg">Send message &rarr;</button>
+    </form>
   </div>
 </div>
 
-<!-- Contact trigger button -->
-<button id="survey-btn" onclick="openSurvey()">
-  <span style="font-size:1rem;">✉️</span>
-  <span style="display:flex; flex-direction:column; align-items:flex-start; line-height:1.2;">
-    <span style="font-size:0.7rem; font-weight:600; opacity:0.85; text-transform:uppercase; letter-spacing:0.6px;">Questions?</span>
-    <span style="font-size:0.92rem; font-weight:700;">Contact Us</span>
-  </span>
-</button>
+<!-- Contact trigger button (desktop) -->
+<button id="survey-btn" onclick="openSurvey()"><svg class="ico"><use href="#i-mail"/></svg>Questions?</button>
 
 <script>
-  function toggleFaq(el) {
-    el.classList.toggle('open');
-  }
-
   function closeThanks() {
     var o = document.getElementById('thanks-overlay');
     if (o) o.classList.remove('show');
@@ -1058,8 +945,8 @@ src="https://www.facebook.com/tr?id=1771205577188699&ev=PageView&noscript=1"
     if (window.opener && !window.opener.closed) {
       try {
         window.opener.postMessage({ type: 'qmtk-purchase-success' }, window.location.origin);
-        document.title = 'Payment complete — closing…';
-        document.body.innerHTML = '<div style="display:flex;align-items:center;justify-content:center;min-height:100vh;background:#08100b;color:#f1f5f2;font-family:Inter,sans-serif;text-align:center;padding:2rem;"><div><div style="font-size:2.5rem;margin-bottom:1rem;">⚽</div><h1 style="font-family:\'Barlow Condensed\',sans-serif;font-size:2rem;font-weight:800;margin-bottom:0.5rem;">Payment confirmed</h1><p style="color:rgba(241,245,242,0.78);">Closing this window…</p></div></div>';
+        document.title = 'Payment complete, closing…';
+        document.body.innerHTML = '<div style="display:flex;align-items:center;justify-content:center;min-height:100vh;background:#08130d;color:#f2f5f0;font-family:Inter,sans-serif;text-align:center;padding:2rem;"><div><div style="font-size:2.5rem;margin-bottom:1rem;">⚽</div><h1 style="font-family:\'Barlow Condensed\',sans-serif;font-size:2rem;font-weight:800;margin-bottom:0.5rem;">Payment confirmed</h1><p style="color:rgba(242,245,240,0.7);">Closing this window…</p></div></div>';
         setTimeout(function() { try { window.close(); } catch (_) {} }, 1200);
         return;
       } catch (e) { /* fall through to modal */ }
@@ -1074,7 +961,7 @@ src="https://www.facebook.com/tr?id=1771205577188699&ev=PageView&noscript=1"
     }
   })();
 
-  // Buy buttons (data-buy="<key>") → navigate same-tab to Square's hosted checkout.
+  // Buy buttons (data-buy="<key>") navigate same-tab to Square's hosted checkout.
   // Square's hosted page includes Apple Pay / Google Pay automatically. On payment,
   // Square redirects back to qmtk.org/?purchase=success which triggers the thanks modal.
   var SQUARE_DATA = null;
@@ -1107,117 +994,96 @@ src="https://www.facebook.com/tr?id=1771205577188699&ev=PageView&noscript=1"
     if (!grid) return;
 
     var PACKAGE_META = {
-      private_1:  { eyebrow: 'Drop-In', features: ['60-minute private session', 'All ages — K through high school', 'Booked via Square'], featured: false },
-      private_5:  { eyebrow: 'Most Popular', features: ['Five 60-minute sessions', '$80 per session — save $25', 'Use anytime, no expiration'], featured: true },
-      private_10: { eyebrow: 'Best Value', features: ['Ten 60-minute sessions', '$75 per session — save $100', 'Use anytime, no expiration'], featured: false }
+      private_1:  { label: 'Single session',  note: '60 minutes, all ages',            save: '',          cta: 'Book' },
+      private_5:  { label: '5-session pack',  note: '$80 per session, never expires',  save: 'Save $25',  cta: 'Buy pack', featured: true },
+      private_10: { label: '10-session pack', note: '$75 per session, never expires',  save: 'Save $100', cta: 'Buy pack' }
     };
 
     function dollars(cents) { return '$' + (cents / 100).toLocaleString(); }
-    function unit(key) {
-      if (key === 'private_1')  return '/ 60-min session';
-      if (key === 'private_5')  return '/ 5 sessions';
-      if (key === 'private_10') return '/ 10 sessions';
-      return '';
-    }
 
     fetch('/square-products.json', { cache: 'no-store' })
       .then(function(r){ return r.json(); })
       .then(function(data) {
         if (data.env === 'sandbox') {
           var banner = document.getElementById('pricing-test-banner');
-          if (banner) banner.style.display = '';
+          if (banner) banner.style.display = 'block';
         }
         var prods = data.products || [];
         var packages = prods.filter(function(p){ return p.key.indexOf('private_') === 0; });
         var gifts    = prods.filter(function(p){ return p.key.indexOf('gift_') === 0; });
 
         grid.innerHTML = packages.map(function(p) {
-          var meta = PACKAGE_META[p.key] || { eyebrow: '', features: [], featured: false };
-          var saving = p.key === 'private_5' ? 'Save $25' : (p.key === 'private_10' ? 'Save $100' : '');
-          var savingHtml = saving ? '<span class="pricing-card-saving">' + saving + '</span>' : '';
-          var badgeHtml = meta.featured ? '<div class="pricing-badge">' + meta.eyebrow + '</div>' : '';
-          var eyebrowHtml = meta.featured ? '' : '<div class="pricing-card-eyebrow">' + meta.eyebrow + '</div>';
-          var features = meta.features.map(function(f){ return '<li>' + f + '</li>'; }).join('');
+          var meta = PACKAGE_META[p.key] || { label: p.name, note: '', save: '', cta: 'Buy' };
           return ''
-            + '<div class="pricing-card' + (meta.featured ? ' featured' : '') + '">'
-            +   badgeHtml
-            +   eyebrowHtml
-            +   '<div class="pricing-card-name">' + p.name.replace('Private Training — ', '') + '</div>'
-            +   '<div class="pricing-card-price"><span class="amount">' + dollars(p.price_cents) + '</span><span class="unit">' + unit(p.key) + '</span></div>'
-            +   savingHtml
-            +   '<ul class="pricing-card-features">' + features + '</ul>'
-            +   '<a href="#" data-buy="' + p.key + '" class="pricing-card-cta">Buy Now →</a>'
+            + '<div class="price-row' + (meta.featured ? ' featured' : '') + '">'
+            +   '<div>'
+            +     '<div class="price-name">' + meta.label + (meta.save ? '<span class="price-save">' + meta.save + '</span>' : '') + '</div>'
+            +     '<div class="price-note">' + meta.note + '</div>'
+            +   '</div>'
+            +   '<div class="price-amt">' + dollars(p.price_cents) + '</div>'
+            +   '<a href="#" data-buy="' + p.key + '" class="btn ' + (meta.featured ? 'btn-primary' : 'btn-ghost') + ' btn-sm">' + meta.cta + ' &rarr;</a>'
             + '</div>';
         }).join('');
 
         if (gifts.length && giftRow && giftBtns) {
           giftRow.style.display = '';
           giftBtns.innerHTML = gifts.map(function(g) {
-            var amt = dollars(g.price_cents);
-            return '<a href="#" data-buy="' + g.key + '" class="gift-btn">' + amt + ' Gift Card →</a>';
+            return '<a href="#" data-buy="' + g.key + '" class="btn btn-ghost btn-sm">' + dollars(g.price_cents) + '</a>';
           }).join('');
         }
       })
       .catch(function() {
-        grid.innerHTML = '<div class="pricing-loading">Pricing temporarily unavailable. <a href="mailto:noah@qmtk.org" style="color:#6fcf97;">Email us</a> for current rates.</div>';
+        grid.innerHTML = '<div class="pricing-loading">Pricing temporarily unavailable. <a href="mailto:noah@qmtk.org">Email us</a> for current rates.</div>';
       });
   })();
-
-  function switchAgeGroup(group) {
-    document.querySelectorAll('.age-tab').forEach(function(btn) {
-      btn.classList.toggle('active', btn.dataset.group === group);
-    });
-    var prek = document.getElementById('plan-prek');
-    var elem = document.getElementById('plan-elem');
-    if (prek) prek.style.display = (group === 'prek') ? '' : 'none';
-    if (elem) elem.style.display = (group === 'elem') ? '' : 'none';
-  }
 
   function openSurvey() {
     document.getElementById('survey-overlay').style.display = 'flex';
   }
-
   function closeSurvey() {
     document.getElementById('survey-overlay').style.display = 'none';
   }
-
   function submitContact(e) {
     e.preventDefault();
-    const name = document.getElementById('contact-name').value;
-    const email = document.getElementById('contact-email').value;
-    const msg = document.getElementById('contact-msg').value;
-    const subject = 'qmtk Contact Form';
-    const body = 'Name: ' + name + '\nEmail: ' + email + '\nMessage: ' + msg;
+    var name = document.getElementById('contact-name').value;
+    var email = document.getElementById('contact-email').value;
+    var msg = document.getElementById('contact-msg').value;
+    var subject = 'qmtk Contact Form';
+    var body = 'Name: ' + name + '\nEmail: ' + email + '\nMessage: ' + msg;
     window.location.href = 'mailto:noah@qmtk.org?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
-    setTimeout(() => closeSurvey(), 500);
+    setTimeout(function() { closeSurvey(); }, 500);
   }
-
-  const observerOptions = { threshold: 0.15, rootMargin: '0px 0px -50px 0px' };
-  const observer = new IntersectionObserver(function(entries) {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) entry.target.classList.add('visible');
-    });
-  }, observerOptions);
-
-  document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .reveal-d1, .reveal-d2, .reveal-d3').forEach(el => {
-    observer.observe(el);
-  });
-
   document.getElementById('survey-overlay').addEventListener('click', function(e) {
     if (e.target === this) closeSurvey();
   });
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') { closeSurvey(); closeThanks(); }
+  });
+
+  function toggleMobileNav() {
+    var open = document.getElementById('mobile-menu').classList.toggle('open');
+    document.getElementById('menu-btn').setAttribute('aria-expanded', open ? 'true' : 'false');
+  }
+  function closeMobileNav() {
+    document.getElementById('mobile-menu').classList.remove('open');
+    document.getElementById('menu-btn').setAttribute('aria-expanded', 'false');
+  }
+
+  // Scroll reveal
+  if ('IntersectionObserver' in window) {
+    var observer = new IntersectionObserver(function(entries) {
+      entries.forEach(function(entry) {
+        if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    document.querySelectorAll('.reveal').forEach(function(el) { observer.observe(el); });
+  } else {
+    document.querySelectorAll('.reveal').forEach(function(el) { el.classList.add('visible'); });
+  }
 </script>
 
 <script>
-function toggleMobileNav() {
-  var menu = document.getElementById('nav-mobile-menu');
-  menu.classList.toggle('open');
-}
-function closeMobileNav() {
-  document.getElementById('nav-mobile-menu').classList.remove('open');
-}
-
-// Load weekly training plans from JSON and render the current week
+// Load weekly training plans from JSON and render the current week (Grades K-5 group)
 (function loadTrainingPlans() {
   var MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
   var DAYS = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
@@ -1230,15 +1096,15 @@ function closeMobileNav() {
   function weekEnd(week) {
     // A week stops being "this week" the day after its session is played, so a
     // finished session never lingers on the page over the weekend. Weeks with
-    // no explicit sessionDate (spring 2026 ran Mon & Fri) keep the old Mon–Sun
+    // no explicit sessionDate (spring 2026 ran Mon & Fri) keep the old Mon-Sun
     // window.
     if (week.sessionDate) return new Date(parseDate(week.sessionDate).getTime() + 24*60*60*1000);
     return new Date(parseDate(week.weekOf).getTime() + 7*24*60*60*1000);
   }
   function pickWeek(weeks, today) {
     // Returns the week whose [weekOf, day-after-session] window contains today.
-    // Once this week's session has been played — and between seasons, or before
-    // the first week — it previews the NEXT upcoming week instead of showing a
+    // Once this week's session has been played, and between seasons or before
+    // the first week, it previews the NEXT upcoming week instead of showing a
     // stale finished one. After the last week it shows the latest past week.
     var sorted = weeks.slice().sort(function(a,b){ return parseDate(a.weekOf) - parseDate(b.weekOf); });
     var latestPast = null, upcoming = null;
@@ -1255,7 +1121,7 @@ function closeMobileNav() {
     return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
   }
   function renderStep(step) {
-    var color = STEP_COLORS[step.tag] || '#22a24d';
+    var color = STEP_COLORS[step.tag] || '#1f9d4c';
     var focusItems = (step.focus || []).map(function(f){ return '<li>'+escapeHtml(f)+'</li>'; }).join('');
     return '<div class="plan-step" style="--step-color:'+color+';">'
       + '<div class="plan-step-head">'
@@ -1278,7 +1144,7 @@ function closeMobileNav() {
   }
 
   // Test hook: ?planDate=YYYY-MM-DD (or ?plandate=) overrides "today" so any
-  // week can be previewed, e.g. qmtk.org/?planDate=2026-08-03
+  // week can be previewed, e.g. qmtk.org/?planDate=2026-09-18
   function effectiveToday() {
     try {
       var params = new URLSearchParams(window.location.search);
@@ -1307,46 +1173,31 @@ function closeMobileNav() {
       var labelEl = document.getElementById('plan-week-label');
       if (labelEl && week.label) labelEl.textContent = week.label;
 
-      // Location/time line — per-week values win, top-level values are the default
+      // Location/time line: per-week values win, top-level values are the default
       var metaEl = document.getElementById('plan-meta-line');
       var loc = week.location || data.location;
       var time = week.time || data.time;
       if (metaEl && loc && time) metaEl.textContent = loc + ' · ' + time;
 
-      // Group tab labels — data-driven from week.groups (spring weeks keep
-      // their Pre-K/Grades 1–5 labels, summer weeks show K–5 / 6–8)
-      if (week.groups) {
-        ['prek', 'elem'].forEach(function(key) {
-          var g = week.groups[key];
-          var tab = document.querySelector('.age-tab[data-group="' + key + '"]');
-          if (!g || !tab) return;
-          var lbl = tab.querySelector('.age-tab-label');
-          var sub = tab.querySelector('.age-tab-sub');
-          if (lbl && g.label) lbl.textContent = g.label;
-          if (sub && g.sub) sub.textContent = g.sub;
-        });
-      }
-
-      // Upcoming-season note: shown when today is before the picked week starts
+      // Upcoming note: shown when today is before the picked week's session
       var noteEl = document.getElementById('plan-upcoming-note');
       if (noteEl) {
-        var kickoff = session || new Date(d.getTime() + 3*24*60*60*1000); // Thursday of that week
+        var kickoff = session || new Date(d.getTime() + 3*24*60*60*1000);
         if (today < kickoff) {
           var when = DAYS[kickoff.getDay()] + ', ' + MONTHS[kickoff.getMonth()] + ' ' + kickoff.getDate();
           var daysAway = Math.round((kickoff - today) / (24*60*60*1000));
           noteEl.textContent = daysAway > 7
-            ? 'New season kicks off ' + when + ' — here’s what Week 1 looks like.'
-            : 'Next session: ' + when + ' — here’s the plan.';
-          noteEl.style.display = '';
+            ? 'New season kicks off ' + when + '. Here’s what Week 1 looks like.'
+            : 'Next session: ' + when + '. Here’s the plan.';
+          noteEl.style.display = 'block';
         } else {
           noteEl.style.display = 'none';
         }
       }
 
       renderFlow('plan-flow-prek', week.prek);
-      renderFlow('plan-flow-elem', week.elem);
 
-      // PPTX button: point at this week's deck, hide gracefully if the file
+      // PPTX link: point at this week's deck, hide gracefully if the file
       // hasn't been generated yet
       var link = document.getElementById('plan-pptx-link');
       var download = document.getElementById('plan-download');
@@ -1365,10 +1216,6 @@ function closeMobileNav() {
     });
 })();
 </script>
-</div>
-
-
-
 
 <!-- qmtk: Track Square click-throughs as Meta InitiateCheckout / Lead events -->
 <script>
@@ -1397,4 +1244,3 @@ document.addEventListener('click', function(e) {
 <script defer src="/_vercel/speed-insights/script.js"></script>
 </body>
 </html>
-
