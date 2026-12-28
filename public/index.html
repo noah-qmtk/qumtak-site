@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>qmtk Soccer | Grades K&ndash;5 Soccer Classes in Andover, MA</title>
-  <meta name="description" content="Technical youth soccer classes for Grades K-5 in Andover, MA with Coach Shaya. Thursday evenings at Sanborn Elementary. Optional 1-on-1 private training for all ages. No tryouts.">
+  <title>qmtk Soccer | Private Soccer Training in Andover, MA</title>
+  <meta name="description" content="1-on-1 private soccer training in Andover, MA with Coach Shaya. 60-minute sessions for all ages, K through high school. Session packs from $75 per session. No tryouts.">
   <meta name="theme-color" content="#08130d">
 
   <!-- Canonical -->
@@ -18,8 +18,8 @@
   <!-- Open Graph (Facebook, LinkedIn, iMessage) -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="qmtk Soccer">
-  <meta property="og:title" content="qmtk Soccer | Grades K-5 Soccer Classes in Andover, MA">
-  <meta property="og:description" content="Thursday evening technical soccer training for Grades K-5 with Coach Shaya. 10 players signed up and more joining. No tryouts.">
+  <meta property="og:title" content="qmtk Soccer | Private Soccer Training in Andover, MA">
+  <meta property="og:description" content="1-on-1 private soccer training with Coach Shaya. 60-minute sessions for all ages, K through high school. Now booking.">
   <meta property="og:url" content="https://qmtk.org/">
   <meta property="og:image" content="https://qmtk.org/og-image.jpg">
   <meta property="og:image:width" content="1200">
@@ -29,7 +29,7 @@
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="qmtk Soccer | Andover, MA">
-  <meta name="twitter:description" content="Thursday evening technical soccer training for Grades K-5 with Coach Shaya. No tryouts.">
+  <meta name="twitter:description" content="1-on-1 private soccer training with Coach Shaya. All ages, K through high school. Now booking.">
   <meta name="twitter:image" content="https://qmtk.org/og-image.jpg">
 
   <!-- JSON-LD: LocalBusiness / SportsActivityLocation -->
@@ -42,7 +42,7 @@
     "url": "https://qmtk.org/",
     "logo": "https://qmtk.org/logo.png",
     "image": "https://qmtk.org/og-image.jpg",
-    "description": "Technical youth soccer classes for Grades K-5 in Andover, MA, plus optional 1-on-1 private training for all ages. No tryouts.",
+    "description": "1-on-1 private soccer training in Andover, MA for all ages, K through high school, plus seasonal group classes. No tryouts.",
     "email": "noah@qmtk.org",
     "areaServed": [
       { "@type": "City", "name": "Andover", "addressRegion": "MA", "addressCountry": "US" },
@@ -375,6 +375,15 @@ footer { background: var(--ink); color: var(--on-dark-muted); padding-block: 64p
 .next-steps p { font-size: 0.92rem; }
 .next-steps a { color: var(--green-600); font-weight: 600; }
 
+/* BETWEEN-SEASONS CARD + HOW IT WORKS */
+.season-card { display: grid; grid-template-columns: 1.4fr auto; align-items: center; gap: 28px 40px; padding: 40px 44px; background: var(--card); border: 1px solid var(--line); border-radius: var(--r-lg); box-shadow: var(--shadow); }
+.season-card .h2 { font-size: clamp(1.9rem, 3.4vw, 2.6rem); }
+.season-card p { margin-top: 0.9rem; color: var(--muted); max-width: 620px; }
+.season-actions { display: flex; flex-direction: column; gap: 0.6rem; }
+.proof-solo strong { font-size: 1rem; }
+@media (max-width: 1080px) { .season-card { grid-template-columns: 1fr; } .season-actions { flex-direction: row; flex-wrap: wrap; } }
+@media (max-width: 640px) { .season-card { padding: 28px 22px; } .season-actions .btn { width: 100%; } }
+
 /* MOBILE STICKY CTA */
 .mobile-cta { display: none; }
 
@@ -492,9 +501,9 @@ src="https://www.facebook.com/tr?id=1771205577188699&ev=PageView&noscript=1"
 
 <!-- HEADER: announcement + nav -->
 <header class="site-header">
-  <a class="announce" href="https://andoverma.myrec.com/info/activities/program_details.aspx?ProgramID=30817" target="_blank" rel="noopener">
-    <span><b>Fall K&ndash;5 class:</b> 10 players signed up and more joining</span>
-    <span class="go">Sign up on Andover Rec &rarr;</span>
+  <a class="announce" href="#private">
+    <span><b>Private training:</b> now booking 1-on-1 sessions with Coach Shaya</span>
+    <span class="go">See session packs &rarr;</span>
   </a>
   <nav class="nav" id="main-nav">
     <div class="container nav-inner">
@@ -503,15 +512,14 @@ src="https://www.facebook.com/tr?id=1771205577188699&ev=PageView&noscript=1"
         <span class="brand-name">qmtk<span>Soccer</span></span>
       </a>
       <div class="nav-links">
-        <a href="#class">The Class</a>
-        <a href="#sessions">This Week</a>
-        <a href="#coach">Coach</a>
         <a href="#private">Private Training</a>
+        <a href="#how">How It Works</a>
+        <a href="#coach">Coach</a>
         <a href="#faq">FAQ</a>
         <a href="/worldcup">World Cup</a>
       </div>
       <div class="nav-actions">
-        <a href="https://andoverma.myrec.com/info/activities/program_details.aspx?ProgramID=30817" target="_blank" rel="noopener" class="btn btn-lime btn-sm">Sign up</a>
+        <a href="#private" class="btn btn-lime btn-sm">Book a session</a>
         <button class="menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false" onclick="toggleMobileNav()">
           <svg class="ico"><use href="#i-menu"/></svg>
         </button>
@@ -519,13 +527,13 @@ src="https://www.facebook.com/tr?id=1771205577188699&ev=PageView&noscript=1"
     </div>
   </nav>
   <div class="mobile-menu" id="mobile-menu">
-    <a href="#class" onclick="closeMobileNav()">The Class</a>
-    <a href="#sessions" onclick="closeMobileNav()">This Week's Plan</a>
-    <a href="#coach" onclick="closeMobileNav()">Coach Shaya</a>
     <a href="#private" onclick="closeMobileNav()">Private Training</a>
+    <a href="#how" onclick="closeMobileNav()">How It Works</a>
+    <a href="#coach" onclick="closeMobileNav()">Coach Shaya</a>
+    <a href="#class" onclick="closeMobileNav()">Group Classes</a>
     <a href="#faq" onclick="closeMobileNav()">FAQ</a>
     <a href="/worldcup" onclick="closeMobileNav()">World Cup Predictor</a>
-    <a href="https://andoverma.myrec.com/info/activities/program_details.aspx?ProgramID=30817" target="_blank" rel="noopener" class="btn btn-lime">Sign up on Andover Rec &rarr;</a>
+    <a href="#private" onclick="closeMobileNav()" class="btn btn-lime">Book a private session &rarr;</a>
   </div>
 </header>
 
@@ -546,16 +554,15 @@ src="https://www.facebook.com/tr?id=1771205577188699&ev=PageView&noscript=1"
   <div class="container">
     <div class="hero-grid">
       <div class="hero-copy reveal">
-        <div class="pill"><span class="pulse"></span> Fall 2026 &middot; Andover, MA &middot; Grades K&ndash;5</div>
-        <h1>Real skills.<br>Real fun.<br><span class="hl">Every Thursday.</span></h1>
-        <p class="hero-lede">Technical soccer training with Coach Shaya. Kids build first touch, passing, dribbling and confidence, then put it all together in real scrimmages with proper goals.</p>
+        <div class="pill"><span class="pulse"></span> Now booking &middot; Private training &middot; Andover, MA</div>
+        <h1>One player.<br>One coach.<br><span class="hl">Real progress.</span></h1>
+        <p class="hero-lede">Private 1-on-1 soccer training with Coach Shaya. Every 60-minute session is built around one player's goals: first touch, passing, dribbling, shooting and confidence on the ball. All ages, K through high school.</p>
         <div class="hero-ctas">
-          <a href="https://andoverma.myrec.com/info/activities/program_details.aspx?ProgramID=30817" target="_blank" rel="noopener" class="btn btn-lime btn-lg">Sign up on Andover Rec <span class="arrow">&rarr;</span></a>
-          <a href="#class" class="btn btn-ghost-light btn-lg">See class details</a>
+          <a href="#private" class="btn btn-lime btn-lg">Book a session <span class="arrow">&rarr;</span></a>
+          <a href="#" data-buy="intro_call" class="btn btn-ghost-light btn-lg">Start with a $20 intro call</a>
         </div>
-        <div class="proof">
-          <div class="jerseys" aria-hidden="true"><span>7</span><span>9</span><span>11</span><span>10</span></div>
-          <p><strong>10 players signed up</strong>and we're expecting more</p>
+        <div class="proof proof-solo">
+          <p><strong>No tryouts. Beginners welcome.</strong>Session packs never expire, so you train on your schedule.</p>
         </div>
       </div>
 
@@ -565,7 +572,7 @@ src="https://www.facebook.com/tr?id=1771205577188699&ev=PageView&noscript=1"
         </div>
         <div class="float float-b">
           <div class="float-ico"><svg class="ico"><use href="#i-clock"/></svg></div>
-          <div><strong>Thursdays</strong><span>5:15&ndash;6:00 PM</span></div>
+          <div><strong>60 minutes</strong><span>1-on-1, by appointment</span></div>
         </div>
         <div class="float float-a">
           <div class="float-ico"><svg class="ico"><use href="#i-star"/></svg></div>
@@ -575,10 +582,10 @@ src="https://www.facebook.com/tr?id=1771205577188699&ev=PageView&noscript=1"
     </div>
 
     <div class="hero-facts">
-      <div class="fact"><svg class="ico"><use href="#i-cal"/></svg><div><small>Dates</small><b>6 Thursdays, Sep 10 to Oct 15</b></div></div>
-      <div class="fact"><svg class="ico"><use href="#i-clock"/></svg><div><small>Time</small><b>5:15&ndash;6:00 PM (45 min)</b></div></div>
-      <div class="fact"><svg class="ico"><use href="#i-pin"/></svg><div><small>Where</small><b>Sanborn Elementary, Lower Field</b></div></div>
-      <div class="fact"><svg class="ico"><use href="#i-dollar"/></svg><div><small>Cost</small><b>$130 residents &middot; $145 non-res</b></div></div>
+      <div class="fact"><svg class="ico"><use href="#i-users"/></svg><div><small>Format</small><b>1-on-1, 60 minutes</b></div></div>
+      <div class="fact"><svg class="ico"><use href="#i-star"/></svg><div><small>Who</small><b>All ages, K through high school</b></div></div>
+      <div class="fact"><svg class="ico"><use href="#i-cal"/></svg><div><small>When and where</small><b>Flexible times and locations</b></div></div>
+      <div class="fact"><svg class="ico"><use href="#i-dollar"/></svg><div><small>Cost</small><b>From $75 per session</b></div></div>
     </div>
   </div>
 </section>
@@ -593,70 +600,66 @@ src="https://www.facebook.com/tr?id=1771205577188699&ev=PageView&noscript=1"
   </div>
 </div>
 
-<!-- THE CLASS -->
-<section class="section" id="class">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">Fall 2026 group class</span>
-      <h2 class="h2">One class this fall.<br>Built for Grades K&ndash;5.</h2>
-      <p class="lead">We're putting everything into a single Thursday evening group in Andover this season. <strong>10 players have already signed up</strong> and we're expecting more, so now is a great time to join them.</p>
+<!-- PRIVATE TRAINING (main offer) -->
+<section class="section" id="private">
+  <span id="pricing"></span>
+  <div class="container private-grid">
+    <div class="reveal">
+      <span class="eyebrow">Private training &middot; now booking</span>
+      <h2 class="h2">Pick a pack.<br>Start training.</h2>
+      <p class="lead">One player and one coach for a full 60 minutes. Coach Shaya builds each session around what your child needs most, from first touch and ball control to passing, dribbling and finishing. Open to all ages, K through high school.</p>
+      <ul class="addon-list">
+        <li><svg class="ico"><use href="#i-check"/></svg>A plan built around your child</li>
+        <li><svg class="ico"><use href="#i-check"/></svg>Flexible times and locations, by appointment</li>
+        <li><svg class="ico"><use href="#i-check"/></svg>Session packs never expire</li>
+        <li><svg class="ico"><use href="#i-check"/></svg>Coach Shaya reaches out within 24 hours to schedule</li>
+      </ul>
+      <p class="intro-note">Not sure it's the right fit? <a href="#" data-buy="intro_call">Book a 20-minute intro call</a>. The $20 deposit applies in full to your first session.</p>
     </div>
 
-    <div class="class-card reveal">
-      <div class="class-main">
-        <div class="chips">
-          <span class="chip chip-live">10 signed up &middot; more joining</span>
-          <span class="chip">REC408</span>
-          <span class="chip">No tryouts</span>
-        </div>
-        <h3>Technical Soccer Training<br>Grades K&ndash;5</h3>
-        <dl class="details">
-          <div><dt><svg class="ico"><use href="#i-cal"/></svg>Dates</dt><dd>Sep 10 to Oct 15, 2026<small>6 Thursdays</small></dd></div>
-          <div><dt><svg class="ico"><use href="#i-clock"/></svg>Time</dt><dd>5:15&ndash;6:00 PM<small>45 minutes</small></dd></div>
-          <div><dt><svg class="ico"><use href="#i-pin"/></svg>Where</dt><dd>Sanborn Elementary<small>Lower Field, Andover</small></dd></div>
-          <div><dt><svg class="ico"><use href="#i-dollar"/></svg>Cost</dt><dd>$130 residents<small>$145 non-residents</small></dd></div>
-        </dl>
-        <a href="https://andoverma.myrec.com/info/activities/program_details.aspx?ProgramID=30817" target="_blank" rel="noopener" class="btn btn-primary btn-lg">Sign up on Andover Rec <span class="arrow">&rarr;</span></a>
-        <p class="fine">Registration is handled by Andover Recreation. Look for <strong>Fall Session K-5 (REC408)</strong>.</p>
+    <div class="reveal reveal-d2">
+      <div class="test-banner" id="pricing-test-banner">Test mode: payments are sandbox only and will not charge a real card.</div>
+      <div class="price-list" id="pricing-grid">
+        <div class="pricing-loading">Loading pricing&hellip;</div>
       </div>
-
-      <div class="class-side">
-        <h4>Every session includes</h4>
-        <ul class="checks">
-          <li>A fun opening game to get everyone moving</li>
-          <li>Two skill lessons: first touch, passing, dribbling or shooting</li>
-          <li>A scrimmage on a full outdoor field with proper goals</li>
-          <li>A weekly plan posted on this site, so you know what's coming</li>
-        </ul>
-        <h4>How to sign up</h4>
-        <ol class="steps">
-          <li>Open the Andover Rec program page</li>
-          <li>Log in and register for Fall Session K-5 (REC408)</li>
-          <li>Bring cleats, shin guards and water. See you Thursday!</li>
-        </ol>
+      <div class="gift-row" id="gift-row" style="display:none;">
+        <div>
+          <h3>&#127873; Give the gift of soccer</h3>
+          <p>Gift cards work on any qmtk service.</p>
+        </div>
+        <div class="gift-btns" id="gift-buttons"></div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- WEEKLY TRAINING PLAN -->
-<section class="section white" id="sessions">
+<!-- HOW IT WORKS -->
+<section class="section white" id="how">
   <div class="container">
-    <div class="plan-head">
-      <div class="section-head reveal">
-        <span class="eyebrow">What a session looks like</span>
-        <h2 class="h2"><span id="plan-date-prefix">Week of </span><span id="next-session-date">This week</span></h2>
-        <p class="lead" id="plan-week-label">&nbsp;</p>
-        <p class="plan-note" id="plan-upcoming-note"></p>
-      </div>
-      <p class="plan-meta reveal"><b>Grades K&ndash;5</b><span id="plan-meta-line">Sanborn Elementary School Lower Field, Andover, MA &middot; Thursdays &middot; 5:15&ndash;6:00 PM</span></p>
+    <div class="section-head center reveal">
+      <span class="eyebrow">How it works</span>
+      <h2 class="h2">Three steps<br>to your first session.</h2>
+      <p class="lead">Booking takes a couple of minutes. No tryouts, no long forms.</p>
     </div>
-
-    <div class="plan-flow reveal" id="plan-flow-prek"></div>
-
-    <div class="plan-foot">
-      <span>Every session: opening game, two skill lessons, then a scrimmage.</span>
-      <span id="plan-download"><a id="plan-pptx-link" href="/plans/2026-09-14.pptx" download><svg class="ico"><use href="#i-file"/></svg>Coach's PowerPoint (.pptx)</a></span>
+    <div class="why-grid">
+      <div class="why-card reveal reveal-d1">
+        <div class="why-num">01</div>
+        <h3>Book online</h3>
+        <p>Choose a single session or a discounted pack and check out securely with a card, Apple Pay or Google Pay.</p>
+      </div>
+      <div class="why-card reveal reveal-d2">
+        <div class="why-num">02</div>
+        <h3>Pick your time</h3>
+        <p>Coach Shaya reaches out within 24 hours to set a day, time and location that work for your family.</p>
+      </div>
+      <div class="why-card reveal reveal-d3">
+        <div class="why-num">03</div>
+        <h3>Train 1-on-1</h3>
+        <p>60 focused minutes on the skills your player needs most, with clear things to practice before the next session.</p>
+      </div>
+    </div>
+    <div class="reveal" style="text-align:center;margin-top:40px;">
+      <a href="#private" class="btn btn-primary btn-lg">See session packs <span class="arrow">&rarr;</span></a>
     </div>
   </div>
 </section>
@@ -677,13 +680,13 @@ src="https://www.facebook.com/tr?id=1771205577188699&ev=PageView&noscript=1"
       </div>
       <div class="why-card reveal reveal-d2">
         <div class="why-num">02</div>
-        <h3>A real curriculum, every week</h3>
-        <p>Not free play, not babysitting. Each week has a plan with specific skills, and we post it here so you know what your child is working on.</p>
+        <h3>A real plan, every session</h3>
+        <p>Not free play, not babysitting. Each session has a plan with specific skills, built around what your player needs to improve.</p>
       </div>
       <div class="why-card reveal reveal-d3">
         <div class="why-num">03</div>
         <h3>No tryouts. No egos.</h3>
-        <p>Beginners are welcome. Every kid who shows up gets real instruction from a coach who has played at a high level.</p>
+        <p>Beginners are welcome. Every player gets real instruction from a coach who has played at a high level.</p>
       </div>
     </div>
   </div>
@@ -708,41 +711,48 @@ src="https://www.facebook.com/tr?id=1771205577188699&ev=PageView&noscript=1"
       </ul>
       <p class="mission">Our mission: raise the standard of youth soccer by developing players and the coaches who shape them.</p>
       <div class="coach-actions">
-        <a href="https://andoverma.myrec.com/info/activities/program_details.aspx?ProgramID=30817" target="_blank" rel="noopener" class="btn btn-lime">Train with Coach Shaya <span class="arrow">&rarr;</span></a>
+        <a href="#private" class="btn btn-lime">Train with Coach Shaya <span class="arrow">&rarr;</span></a>
         <a href="/resume.pdf" target="_blank" rel="noopener" class="btn btn-ghost-light">View coaching resume</a>
       </div>
     </div>
   </div>
 </section>
 
-<!-- PRIVATE TRAINING ADD-ON -->
-<section class="section" id="private">
-  <span id="pricing"></span>
-  <div class="container private-grid">
-    <div class="reveal">
-      <span class="eyebrow">Optional extra</span>
-      <h2 class="h2">Want extra reps?<br>Add 1-on-1 training.</h2>
-      <p class="lead">The group class is all most players need. For kids who want more, Coach Shaya offers private sessions built around one player's goals. Open to all ages, K through high school, by appointment.</p>
-      <ul class="addon-list">
-        <li><svg class="ico"><use href="#i-check"/></svg>A plan built around your child</li>
-        <li><svg class="ico"><use href="#i-check"/></svg>Flexible times and locations</li>
-        <li><svg class="ico"><use href="#i-check"/></svg>Session packs never expire</li>
-      </ul>
-      <p class="intro-note">Not sure it's the right fit? <a href="#" data-buy="intro_call">Book a 20-minute intro call</a>. The $20 deposit applies in full to your first session.</p>
+<!-- GROUP CLASSES: between seasons. The Fall 2026 class card lives in git history (commit e34511b). -->
+<section class="section" id="class">
+  <div class="container">
+    <div class="season-card reveal">
+      <div>
+        <span class="eyebrow">Group classes</span>
+        <h2 class="h2">Group classes are<br>between seasons.</h2>
+        <p>The Fall 2026 class in Andover has wrapped up. Thank you to every family who trained with us. Want to hear when the next group class opens? Send a quick note and Coach Shaya will let you know. In the meantime, private training is open for booking.</p>
+      </div>
+      <div class="season-actions">
+        <button type="button" class="btn btn-primary btn-lg" onclick="openSurvey()">Tell me when classes open</button>
+        <a href="#private" class="btn btn-ghost btn-lg">Book private training</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WEEKLY TRAINING PLAN: hidden between seasons. Remove the hidden attribute when a group class is running. -->
+<section class="section white" id="sessions" hidden>
+  <div class="container">
+    <div class="plan-head">
+      <div class="section-head reveal">
+        <span class="eyebrow">What a session looks like</span>
+        <h2 class="h2"><span id="plan-date-prefix">Week of </span><span id="next-session-date">This week</span></h2>
+        <p class="lead" id="plan-week-label">&nbsp;</p>
+        <p class="plan-note" id="plan-upcoming-note"></p>
+      </div>
+      <p class="plan-meta reveal"><b>Grades K&ndash;5</b><span id="plan-meta-line">Sanborn Elementary School Lower Field, Andover, MA &middot; Thursdays &middot; 5:15&ndash;6:00 PM</span></p>
     </div>
 
-    <div class="reveal reveal-d2">
-      <div class="test-banner" id="pricing-test-banner">Test mode: payments are sandbox only and will not charge a real card.</div>
-      <div class="price-list" id="pricing-grid">
-        <div class="pricing-loading">Loading pricing&hellip;</div>
-      </div>
-      <div class="gift-row" id="gift-row" style="display:none;">
-        <div>
-          <h3>&#127873; Give the gift of soccer</h3>
-          <p>Gift cards work on any qmtk service.</p>
-        </div>
-        <div class="gift-btns" id="gift-buttons"></div>
-      </div>
+    <div class="plan-flow reveal" id="plan-flow-prek"></div>
+
+    <div class="plan-foot">
+      <span>Every session: opening game, two skill lessons, then a scrimmage.</span>
+      <span id="plan-download"><a id="plan-pptx-link" href="/plans/2026-09-14.pptx" download><svg class="ico"><use href="#i-file"/></svg>Coach's PowerPoint (.pptx)</a></span>
     </div>
   </div>
 </section>
@@ -756,44 +766,40 @@ src="https://www.facebook.com/tr?id=1771205577188699&ev=PageView&noscript=1"
     </div>
     <div class="faq-list reveal">
       <details>
-        <summary>Who is the fall class for?</summary>
-        <p>Players in Grades K&ndash;5. This fall we're running one focused group on Thursday evenings in Andover. Private training is open to all ages, K through high school.</p>
+        <summary>Who is private training for?</summary>
+        <p>Players of all ages, K through high school. Beginners are welcome, and so are experienced players who want to sharpen specific skills.</p>
       </details>
       <details>
-        <summary>How many kids are signed up?</summary>
-        <p>10 players have signed up so far and we're expecting more to join.</p>
-      </details>
-      <details>
-        <summary>How do I sign up?</summary>
-        <p>The group class is registered through Andover Recreation on MyRec. Open the <a href="https://andoverma.myrec.com/info/activities/program_details.aspx?ProgramID=30817" target="_blank" rel="noopener">Andover Rec program page</a>, log in, and choose Fall Session K-5 (REC408). Private training is booked on this page or by emailing <a href="mailto:noah@qmtk.org">noah@qmtk.org</a>.</p>
-      </details>
-      <details>
-        <summary>When and where are classes held?</summary>
-        <p>Thursdays from 5:15 to 6:00 PM, September 10 to October 15, 2026, at Sanborn Elementary School's Lower Field in Andover. We train on a full outdoor field with proper goals.</p>
+        <summary>How do I book?</summary>
+        <p>Choose a single session or a pack in the <a href="#private">private training section</a> and check out online. Coach Shaya will reach out within 24 hours to schedule. You can also email <a href="mailto:noah@qmtk.org">noah@qmtk.org</a>.</p>
       </details>
       <details>
         <summary>How much does it cost?</summary>
-        <p>The six-week fall class is $130 for Andover residents and $145 for non-residents. Private training is optional and costs $85 per 60-minute session, with discounted 5 and 10 session packs.</p>
+        <p>A single 60-minute session is $85. The 5-session pack is $400 ($80 per session) and the 10-session pack is $750 ($75 per session). Packs never expire.</p>
+      </details>
+      <details>
+        <summary>When and where are sessions held?</summary>
+        <p>Sessions are by appointment. Times and locations are flexible, and Coach Shaya works out the details with you after you book.</p>
+      </details>
+      <details>
+        <summary>What if I'm not sure it's the right fit?</summary>
+        <p>Start with a <a href="#" data-buy="intro_call">20-minute intro call</a> to talk through your child's goals and level. The $20 deposit applies in full to your first session.</p>
       </details>
       <details>
         <summary>Does my child need prior experience?</summary>
         <p>No. Beginners are absolutely welcome. qmtk is designed to build fundamentals from the ground up.</p>
       </details>
       <details>
-        <summary>Do I need to sign up for private training too?</summary>
-        <p>No. Private training is an optional extra for players who want more one-on-one reps. The group class stands on its own.</p>
-      </details>
-      <details>
         <summary>What should my child bring?</summary>
-        <p>Soccer cleats or athletic shoes, shin guards, a ball (extras available) and water. Dress for the weather. Sessions run rain or shine unless the field is unsafe.</p>
+        <p>Soccer cleats or athletic shoes, shin guards, a ball (extras available) and water. Dress for the weather.</p>
       </details>
       <details>
-        <summary>Do sessions include scrimmages?</summary>
-        <p>Yes. Every session ends with scrimmage time on a full field with proper goals. The best way to develop is to play.</p>
+        <summary>Are group classes running right now?</summary>
+        <p>Not at the moment. The Fall 2026 class in Andover has finished. <a href="#class">Send us a note</a> and we'll let you know when the next group class opens.</p>
       </details>
       <details>
         <summary>Are there tryouts?</summary>
-        <p>No tryouts, ever. Any child in Grades K&ndash;5 can sign up. We believe great coaching should be accessible to every kid.</p>
+        <p>No tryouts, ever. We believe great coaching should be accessible to every kid.</p>
       </details>
       <details>
         <summary>Is qmtk coming to Reading?</summary>
@@ -832,11 +838,11 @@ src="https://www.facebook.com/tr?id=1771205577188699&ev=PageView&noscript=1"
   <div class="container">
     <div class="final-card reveal">
       <div>
-        <h2 class="h2">Join the 10 players<br>already training this fall.</h2>
-        <p>Grades K&ndash;5 &middot; Thursdays 5:15&ndash;6:00 PM &middot; Sanborn Elementary Lower Field, Andover &middot; $130 residents, $145 non-residents.</p>
+        <h2 class="h2">Ready to train<br>1-on-1?</h2>
+        <p>60-minute private sessions with Coach Shaya &middot; All ages, K through high school &middot; $85 a session, or from $75 with a pack.</p>
       </div>
       <div class="final-actions">
-        <a href="https://andoverma.myrec.com/info/activities/program_details.aspx?ProgramID=30817" target="_blank" rel="noopener" class="btn btn-light btn-lg">Sign up on Andover Rec <span class="arrow">&rarr;</span></a>
+        <a href="#private" class="btn btn-light btn-lg">Book a session <span class="arrow">&rarr;</span></a>
         <button type="button" class="btn btn-ghost-light btn-lg" onclick="openSurvey()">Ask a question</button>
       </div>
     </div>
@@ -852,7 +858,7 @@ src="https://www.facebook.com/tr?id=1771205577188699&ev=PageView&noscript=1"
           <img src="/logo.webp" alt="qmtk Soccer logo" loading="lazy">
           <span class="brand-name">qmtk<span>Soccer</span></span>
         </a>
-        <p>Technical youth soccer training in Andover, MA. Quality Minds, Technical Knowledge.</p>
+        <p>Private and group youth soccer training in Andover, MA. Quality Minds, Technical Knowledge.</p>
         <div class="socials">
           <a href="https://www.instagram.com/qmtk.soccer" target="_blank" rel="noopener" aria-label="Instagram">
             <svg class="ico" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="0.6" fill="currentColor"/></svg>
@@ -865,18 +871,18 @@ src="https://www.facebook.com/tr?id=1771205577188699&ev=PageView&noscript=1"
       <div>
         <h5>Explore</h5>
         <ul>
-          <li><a href="#class">The Class</a></li>
-          <li><a href="#sessions">This Week's Plan</a></li>
+          <li><a href="#private">Private Training</a></li>
+          <li><a href="#how">How It Works</a></li>
           <li><a href="#coach">Coach Shaya</a></li>
+          <li><a href="#class">Group Classes</a></li>
           <li><a href="#faq">FAQ</a></li>
           <li><a href="/worldcup">World Cup Predictor</a></li>
         </ul>
       </div>
       <div>
-        <h5>Enroll</h5>
+        <h5>Book</h5>
         <ul>
-          <li><a href="https://andoverma.myrec.com/info/activities/program_details.aspx?ProgramID=30817" target="_blank" rel="noopener">Fall K&ndash;5 Class</a></li>
-          <li><a href="#" data-buy="private_1">Private Training</a></li>
+          <li><a href="#private">Private Training</a></li>
           <li><a href="#" data-buy="intro_call">Intro Call</a></li>
           <li><a href="mailto:noah@qmtk.org">noah@qmtk.org</a></li>
         </ul>
@@ -891,9 +897,9 @@ src="https://www.facebook.com/tr?id=1771205577188699&ev=PageView&noscript=1"
 
 <!-- MOBILE STICKY CTA -->
 <div class="mobile-cta">
-  <div class="mobile-cta-text"><strong>Fall K&ndash;5 &middot; Thursdays</strong>10 signed up, more joining</div>
+  <div class="mobile-cta-text"><strong>1-on-1 private training</strong>From $75 per session</div>
   <button type="button" class="mobile-cta-ask" onclick="openSurvey()" aria-label="Ask a question">?</button>
-  <a href="https://andoverma.myrec.com/info/activities/program_details.aspx?ProgramID=30817" target="_blank" rel="noopener" class="btn btn-lime btn-sm">Sign up</a>
+  <a href="#private" class="btn btn-lime btn-sm">Book</a>
 </div>
 
 <!-- THANK YOU MODAL after Square checkout success -->

@@ -89,26 +89,24 @@ The `#sessions` block on the homepage shows a different plan each week, auto-sel
 
 The "Download Coach's PowerPoint" button points to `/plans/<weekOf>.pptx` for the shown week and hides itself (HEAD request) if that file doesn't exist.
 
-## Current Season: Fall 2026 (one group, Grades K-5 only)
-The Grades 6-8 group (REC409) is not running this fall. The homepage (redesigned 2026-09-13:
-light/dark modern layout, lime + green accents) sells ONE class, with 1-on-1 private training
-as an optional add-on.
+## Current Season: Winter 2026-27 (private training only, no group class)
+Group classes are between seasons (the Fall 2026 K-5 class, REC408, ended Oct 15, 2026). Since
+2026-12-28 the homepage sells **1-on-1 private training** as the main offer.
 
-Andover Rec program page: `https://andoverma.myrec.com/info/activities/program_details.aspx?ProgramID=30817`
+Section order in `public/index.html`: hero, credentials, `#private` (pricing, data-driven from
+`square-products.json`), `#how` (3 booking steps), `#why`, `#coach`, `#class` (a small
+"between seasons" card with a notify-me button), `#sessions` (weekly plan, kept but `hidden`), `#faq`.
 
-| | Grades K-5 |
-|---|---|
-| Activity code | REC408 |
-| Thursdays | 5:15-6:00 PM |
-| Dates | Sep 10 to Oct 15, 2026 (6 weeks: Sep 10, 17, 24, Oct 1, 8, 15) |
-| Venue | Sanborn Elementary School, Lower Field, Andover |
-| Fee | $130 resident / $145 non-resident |
+Private-training copy lives in: announcement bar, hero (pill, h1, lede, CTAs, float card, facts
+row), `#private`, `#how`, FAQ answers (prices are hardcoded there: $85 / $400 / $750), final CTA,
+mobile sticky CTA, and the `<title>` / meta / OG / JSON-LD descriptions. If prices change, search
+`index.html` for `$75`, `$85`, `$400` and `$750`.
 
-Homepage season copy in `public/index.html`: announcement bar, hero pill + facts row, `#class`
-card, `#plan-meta-line` default, FAQ answers, final CTA, mobile sticky CTA.
-**Sign-up count** ("10 players signed up") is hardcoded; search `index.html` for `signed up`
-and `10 players` to update every spot. The weekly plan renders only the `prek` (K-5) track;
-`elem` data stays in the JSON for the PPTX generator. No em dashes in site copy.
+**When a group class returns:** remove `hidden` from `#sessions`, replace the `#class`
+between-seasons card with a class card (the Fall 2026 version is in commit `e34511b`), add the new
+weeks to `training-plans.json`, and point the announcement bar / nav button at the Andover Rec page
+(`https://andoverma.myrec.com/info/activities/program_details.aspx?ProgramID=30817` was the Fall 2026 one).
+No em dashes in site copy.
 
 ## Checkout Flow (current architecture)
 Buy buttons across the site (`data-buy="<product_key>"`) navigate same-tab to Square's hosted checkout (`square.link/u/...`). Square's page includes Apple Pay / Google Pay automatically. On payment, Square redirects back to `qmtk.org/?purchase=success` which triggers a thank-you modal via `showThanksIfReturning` in index.html.
