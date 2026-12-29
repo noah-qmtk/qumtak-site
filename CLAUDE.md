@@ -97,6 +97,7 @@ Recreation Center Gym, 90 Washington St, Wellesley. $375 residents / $385 non-re
 register on Wellesley's WebTrac site, not through Square:
 `https://mawellesleyweb.myvscloud.com/webtrac/web/search.html?interfaceparameter=webtrac&module=AR&keyword=122900&Action=Start`
 (the `interfaceparameter=webtrac` part matters; without it the link lands on the school department's site).
+Short link for bios and ads: `qmtk.org/wellesley` (a redirect in `vercel.json`) goes straight to that listing.
 
 Section order in `public/index.html`: hero, credentials, `#private` (pricing, data-driven from
 `square-products.json`), `#how` (3 booking steps), `#why`, `#coach`, `#class` (the Wellesley class

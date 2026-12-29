@@ -1,4 +1,11 @@
 {
   "version": 2,
-  "outputDirectory": "public"
+  "outputDirectory": "public",
+  "redirects": [
+    {
+      "source": "/wellesley",
+      "destination": "https://mawellesleyweb.myvscloud.com/webtrac/web/search.html?interfaceparameter=webtrac&module=AR&keyword=122900&Action=Start",
+      "permanent": false
+    }
+  ]
 }
