@@ -89,23 +89,32 @@ The `#sessions` block on the homepage shows a different plan each week, auto-sel
 
 The "Download Coach's PowerPoint" button points to `/plans/<weekOf>.pptx` for the shown week and hides itself (HEAD request) if that file doesn't exist.
 
-## Current Season: Winter 2026-27 (private training only, no group class)
-Group classes are between seasons (the Fall 2026 K-5 class, REC408, ended Oct 15, 2026). Since
-2026-12-28 the homepage sells **1-on-1 private training** as the main offer.
+## Current Season: Winter 2027 (private training leads, plus one Wellesley Rec group class)
+Since 2026-12-28 the homepage sells **1-on-1 private training** as the main offer. On 2026-12-29 a
+group class was added back: **Technical Soccer Training, Grades 1-8, with Wellesley Recreation**
+(Activity #122900). Fridays 5:15-6:30 PM, Jan 8 to Mar 19, 2027 (10 classes, no class Feb 19), Warren
+Recreation Center Gym, 90 Washington St, Wellesley. $375 residents / $385 non-residents. Parents
+register on Wellesley's WebTrac site, not through Square:
+`https://mawellesleyweb.myvscloud.com/webtrac/web/search.html?interfaceparameter=webtrac&module=AR&keyword=122900&Action=Start`
+(the `interfaceparameter=webtrac` part matters; without it the link lands on the school department's site).
 
 Section order in `public/index.html`: hero, credentials, `#private` (pricing, data-driven from
-`square-products.json`), `#how` (3 booking steps), `#why`, `#coach`, `#class` (a small
-"between seasons" card with a notify-me button), `#sessions` (weekly plan, kept but `hidden`), `#faq`.
+`square-products.json`), `#how` (3 booking steps), `#why`, `#coach`, `#class` (the Wellesley class
+card), `#sessions` (weekly plan, kept but `hidden`; no plan weeks exist for Wellesley), `#faq`.
 
-Private-training copy lives in: announcement bar, hero (pill, h1, lede, CTAs, float card, facts
+Wellesley class copy lives in: the announcement bar, the "Group Class" nav link, `#class`, and the
+FAQ answer "Are group classes running right now?". Ad assets (Instagram graphic source + PNG) are in
+`C:\Users\Owner\qmtk\marketing\wellesley-winter-2027\`.
+
+Private-training copy lives in: hero (pill, h1, lede, CTAs, float card, facts
 row), `#private`, `#how`, FAQ answers (prices are hardcoded there: $85 / $400 / $750), final CTA,
 mobile sticky CTA, and the `<title>` / meta / OG / JSON-LD descriptions. If prices change, search
 `index.html` for `$75`, `$85`, `$400` and `$750`.
 
-**When a group class returns:** remove `hidden` from `#sessions`, replace the `#class`
-between-seasons card with a class card (the Fall 2026 version is in commit `e34511b`), add the new
-weeks to `training-plans.json`, and point the announcement bar / nav button at the Andover Rec page
-(`https://andoverma.myrec.com/info/activities/program_details.aspx?ProgramID=30817` was the Fall 2026 one).
+**When the Wellesley class ends (after Mar 19, 2027):** put the between-seasons card back in `#class`
+(it is in commit `86fdb55`), point the announcement bar back at `#private`, and revert the FAQ answer.
+**When a class with weekly plans returns:** remove `hidden` from `#sessions` and add the new weeks to
+`training-plans.json` (the Fall 2026 Andover class card is in commit `e34511b`).
 No em dashes in site copy.
 
 ## Checkout Flow (current architecture)

@@ -501,9 +501,9 @@ src="https://www.facebook.com/tr?id=1771205577188699&ev=PageView&noscript=1"
 
 <!-- HEADER: announcement + nav -->
 <header class="site-header">
-  <a class="announce" href="#private">
-    <span><b>Private training:</b> now booking 1-on-1 sessions with Coach Shaya</span>
-    <span class="go">See session packs &rarr;</span>
+  <a class="announce" href="#class">
+    <span><b>New class:</b> Technical Soccer Training in Wellesley, Grades 1&ndash;8, Fridays from Jan 8</span>
+    <span class="go">See the class &rarr;</span>
   </a>
   <nav class="nav" id="main-nav">
     <div class="container nav-inner">
@@ -513,6 +513,7 @@ src="https://www.facebook.com/tr?id=1771205577188699&ev=PageView&noscript=1"
       </a>
       <div class="nav-links">
         <a href="#private">Private Training</a>
+        <a href="#class">Group Class</a>
         <a href="#how">How It Works</a>
         <a href="#coach">Coach</a>
         <a href="#faq">FAQ</a>
@@ -530,7 +531,7 @@ src="https://www.facebook.com/tr?id=1771205577188699&ev=PageView&noscript=1"
     <a href="#private" onclick="closeMobileNav()">Private Training</a>
     <a href="#how" onclick="closeMobileNav()">How It Works</a>
     <a href="#coach" onclick="closeMobileNav()">Coach Shaya</a>
-    <a href="#class" onclick="closeMobileNav()">Group Classes</a>
+    <a href="#class" onclick="closeMobileNav()">Group Class</a>
     <a href="#faq" onclick="closeMobileNav()">FAQ</a>
     <a href="/worldcup" onclick="closeMobileNav()">World Cup Predictor</a>
     <a href="#private" onclick="closeMobileNav()" class="btn btn-lime">Book a private session &rarr;</a>
@@ -718,24 +719,53 @@ src="https://www.facebook.com/tr?id=1771205577188699&ev=PageView&noscript=1"
   </div>
 </section>
 
-<!-- GROUP CLASSES: between seasons. The Fall 2026 class card lives in git history (commit e34511b). -->
+<!-- GROUP CLASS: Winter 2027, Wellesley Recreation (Activity #122900). The between-seasons card lives in git history (commit 86fdb55). -->
 <section class="section" id="class">
   <div class="container">
-    <div class="season-card reveal">
-      <div>
-        <span class="eyebrow">Group classes</span>
-        <h2 class="h2">Group classes are<br>between seasons.</h2>
-        <p>The Fall 2026 class in Andover has wrapped up. Thank you to every family who trained with us. Want to hear when the next group class opens? Send a quick note and Coach Shaya will let you know. In the meantime, private training is open for booking.</p>
+    <div class="section-head reveal">
+      <span class="eyebrow">New &middot; Winter 2027 group class</span>
+      <h2 class="h2">Friday nights in Wellesley.<br>Grades 1&ndash;8.</h2>
+      <p class="lead">A new indoor class with Wellesley Recreation, starting January 8. Ten Friday evenings of ball mastery, first touch, dribbling, passing and finishing, with small-sided games to finish every session. <strong>Registration is open now.</strong></p>
+    </div>
+
+    <div class="class-card reveal">
+      <div class="class-main">
+        <div class="chips">
+          <span class="chip chip-live">Registration open</span>
+          <span class="chip">Activity #122900</span>
+          <span class="chip">No tryouts</span>
+        </div>
+        <h3>Technical Soccer Training<br>Grades 1&ndash;8</h3>
+        <dl class="details">
+          <div><dt><svg class="ico"><use href="#i-cal"/></svg>Dates</dt><dd>Jan 8 to Mar 19, 2027<small>10 Fridays, no class Feb 19</small></dd></div>
+          <div><dt><svg class="ico"><use href="#i-clock"/></svg>Time</dt><dd>5:15&ndash;6:30 PM<small>75 minutes</small></dd></div>
+          <div><dt><svg class="ico"><use href="#i-pin"/></svg>Where</dt><dd>Warren Recreation Center Gym<small>90 Washington St, Wellesley</small></dd></div>
+          <div><dt><svg class="ico"><use href="#i-dollar"/></svg>Cost</dt><dd>$375 residents<small>$385 non-residents</small></dd></div>
+        </dl>
+        <a href="https://mawellesleyweb.myvscloud.com/webtrac/web/search.html?interfaceparameter=webtrac&amp;module=AR&amp;keyword=122900&amp;Action=Start" target="_blank" rel="noopener" class="btn btn-primary btn-lg">Sign up on Wellesley Rec <span class="arrow">&rarr;</span></a>
+        <p class="fine">Registration is handled by Wellesley Recreation. Look for <strong>Technical Soccer Training (Activity #122900)</strong>.</p>
       </div>
-      <div class="season-actions">
-        <button type="button" class="btn btn-primary btn-lg" onclick="openSurvey()">Tell me when classes open</button>
-        <a href="#private" class="btn btn-ghost btn-lg">Book private training</a>
+
+      <div class="class-side">
+        <h4>Every session includes</h4>
+        <ul class="checks">
+          <li>Ball mastery and first touch work, with lots of touches for every player</li>
+          <li>Dribbling, passing and finishing lessons</li>
+          <li>Small-sided games to finish</li>
+          <li>Players grouped by age and ability</li>
+        </ul>
+        <h4>How to sign up</h4>
+        <ol class="steps">
+          <li>Open the Wellesley Rec registration page</li>
+          <li>Log in and add Technical Soccer Training (Activity #122900) to your cart</li>
+          <li>Bring indoor shoes, shin guards and water. See you Friday!</li>
+        </ol>
       </div>
     </div>
   </div>
 </section>
 
-<!-- WEEKLY TRAINING PLAN: hidden between seasons. Remove the hidden attribute when a group class is running. -->
+<!-- WEEKLY TRAINING PLAN: hidden (no weekly plans are posted for the Winter 2027 Wellesley class). Remove the hidden attribute once training-plans.json has weeks for a running class. -->
 <section class="section white" id="sessions" hidden>
   <div class="container">
     <div class="plan-head">
@@ -795,7 +825,7 @@ src="https://www.facebook.com/tr?id=1771205577188699&ev=PageView&noscript=1"
       </details>
       <details>
         <summary>Are group classes running right now?</summary>
-        <p>Not at the moment. The Fall 2026 class in Andover has finished. <a href="#class">Send us a note</a> and we'll let you know when the next group class opens.</p>
+        <p>Yes. Technical Soccer Training for Grades 1&ndash;8 runs with Wellesley Recreation on Fridays, 5:15&ndash;6:30 PM, from January 8 to March 19, 2027 at the Warren Recreation Center Gym. <a href="#class">See the class details and sign up</a>.</p>
       </details>
       <details>
         <summary>Are there tryouts?</summary>
